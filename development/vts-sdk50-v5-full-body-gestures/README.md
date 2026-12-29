@@ -3,7 +3,15 @@
 全身開発版v4（`4e13dba4aa6b54331985a2040957350423e10e52`）を基準に、小さなガッツポーズ、ひらめきの指立て、挨拶の手振りを追加しました。腕を上げるときは袖・手と脇の補正を同時に切り替えます。通常姿勢ではv4のテクスチャとメッシュを使います。
 
 - VTube Studio用SDK 5.0 ZIP（初回移行版には未同梱）
-- [モデル入口](koyomi-vts-v5-full-body-gestures/koyomi-vts-v5-full-body-gestures.model3.json) ・ Cubism編集データ（初回移行版には未同梱） ・ [配置済み作画PSD](source/koyomi-v5-gesture-parts.psd)
+- [モデル入口](koyomi-vts-v5-full-body-gestures/koyomi-vts-v5-full-body-gestures.model3.json) ・ [Cubism編集原本（CMO3）](koyomi-vts-v5.cmo3) ・ [配置済み作画PSD](source/koyomi-v5-gesture-parts.psd)
+
+## 編集原本を開く前に
+
+原本を保管し、コピーをCubism Editorで開いてください。原本のSHA-256は[照合表](../../SHA256SUMS)で確認できます。
+
+- **読み込み時の自動復旧**　Mac版Cubism Editor 5.3.05 FREE版でコピーを開くと、右腕の手振り・指立て・こぶしと、腕を上げたときの胴体の計4件で原画参照が自動復旧されました。右目の笑顔（`ParamEyeRSmile`）と体の傾き（`ParamBodyAngleZ`）のパラメータ階層も復旧されました。
+- **保存・再読み込みは未検証**　FREE版の保存制限により、復旧後の保存と再読み込みは確認していません。配布するCMO3に復旧結果は上書きしていません。
+- **制作素材一式は含まれません**　右腕の3ポーズと胴体の配置済みPSDを収録しています。制作時にv56からv57へ差し替えた胴体PSDや、v62の頭部PSDは同梱していません。
 
 ## 導入と操作
 

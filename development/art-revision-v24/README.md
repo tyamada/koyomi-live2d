@@ -17,15 +17,23 @@ v24では1.5にも1.0と同じ手前側の描画順キーを追加しました�
 
 [コマ送り画像](preview/native-bow-contact.jpg) · [実機の測定結果](verification/native-bow/native-bow-verification.json) · [API測定ログ](verification/native-bow/api-log.json) · [利用条件](runtime/koyomi-art-revision-v24/LICENSE.md)
 
-Cubism編集用CMO3（初回移行版には未同梱） · [SDK 5.0 model3.json](runtime/koyomi-art-revision-v24/koyomi-art-revision-v24.model3.json)
+[Cubism編集原本（CMO3）](koyomi-art-revision-v24.cmo3) · [SDK 5.0 model3.json](runtime/koyomi-art-revision-v24/koyomi-art-revision-v24.model3.json)
 
 [採用音声I付き紹介動画](introduction/koyomi-v24-introduction-voice-i.mp4)（[時間別の内容と音声表記](introduction/README.md)）では自己紹介、手のひら返し、おじぎを全身と手元の拡大で確認できます。紹介動画の音声は **VOICEVOX:春日部つむぎ** です。[合成音声の利用条件](../../VOICE.md)が適用され、CC BY 4.0の対象外です。
 
 VTube Studioで使うには、`runtime/koyomi-art-revision-v24/` をフォルダーごとアプリの `Live2DModels` にコピーします。モデルを読み込んで「おじぎ」のホットキーを実行できます。
 
+## 編集原本を開く前に
+
+原本を保管し、コピーをCubism Editorで開いてください。原本のSHA-256は[照合表](../../SHA256SUMS)で確認できます。
+
+- **読み込み時の自動復旧**　Mac版Cubism Editor 5.3.05 FREE版でコピーを開くと、全106メッシュの原画参照が自動復旧されました。
+- **保存・再読み込みは未検証**　FREE版の保存制限により、復旧後の保存と再読み込みは確認していません。配布するCMO3に復旧結果は上書きしていません。
+- **制作素材一式は含まれません**　旧版の原画、待機姿勢の描画に使った旧ランタイム、再生成用の補助スクリプトなどが別途必要です。
+
 ## 再現
 
-以下の再生成・修正前比較には、制作作業で使用した旧版の原画・ランタイムと共通の補助スクリプトが必要です。公開するv24のランタイム、編集原本、収録済みの比較動画はそのまま利用できます。
+以下の再生成・修正前比較には、制作作業で使用した旧版の原画・ランタイムと共通の補助スクリプトが必要です。以下は制作当時の手順です。
 
 1. `./build.sh /path/to/build` でCMO3とSDK 5.0ランタイムを書き出します。
 2. `python3 source/check_bow.py runtime/koyomi-art-revision-v24 /path/to/core-continuity.json` で既存モーションとメッシュの位置を照合します。

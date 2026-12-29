@@ -20,6 +20,15 @@ VTube Studio用のSDK 5.0モデルです。改訂版（migration-r1）では、�
 
 CMO3はZIPとは別に配布しています。3版ともMac版Cubism Editor 5.3.05 FREE版で読み込み時に原画参照の自動復旧を確認しました。保存制限があるため、編集後の保存と再読み込みは未検証です。詳細は各版のREADME、原本の照合値は[SHA256SUMS](SHA256SUMS)をご覧ください。
 
+## 全身原画修正版とVTS版の編集原本
+
+| 版 | 編集原本 | 読み込み時の自動復旧 |
+|---|---|---|
+| [全身原画修正版v24](development/art-revision-v24/README.md) | [CMO3](development/art-revision-v24/koyomi-art-revision-v24.cmo3) | 原画参照106件 |
+| [VTS版v5](development/vts-sdk50-v5-full-body-gestures/README.md) | [CMO3](development/vts-sdk50-v5-full-body-gestures/koyomi-vts-v5.cmo3) | 原画参照4件、パラメータ階層2件 |
+
+両版ともFREE版の保存制限により、復旧後の保存・再読み込みは未検証です。制作素材一式は含まれません。各版のREADMEに確認内容と同梱範囲を記載しています。
+
 ## 紹介動画と動作比較
 
 6版の動画11本とWebVTT字幕4件を収録しています。字幕は同名のMP4と一緒に取得し、WebVTT対応プレーヤーで読み込めます。
