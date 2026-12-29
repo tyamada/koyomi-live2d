@@ -8,15 +8,17 @@
 
 [開発版一覧](development/)には、通常版とは別に39件の実行モデルがあります。[自己紹介 v50](development/phase-2-5/point-intro-v50/) · [全身原画修正版 v24](development/art-revision-v24/) · [3Dボーン v2 r22](development/3d-bone-v2-r22/)
 
-## 全身原画版の配布ZIP
+## 全身原画版の配布ZIPと編集原本
 
 VTube Studio用のSDK 5.0モデルです。改訂版（migration-r1）では、旧ZIP内の `LICENSE.md` を移行先の利用条件に更新しました。モデルとモーションは旧ZIPと同じです。
 
-| 全身原画版 | モデル | 照合ファイル |
-|---|---|---|
-| [v3](development/illustration-fullbody-v3/README.md) | [改訂版ZIP](development/illustration-fullbody-v3/koyomi-illustration-v3-vts-sdk50-migration-r1.zip) | [SHA-256](development/illustration-fullbody-v3/koyomi-illustration-v3-vts-sdk50-migration-r1.zip.sha256) |
-| [v6](development/illustration-fullbody-v6/README.md) | [改訂版ZIP](development/illustration-fullbody-v6/koyomi-illustration-v6-vts-sdk50-migration-r1.zip) | [SHA-256](development/illustration-fullbody-v6/koyomi-illustration-v6-vts-sdk50-migration-r1.zip.sha256) |
-| [v9](development/illustration-fullbody-v9/README.md) | [改訂版ZIP](development/illustration-fullbody-v9/koyomi-illustration-v9-vts-sdk50-migration-r1.zip) | [SHA-256](development/illustration-fullbody-v9/koyomi-illustration-v9-vts-sdk50-migration-r1.zip.sha256) |
+| 全身原画版 | モデル | ZIPの照合ファイル | 編集原本 |
+|---|---|---|---|
+| [v3](development/illustration-fullbody-v3/README.md) | [改訂版ZIP](development/illustration-fullbody-v3/koyomi-illustration-v3-vts-sdk50-migration-r1.zip) | [SHA-256](development/illustration-fullbody-v3/koyomi-illustration-v3-vts-sdk50-migration-r1.zip.sha256) | [CMO3](development/illustration-fullbody-v3/koyomi-illustration-v3.cmo3) |
+| [v6](development/illustration-fullbody-v6/README.md) | [改訂版ZIP](development/illustration-fullbody-v6/koyomi-illustration-v6-vts-sdk50-migration-r1.zip) | [SHA-256](development/illustration-fullbody-v6/koyomi-illustration-v6-vts-sdk50-migration-r1.zip.sha256) | [CMO3](development/illustration-fullbody-v6/koyomi-illustration-v6.cmo3) |
+| [v9](development/illustration-fullbody-v9/README.md) | [改訂版ZIP](development/illustration-fullbody-v9/koyomi-illustration-v9-vts-sdk50-migration-r1.zip) | [SHA-256](development/illustration-fullbody-v9/koyomi-illustration-v9-vts-sdk50-migration-r1.zip.sha256) | [CMO3](development/illustration-fullbody-v9/koyomi-illustration-v9.cmo3) |
+
+CMO3はZIPとは別に配布しています。3版ともMac版Cubism Editor 5.3.05 FREE版で読み込み時に原画参照の自動復旧を確認しました。保存制限があるため、編集後の保存と再読み込みは未検証です。詳細は各版のREADME、原本の照合値は[SHA256SUMS](SHA256SUMS)をご覧ください。
 
 ## 紹介動画と動作比較
 
@@ -31,7 +33,7 @@ VTube Studio用のSDK 5.0モデルです。改訂版（migration-r1）では、�
 | [SDK 5.0 v27](development/vts-sdk50-v27-sleeve-elbow-continuity/README.md) | [実機](development/vts-sdk50-v27-sleeve-elbow-continuity/preview/koyomi-v27-vtube-studio-voice-i.mp4) | — | — |
 | [SDK 5.0 v5](development/vts-sdk50-v5-full-body-gestures/README.md) | [身振り](development/vts-sdk50-v5-full-body-gestures/preview/koyomi-v5-voice-i-gestures.mp4) | [全身ポーズ](development/vts-sdk50-v5-full-body-gestures/preview/koyomi-v4-v5-gestures-comparison.mp4) | — |
 
-旧配布ZIP・編集用CMO3・一部の制作補助ファイルは含みません。ほかの実機動画は[従来のモデル紹介ページ](https://tyamada.github.io/manga-prompt-kit/#koyomi-vtube-studio)で確認できます。
+旧配布ZIP・一部の制作補助ファイルは含みません。ほかの実機動画は[従来のモデル紹介ページ](https://tyamada.github.io/manga-prompt-kit/#koyomi-vtube-studio)で確認できます。
 
 ## 利用条件と表記
 

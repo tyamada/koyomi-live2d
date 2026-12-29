@@ -1,12 +1,21 @@
 # 小坂こよみ 全身原画版 v6
 
-編集用CMO3（初回移行版には未同梱） · [VTube Studio用 SDK 5.0 改訂版ZIP](koyomi-illustration-v6-vts-sdk50-migration-r1.zip) · [SHA-256](koyomi-illustration-v6-vts-sdk50-migration-r1.zip.sha256) · [ランタイム入口](runtime/koyomi-illustration-v6/koyomi-illustration-v6.model3.json) · [導入手順](runtime/koyomi-illustration-v6/INSTALL.md)
+[Cubism編集原本（CMO3）](koyomi-illustration-v6.cmo3) · [VTube Studio用 SDK 5.0 改訂版ZIP](koyomi-illustration-v6-vts-sdk50-migration-r1.zip) · [SHA-256](koyomi-illustration-v6-vts-sdk50-migration-r1.zip.sha256) · [ランタイム入口](runtime/koyomi-illustration-v6/koyomi-illustration-v6.model3.json) · [導入手順](runtime/koyomi-illustration-v6/INSTALL.md)
 
 改訂版（migration-r1）で変更したのは[利用条件](runtime/koyomi-illustration-v6/LICENSE.md)だけです。ZIPと照合ファイルを同じフォルダーに保存すると、macOSではそのフォルダーで次のコマンドを実行して内容を確認できます。
 
 ```sh
 shasum -a 256 -c koyomi-illustration-v6-vts-sdk50-migration-r1.zip.sha256
 ```
+
+### 編集原本を開く前に
+
+[全身原画版 v6 のCMO3](koyomi-illustration-v6.cmo3) は、VTube Studio用ZIPとは別に保存した制作時の原本です。原本を保管し、コピーをCubism Editorで開いてください。
+
+- **読み込み時の自動復旧**　Mac版Cubism Editor 5.3.05 FREE版でコピーを開くと、全32メッシュの原画参照が自動復旧されました。ログの `srcImageResource is null` は原画参照に関する記録です。モデル用画像は表示できました。
+- **保存は未検証**　FREE版の保存制限により、復旧後の保存と再読み込みは確認していません。配布するCMO3には復旧結果を上書きしていません。
+
+原本のSHA-256は[リポジトリの照合表](../../SHA256SUMS)に掲載しています。
 
 [v5の始点・中間点・終点の立ち絵40ポーズ](../illustration-fullbody-v5/intent-pose-sheets/README.md)を基準に、v5を残したまま次の開発版に反映しました。
 
