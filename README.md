@@ -14,7 +14,14 @@
 2. 作業用コピーのルートを基準に、`source/koyomi-v38.cmo3` として保存します。[39層の統合PSD](source/koyomi-v38.psd) と [層一覧](source/layers.json) と同じフォルダーです。
 3. CMO3のSHA-256が `4263c1ef4c6f4526810d204f9f97ce25641bfd32703a0a598b80701a3cc16fc2` と一致することを確認し、コピーをCubism Editorで開きます。
 
-[固定版のPSD](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/source/koyomi-v38.psd)を個別に取得する場合は、`source/koyomi-v38.psd` に保存してください。現在の同梱ファイルは [SHA256SUMS](SHA256SUMS) で照合できます。[制作時の検証台帳](verification/files.json) は当時のファイル構成と照合値を記録しています。
+[v38の採用音声と制作素材の照合記録](verification/v38-adoption.json)には、v36から引き継いだ統合PSDの取得先とSHA-256を記載しています。両版のPSDは同一内容です。個別に取得する場合は、使用する版に合わせて次の場所に保存してください。
+
+| 固定版のPSD | リポジトリ直下からの保存先 |
+| --- | --- |
+| [v36](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v36-left-depth-study/source/koyomi-v36.psd) | `development/v36-left-depth-study/source/koyomi-v36.psd` |
+| [v38](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/source/koyomi-v38.psd) | `source/koyomi-v38.psd` |
+
+現在の同梱ファイルは [SHA256SUMS](SHA256SUMS) で照合できます。[制作時の検証台帳](verification/files.json) は当時のファイル構成と照合値を記録しています。
 
 ## 全身原画版の配布ZIPと編集原本
 
