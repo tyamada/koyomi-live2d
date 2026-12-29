@@ -26,8 +26,9 @@ CMO3はZIPとは別に配布しています。3版ともMac版Cubism Editor 5.3.
 |---|---|---|
 | [全身原画修正版v24](development/art-revision-v24/README.md) | [CMO3](development/art-revision-v24/koyomi-art-revision-v24.cmo3) | 原画参照106件 |
 | [VTS版v5](development/vts-sdk50-v5-full-body-gestures/README.md) | [CMO3](development/vts-sdk50-v5-full-body-gestures/koyomi-vts-v5.cmo3) | 原画参照4件、パラメータ階層2件 |
+| [VTS版v27](development/vts-sdk50-v27-sleeve-elbow-continuity/README.md) | [CMO3](development/vts-sdk50-v27-sleeve-elbow-continuity/koyomi-vts-v27.cmo3) | 原画参照171件、パラメータ階層2件 |
 
-両版ともFREE版の保存制限により、復旧後の保存・再読み込みは未検証です。制作素材一式は含まれません。各版のREADMEに確認内容と同梱範囲を記載しています。
+3版ともFREE版の保存制限により、復旧後の保存・再読み込みは未検証です。制作素材一式は含まれません。各版のREADMEに確認内容と同梱範囲を記載しています。
 
 ## 紹介動画と動作比較
 

@@ -16,10 +16,18 @@ MacのSteam版VTube Studioで採用音声I付きの紹介モーションを再�
 
 [採用音声I付き実機動画](preview/koyomi-v27-vtube-studio-voice-i.mp4) · [v26とのコマ送り比較](preview/v26-v27-native-matched-frames.jpg) · [実機のコマと測定値](verification-native-elbow-comparison.json) · [音声同期の測定](verification-vts-voice-i.json)
 
+## 編集原本を開く前に
+
+[Cubism編集原本（CMO3）](koyomi-vts-v27.cmo3) は制作時の状態で収録しています。原本を保管し、コピーをCubism Editorで開いてください。原本のSHA-256は[照合表](../../SHA256SUMS)で確認できます。
+
+- **読み込み時の自動復旧**　Mac版Cubism Editor 5.3.05 FREE版でコピーを開くと、原画参照171件が自動復旧されました。右目の笑顔（`ParamEyeRSmile`）と体の傾き（`ParamBodyAngleZ`）のパラメータ階層も復旧されました。
+- **保存・再読み込みは未検証**　FREE版の保存制限により、復旧後の保存と再読み込みは確認していません。配布する原本に復旧結果は上書きしていません。
+- **制作素材一式は含まれません**　[袖の切り出し画像27枚](source/cutouts/)と[中間姿勢の立ち絵](reference/koyomi-fist-contour-between.png)を収録しています。旧版の分割PSDや手の中間原画など、制作に使った素材の一部はこの配布物に含まれません。
+
 ## モデルと利用条件
 
 VTube Studio用 SDK 5.0 ZIP（初回移行版には未同梱）を展開し、モデルフォルダーをVTube Studioの Live2DModels に入れてください。
 
-Cubism編集データ（初回移行版には未同梱） · [VTube Studio用SDK 5.0モデル](koyomi-vts-v27-sleeve-elbow-continuity/koyomi-vts-v27-sleeve-elbow-continuity.model3.json)
+[Cubism編集原本（CMO3）](koyomi-vts-v27.cmo3) · [VTube Studio用SDK 5.0モデル](koyomi-vts-v27-sleeve-elbow-continuity/koyomi-vts-v27-sleeve-elbow-continuity.model3.json)
 
 独自の立ち絵、モデル、モーション、映像部分は権利の存在と保有の範囲で[CC BY 4.0](../../LICENSE.md)です。確認動画の合成音声は **VOICEVOX:春日部つむぎ（採用音声I）** です。音声には[モデル同梱の利用条件](koyomi-vts-v27-sleeve-elbow-continuity/LICENSE.md)に記載したVOICEVOXと春日部つむぎの規約が適用されます。

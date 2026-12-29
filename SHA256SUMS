@@ -1,7 +1,7 @@
 1c7147a812089f60b1527f02a150853761d50adc9e0de9b0968df6eb290af960  .gitignore
 468ed39df70199e5be01d02f04118b195b7991a7f65b9191c5df807f51c5c7b6  CREDITS.md
 2e8779a3e43cd9b218aa736a247509b336f8abd0941666a180aac92416949840  LICENSE.md
-5b0bf0542b36491091cb073584eeebc8ca5c02453781a217ed16d6d4931476aa  README.md
+21e9957b8f32fe32811f9a6e6f23cf75cf0a056f290c4669c507dcd90a247db3  README.md
 30cd5b010fd847ff93ddf5ed3ced21b4796e712d278b82b7aacabbe6cd594fa4  VOICE.md
 483a1f592731abb80984a2fab1b5bfa4d0f3619753dcfdad64d7b7ba58f616c4  audio/README.md
 fac7510a8be06db1be56216b3a0574602bb49c3fee69818409e6cd04e9ba5979  audio/script.txt
@@ -1450,7 +1450,7 @@ f8681f198cb0684b53d2d02f624ab81364760ea666d3ac14d380b23071b137a5  development/v7
 ab63e5f69d2aea2fd79ef2edeac452d9f49894a688cb3c7b115772dd662e9bf0  development/vts-sdk50-v2-short-blink/README.md
 d8ec7e24624b19433318891eae77ae0e9bd3a2065275e06412ff710ac0c8969b  development/vts-sdk50-v2-short-blink/blink-api-comparison.csv
 36e2727e7e04463757ee8990d890025c6c041e4464ddea9711cf6e4f55a90d70  development/vts-sdk50-v2-short-blink/verification.json
-222916e2b56db8827ff16edc0a75849939899fd8af350edabf07229665d70525  development/vts-sdk50-v27-sleeve-elbow-continuity/README.md
+3db6f041eb5e368a777d98a78dc7e31d415c161fd689ebc75e087c798610a8af  development/vts-sdk50-v27-sleeve-elbow-continuity/README.md
 7423afab37da3a4d2b0c608f8dd2e2bc70c25e141c479588ff16973e61909cc9  development/vts-sdk50-v27-sleeve-elbow-continuity/cutouts.json
 327a9810830bf9d324f3a835be2ea4641cca6648f3b38d973fd93839efab9ff6  development/vts-sdk50-v27-sleeve-elbow-continuity/koyomi-vts-v27-sleeve-elbow-continuity/LICENSE.md
 370bd32f25c4d2bd1cc4f24b7a482863c20c4117345f5ff69f425942193267ef  development/vts-sdk50-v27-sleeve-elbow-continuity/koyomi-vts-v27-sleeve-elbow-continuity/expressions/01_normal.exp3.json
@@ -1482,6 +1482,7 @@ c1228167f3a50a072eaddec3f5884bb340cb9dde6c076ac01e2abba2879e5adb  development/vt
 f8a21b871a622a049e82957b7c6818a6571e1cc8f4960f598faea8bf74b9e2b7  development/vts-sdk50-v27-sleeve-elbow-continuity/koyomi-vts-v27-sleeve-elbow-continuity/textures/texture_6.png
 e45ea371a0eae6214a6a0be31ebbb4b5b8d1369ef0d3aa102d832be84528689f  development/vts-sdk50-v27-sleeve-elbow-continuity/koyomi-vts-v27-sleeve-elbow-continuity/textures/texture_7.png
 0606bce3d2cacfceff2d4831c2a993d2123fae0ac05d1cef8a4bc6e3fb26addf  development/vts-sdk50-v27-sleeve-elbow-continuity/koyomi-vts-v27-sleeve-elbow-continuity/textures/texture_8.png
+b6c66c3c5684638d175a6a415b136391581f89723f367e255ca48187837ca548  development/vts-sdk50-v27-sleeve-elbow-continuity/koyomi-vts-v27.cmo3
 21a27e29463fc97b90d3a4e298dbd2ab9ad428e13a2f4586f4ea8aff29f8a1a0  development/vts-sdk50-v27-sleeve-elbow-continuity/preview/koyomi-v27-vtube-studio-voice-i.mp4
 619196fd7c956aeb4a8e506e903735f5193cdd59cc35eca5b557817542c60f8c  development/vts-sdk50-v27-sleeve-elbow-continuity/preview/v26-v27-native-matched-frames.jpg
 f239a8ff5c11f78af26128b18b41a0c5937c59eed71552d76704e015a5f96889  development/vts-sdk50-v27-sleeve-elbow-continuity/preview/v26-v27-same-input.jpg
