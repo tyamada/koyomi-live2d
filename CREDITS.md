@@ -12,6 +12,8 @@
 
 > 音声　VOICEVOX:春日部つむぎ
 
+[収録動画](README.md#紹介動画と動作比較)のうち音声付き7本に上記の表記が適用されます。全身原画版v9の紹介動画は専用ナレーションで、ほかの6本は採用音声Iです。合成音声はCC BY 4.0の対象外です。実機映像内のVTube Studioの画面や第三者の素材も独自素材の許諾には含みません。
+
 [利用条件](LICENSE.md) · [音声付き動画の一覧](VOICE.md) · [VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/)と[春日部つむぎ公式規約](https://tsumugi-official.studio.site/rule)
 
 ## 制作情報

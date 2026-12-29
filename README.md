@@ -8,13 +8,26 @@
 
 [開発版一覧](development/)には、通常版とは別に39件の実行モデルがあります。[自己紹介 v50](development/phase-2-5/point-intro-v50/) · [全身原画修正版 v24](development/art-revision-v24/) · [3Dボーン v2 r22](development/3d-bone-v2-r22/)
 
-動画・旧配布ZIP・編集用CMO3・一部の制作補助ファイルは初回移行版には含みません。制作記録には当時の構成や手順が残っています。実機動画は[従来のモデル紹介ページ](https://tyamada.github.io/manga-prompt-kit/#koyomi-vtube-studio)で確認できます。
+## 紹介動画と動作比較
+
+6版の動画11本とWebVTT字幕4件を収録しています。字幕は同名のMP4と一緒に取得し、WebVTT対応プレーヤーで読み込めます。
+
+| 版 | 音声付き | 無音の比較 | 字幕 |
+|---|---|---|---|
+| [全身原画修正版 v24](development/art-revision-v24/README.md) | [紹介](development/art-revision-v24/introduction/koyomi-v24-introduction-voice-i.mp4) | [おじぎ](development/art-revision-v24/preview/koyomi-bow-v23-v24-vts-native-comparison.mp4) | 画面内に表示 |
+| [全身原画版 v3](development/illustration-fullbody-v3/README.md) | [実機](development/illustration-fullbody-v3/preview/koyomi-illustration-v3-native-voice-i.mp4) | [袖](development/illustration-fullbody-v3/preview/koyomi-sleeve-v2-v3-comparison.mp4) | [音声表記](development/illustration-fullbody-v3/preview/koyomi-illustration-v3-native-voice-i.vtt) |
+| [全身原画版 v6](development/illustration-fullbody-v6/README.md) | [実機](development/illustration-fullbody-v6/preview/koyomi-illustration-v6-native-voice-i.mp4) | [6動作](development/illustration-fullbody-v6/preview/koyomi-v5-v6-poses-comparison.mp4) | [動作の区切り](development/illustration-fullbody-v6/preview/koyomi-illustration-v6-native-voice-i.vtt) |
+| [全身原画版 v9](development/illustration-fullbody-v9/README.md) | [紹介](development/illustration-fullbody-v9/introduction/koyomi-v9-introduction-tsumugi.mp4)・[実機](development/illustration-fullbody-v9/preview/koyomi-v9-vts-native-voice-i.mp4) | — | [紹介の台詞](development/illustration-fullbody-v9/introduction/koyomi-v9-introduction-tsumugi.vtt)・[実機の動作](development/illustration-fullbody-v9/preview/koyomi-v9-vts-native-voice-i.vtt) |
+| [SDK 5.0 v27](development/vts-sdk50-v27-sleeve-elbow-continuity/README.md) | [実機](development/vts-sdk50-v27-sleeve-elbow-continuity/preview/koyomi-v27-vtube-studio-voice-i.mp4) | — | — |
+| [SDK 5.0 v5](development/vts-sdk50-v5-full-body-gestures/README.md) | [身振り](development/vts-sdk50-v5-full-body-gestures/preview/koyomi-v5-voice-i-gestures.mp4) | [全身ポーズ](development/vts-sdk50-v5-full-body-gestures/preview/koyomi-v4-v5-gestures-comparison.mp4) | — |
+
+旧配布ZIP・編集用CMO3・一部の制作補助ファイルは含みません。ほかの実機動画は[従来のモデル紹介ページ](https://tyamada.github.io/manga-prompt-kit/#koyomi-vtube-studio)で確認できます。
 
 ## 利用条件と表記
 
 - [利用条件](LICENSE.md)　独自のモデル、原画、モーション、映像などには、権利を保有する範囲で CC BY 4.0 を適用します。
 - [クレジットと表記例](CREDITS.md)　使用した素材の作者・出典・ライセンスを示し、変更した場合はその旨を明記してください。
-- [音声付き動画の索引](VOICE.md)　合成音声 **VOICEVOX:春日部つむぎ** は CC BY 4.0 の対象外です。索引は移行元の動画を扱い、単体音声は同梱しません。
+- [音声付き動画の索引](VOICE.md)　合成音声 **VOICEVOX:春日部つむぎ** は CC BY 4.0 の対象外です。音声付き7本の出典と旧公開元の記録を掲載しています。単体音声は同梱しません。
 
 ## ファイルの構成
 

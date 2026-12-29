@@ -6,7 +6,7 @@
 
 ## Mac版VTube Studioでの確認
 
-採用音声I付き実機録画（初回移行版には未同梱） · 字幕（初回移行版には未同梱） · [実機の検証記録](verification/verification-v9-native.json)
+[採用音声I付き実機録画](preview/koyomi-v9-vts-native-voice-i.mp4) · [動作チャプター字幕](preview/koyomi-v9-vts-native-voice-i.vtt) · [実機の検証記録](verification/verification-v9-native.json)
 
 | 確認箇所 | v9の録画 | 結果 |
 | --- | --- | --- |
@@ -15,6 +15,8 @@
 | 指差し | 約23.30秒 | 伸ばした人差し指と握った指、袖口とのつながりを確認 |
 
 [返す途中の連続8コマ](preview/v8-v9-native-palm-turn.jpg) · [戻す途中の連続8コマ](preview/v8-v9-native-palm-return.jpg) · [指差しの実機画像](preview/v9-native-point.jpg)
+
+字幕は動作の区切りを示します。手のひらを戻す場面（14.415〜14.710秒）は短いため、コマ送りで確認できます。
 
 検証用コピーで採用音声Iを設定し、ウィンドウ映像とアプリ音声を同時収録しました。保存した動画は収録ファイルそのままです。収録音声は冒頭・途中・終盤で採用音声Iと照合しています。記録した口のタイミングはAPI値に基づくため、映像上の口の開閉との時間差は未確定です。カメラとマイクは使用していません。
 
@@ -39,7 +41,7 @@
 
 ## 音声付き紹介動画
 
-v9の紹介動画（19.4秒）（初回移行版には未同梱） · 字幕（初回移行版には未同梱） · [音声と描画の確認結果](verification/verification-introduction.json)
+[v9の紹介動画（19.4秒）](introduction/koyomi-v9-introduction-tsumugi.mp4) · [台詞字幕](introduction/koyomi-v9-introduction-tsumugi.vtt) · [音声と描画の確認結果](verification/verification-introduction.json)
 
 全身と上半身を並べ、手振り、手のひらを返して説明する動き、お礼のおじぎ、まばたきと重心移動を紹介します。公開済みのv9ランタイムをCubism Coreで描画し、v8の紹介動画と同じナレーション、字幕、発話のタイミングを使いました。
 

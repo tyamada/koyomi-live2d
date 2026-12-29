@@ -8,11 +8,13 @@ v26（ローカルの基準コミット `3040aaa`）のMac版VTube Studio録画�
 
 ## Mac版VTube Studioの実機比較
 
+冒頭の約0.19〜0.74秒は背景のみが映ります。録画時の状態を保っています。
+
 MacのSteam版VTube Studioで採用音声I付きの紹介モーションを再生し、ウィンドウとアプリの音声を同時に録画しました。動画側で音声やフレームの時刻を補正せずに保存しています。実機の比較ではこぶしの画面上の位置をそろえ、対象の3コマでの肘の底の移動を確認しました。v26の8.657→8.675→8.692秒では3→2px、同じ姿勢のv27の8.703→8.722→8.740秒では2→2pxです。比較したコマでは袖口と手首の隙間は見当たりませんでした。
 
 発話の3区間で測定した描画上の口の遅れは14〜20 msでした。実カメラや実マイクへの追従は今回の確認範囲外です。
 
-採用音声I付き実機動画（初回移行版には未同梱） · [v26とのコマ送り比較](preview/v26-v27-native-matched-frames.jpg) · [実機のコマと測定値](verification-native-elbow-comparison.json) · [音声同期の測定](verification-vts-voice-i.json)
+[採用音声I付き実機動画](preview/koyomi-v27-vtube-studio-voice-i.mp4) · [v26とのコマ送り比較](preview/v26-v27-native-matched-frames.jpg) · [実機のコマと測定値](verification-native-elbow-comparison.json) · [音声同期の測定](verification-vts-voice-i.json)
 
 ## モデルと利用条件
 

@@ -6,7 +6,7 @@
 
 v24では1.5にも1.0と同じ手前側の描画順キーを追加しました。モーションは8本すべてv23とバイト単位で一致します。Cubism Coreでおじぎ257点と他のモーション1,086点を比較し、頂点位置がv23とすべて一致しました。[Cubism Coreの検証結果](verification/core-continuity.json)
 
-Mac版VTube Studioの比較動画（初回移行版には未同梱）は左がv23、右がv24です。v23を確認したときと同じ固定画角で、等速と1/3倍速のおじぎを収録しました。動画は無音です。
+[Mac版VTube Studioの比較動画](preview/koyomi-bow-v23-v24-vts-native-comparison.mp4)は左がv23、右がv24です。v23を確認したときと同じ固定画角で、等速と1/3倍速のおじぎを収録しました。動画は無音です。
 
 | 動作時間 | 実機での確認結果 |
 | --- | --- |
@@ -19,7 +19,7 @@ Mac版VTube Studioの比較動画（初回移行版には未同梱）は左がv2
 
 Cubism編集用CMO3（初回移行版には未同梱） · [SDK 5.0 model3.json](runtime/koyomi-art-revision-v24/koyomi-art-revision-v24.model3.json)
 
-[採用音声I付き紹介動画](introduction/README.md)では自己紹介、手のひら返し、おじぎを全身と手元の拡大で確認できます。
+[採用音声I付き紹介動画](introduction/koyomi-v24-introduction-voice-i.mp4)（[時間別の内容と音声表記](introduction/README.md)）では自己紹介、手のひら返し、おじぎを全身と手元の拡大で確認できます。紹介動画の音声は **VOICEVOX:春日部つむぎ** です。[合成音声の利用条件](../../VOICE.md)が適用され、CC BY 4.0の対象外です。
 
 VTube Studioで使うには、`runtime/koyomi-art-revision-v24/` をフォルダーごとアプリの `Live2DModels` にコピーします。モデルを読み込んで「おじぎ」のホットキーを実行できます。
 
