@@ -8,6 +8,14 @@
 
 [開発版一覧](development/)には、通常版とは別に39件の実行モデルがあります。[自己紹介 v50](development/phase-2-5/point-intro-v50/) · [全身原画修正版 v24](development/art-revision-v24/) · [3Dボーン v2 r22](development/3d-bone-v2-r22/)
 
+## 通常版 v38 の編集原本を復元する
+
+1. [旧公開元のCMO3編集原本](https://github.com/tyamada/manga-prompt-kit/blob/e0fc708a20863d0e32aa4544b7db9c9e896f6db5/live2d/koyomi/source/koyomi-v38.cmo3)をダウンロードします。このリポジトリにはCMO3の通常版を同梱していません。
+2. 作業用コピーのルートを基準に、`source/koyomi-v38.cmo3` として保存します。[39層の統合PSD](source/koyomi-v38.psd) と [層一覧](source/layers.json) と同じフォルダーです。
+3. CMO3のSHA-256が `4263c1ef4c6f4526810d204f9f97ce25641bfd32703a0a598b80701a3cc16fc2` と一致することを確認し、コピーをCubism Editorで開きます。
+
+[固定版のPSD](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/source/koyomi-v38.psd)を個別に取得する場合は、`source/koyomi-v38.psd` に保存してください。現在の同梱ファイルは [SHA256SUMS](SHA256SUMS) で照合できます。[制作時の検証台帳](verification/files.json) は当時のファイル構成と照合値を記録しています。
+
 ## 全身原画版の配布ZIPと編集原本
 
 VTube Studio用のSDK 5.0モデルです。改訂版（migration-r1）では、旧ZIP内の `LICENSE.md` を移行先の利用条件に更新しました。モデルとモーションは旧ZIPと同じです。
