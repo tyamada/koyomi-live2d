@@ -1,5 +1,7 @@
 # 『ためし部』小坂こよみ Live2D
 
+[モデル紹介・表情の切り替え](https://tyamada.github.io/koyomi-live2d/) · [動作比較](https://tyamada.github.io/koyomi-live2d/#motions) · [利用条件](LICENSE.md)
+
 こまいろ日和（Komairo Hiyori）／校内くらし試作部が制作する、小坂こよみのLive2Dモデルと動作検証の記録です。
 
 通常版は **v38** です。[実行モデル一式](runtime/)を取得し、フォルダー構成を保ったまま Cubism Viewer で `runtime/koyomi.model3.json` を開いてください。[表情の一覧](preview/six-expressions.jpg)と[音声設定](audio/README.md)も参照できます。
