@@ -1,0 +1,21 @@
+# 『ためし部』小坂こよみ Live2D
+
+こまいろ日和（Komairo Hiyori）／校内くらし試作部が制作する、小坂こよみのLive2Dモデルと動作検証の記録です。
+
+通常版は **v38** です。[実行モデル一式](runtime/)を取得し、フォルダー構成を保ったまま Cubism Viewer で `runtime/koyomi.model3.json` を開いてください。[表情の一覧](preview/six-expressions.jpg)と[音声設定](audio/README.md)も参照できます。
+
+[開発版一覧](development/)には、通常版とは別に39件の実行モデルがあります。[自己紹介 v50](development/phase-2-5/point-intro-v50/) · [全身原画修正版 v24](development/art-revision-v24/) · [3Dボーン v2 r22](development/3d-bone-v2-r22/)
+
+動画・旧配布ZIP・編集用CMO3・一部の制作補助ファイルは初回移行版には含みません。制作記録には当時の構成や手順が残っています。実機動画は[従来のモデル紹介ページ](https://tyamada.github.io/manga-prompt-kit/#koyomi-vtube-studio)で確認できます。
+
+## 利用条件と表記
+
+- [利用条件](LICENSE.md)　独自のモデル、原画、モーション、映像などには、権利を保有する範囲で CC BY 4.0 を適用します。
+- [クレジットと表記例](CREDITS.md)　使用した素材の作者・出典・ライセンスを示し、変更した場合はその旨を明記してください。
+- [音声付き動画の索引](VOICE.md)　合成音声 **VOICEVOX:春日部つむぎ** は CC BY 4.0 の対象外です。索引は移行元の動画を扱い、単体音声は同梱しません。
+
+## ファイルの構成
+
+[原画と分割素材](source/) · [確認用画像](preview/) · [検証記録](verification/) · [制作資料](guides/) · [照合用SHA-256](SHA256SUMS)
+
+[GitHub Pages用のファイル](docs/)は、取得後に `docs/index.html` をブラウザで開いて確認できます。外部の動画・資料の閲覧にはネット接続が必要です。

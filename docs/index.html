@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小坂こよみ｜ためし部 Live2Dモデル</title>
+<meta name="description" content="小坂こよみの6つの表情とLive2Dモデルの導入方法。自己紹介やおじぎの実機比較、全身モデルの制作記録を紹介します。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="koyomi-vtube-studio">
+<header><nav><a class="logo" href="#koyomi-vtube-studio"><span aria-hidden="true">✿</span> ためし部</a><a href="#model">モデル</a><a href="#motions">動作比較</a><a href="#credit">利用条件</a></nav></header>
+<main>
+<section class="hero">
+<div><div class="label">KOSAKA KOYOMI　 /　 LIVE2D</div>
+<h1>小坂こよみ</h1>
+<p>『ためし部』のこよみが、笑ったり、気づいたり。<br>6つの表情を切り替えてみてください。</p>
+<a class="cta" href="#model">モデルを使う　 ↓</a><a class="sub" href="#motions">動きを見る</a></div>
+<div class="gallery"><div class="portrait" id="face" role="img" aria-label="こよみの表情　ノーマル"></div>
+<div class="switch" role="group" aria-label="表情を選ぶ"><button aria-pressed="true">ノーマル</button><button aria-pressed="false">嬉しい</button><button aria-pressed="false">びっくり</button><button aria-pressed="false">ひらめき</button><button aria-pressed="false">やってみよう！</button><button aria-pressed="false">気づいた</button></div>
+<noscript><a href="images/expressions.jpg">全表情の一覧を見る</a></noscript></div>
+</section>
+<section id="model"><div class="label">01　 /　 MODEL</div><h2>通常版を使う</h2>
+<div class="intro"><div><h3>小坂こよみ　v38</h3><p>通常版は顔の表情や視線を試せるモデルです。上の表情見本はモデルの静止画です。全身の動きは、下の開発版でご覧ください。</p>
+<a class="cta" href="https://github.com/tyamada/koyomi-live2d/tree/main/runtime">実行モデル一式を見る　↗</a></div>
+<ol><li>リポジトリを取得して、<code>runtime</code> フォルダーを開きます。</li><li>テクスチャやモーションの配置を保ったまま、Cubism Viewer で <code>koyomi.model3.json</code> を開きます。</li><li>音声は別途用意します。<a href="https://github.com/tyamada/koyomi-live2d/blob/main/audio/README.md">音声の設定方法</a>をご確認ください。</li></ol></div></section>
+<section id="motions"><div class="label">02　 /　 MOTION STUDIES</div><h2>動きの細部を見比べる</h2>
+<p>画像を選ぶと大きく表示できます。実機動画は旧公開ページの該当箇所に移動して再生できます。</p>
+<div class="cards"><article id="koyomi-point-intro-v50"><a href="images/point-intro-v50.jpg"><img src="images/point-intro-v50.jpg" alt="右腕を下ろすときのスカート脇の連続画像"></a><div class="label">自己紹介　v50</div><h3>袖の外に残る小片</h3><p>6.000秒と6.017秒の右腕を比較。こぶしの軌道を保ちながら、スカート脇の小片を取り除きました。</p><div class="actions"><a id="koyomi-point-intro-v50-video" href="https://tyamada.github.io/manga-prompt-kit/#koyomi-point-intro-v50-video">実機比較動画 ↗</a><a href="https://github.com/tyamada/koyomi-live2d/blob/main/development/phase-2-5/point-intro-v50/README.md">検証記録</a></div></article>
+<article id="koyomi-point-intro-v23"><a href="images/point-intro-v23.jpg"><img src="images/point-intro-v23.jpg" alt="指を伸ばし始めるときの輪郭の拡大比較"></a><div class="label">指立て　v23</div><h3>指をほどく瞬間</h3><p>4.483〜4.550秒の5コマを調整。曲げた指の内側で二重に見えていた線を描き直しました。</p><div class="actions"><a id="koyomi-point-intro-v23-video" href="https://tyamada.github.io/manga-prompt-kit/#koyomi-point-intro-v23-video">実機比較動画 ↗</a><a href="https://github.com/tyamada/koyomi-live2d/blob/main/development/phase-2-5/point-intro-v23/README.md">検証記録</a></div></article>
+<article id="koyomi-showcase-shadow-density"><a href="images/showcase-shadow-density.jpg"><img src="images/showcase-shadow-density.jpg" alt="おじぎの姿勢で胸元の影を並べた画像"></a><div class="label">おじぎ</div><h3>胸元の影の濃さ</h3><p>おじぎの深い姿勢で、原画と胸元の布の色を比較。ボタンや折り目を保ち、影の内側の色を調整しました。</p><div class="actions"><a id="koyomi-showcase-shadow-density-video" href="https://tyamada.github.io/manga-prompt-kit/#koyomi-showcase-shadow-density-video">実機比較動画 ↗</a><a href="https://github.com/tyamada/koyomi-live2d/blob/main/development/phase-2-5/showcase-shadow-density/README.md">検証記録</a></div></article>
+</div></section>
+<section id="history"><div class="label">03　 /　 ARCHIVE</div><h2>全身モデルと過去の試作</h2><article id="koyomi-v24-introduction"><h3>全身原画修正版 v24</h3><div><p>深くおじぎしたときに前腕や手が胴体の後ろへ隠れないよう、描画順を調整しました。</p><div class="actions"><a href="https://www.youtube.com/watch?v=9oYV-6olwFk">紹介動画 15.7秒 ↗</a><a href="https://github.com/tyamada/koyomi-live2d/blob/main/development/art-revision-v24/README.md">制作記録</a></div></div></article>
+<article id="koyomi-fullbody-v9"><h3>全身原画版 v9</h3><div><p>手のひらを返す途中に2枚の原画を加え、指先の線が重ならないようにしました。</p><div class="actions"><a id="koyomi-v9-introduction" href="https://tyamada.github.io/manga-prompt-kit/#koyomi-v9-introduction">紹介動画 19.4秒 ↗</a><a id="koyomi-fullbody-v9-video" href="https://tyamada.github.io/manga-prompt-kit/#koyomi-fullbody-v9-video">実機動画 約29秒 ↗</a><a href="https://github.com/tyamada/koyomi-live2d/blob/main/development/illustration-fullbody-v9/README.md">制作記録</a></div></div></article>
+<article id="koyomi-v27-introduction"><h3>VTube Studio 全身版 v27</h3><div><p>腕を曲げるときの右ひじの段差を、中間姿勢の原画に合わせて調整しました。</p><div class="actions"><a href="https://tyamada.github.io/manga-prompt-kit/#koyomi-v27-introduction">音声付き紹介 ↗</a><a href="https://github.com/tyamada/koyomi-live2d/blob/main/development/vts-sdk50-v27-sleeve-elbow-continuity/README.md">制作記録</a></div></div></article>
+<article id="koyomi-v3-tracking"><h3>VTube Studio v3・v2</h3><div><p>左右の眉を別々に動かしたときと、胴体を傾けたときの胸元の動きを比較できます。</p><div class="actions"><a id="koyomi-v3-voice-i-preview" href="https://tyamada.github.io/manga-prompt-kit/#koyomi-v3-voice-i-preview">通し再生 約9秒 ↗</a><a id="koyomi-v2-v3-comparison" href="https://tyamada.github.io/manga-prompt-kit/#koyomi-v2-v3-comparison">v2・v3比較 ↗</a><a href="https://github.com/tyamada/manga-prompt-kit/releases/tag/koyomi-vts-v2-short-blink">旧版の記録</a><a href="https://github.com/tyamada/koyomi-live2d/blob/main/development/vts-sdk50-v3-tracking/README.md">制作記録</a></div></div></article>
+</section>
+<section id="credit"><div class="label">04　 /　 CREDITS</div><h2>利用条件とクレジット</h2>
+<p>『ためし部』小坂こよみ　© 2026 こまいろ日和（Komairo Hiyori）／校内くらし試作部</p>
+<p>独自のモデル・画像・映像は、権利を保有する範囲で <a href="https://creativecommons.org/licenses/by/4.0/deed.ja">CC BY 4.0</a> です。作者、出典、ライセンスを示し、変更した場合はその旨を記載してください。</p>
+<p><strong>音声　VOICEVOX:春日部つむぎ</strong><br>合成音声は CC BY 4.0 の対象外です。<a href="https://voicevox.hiroshiba.jp/term/">VOICEVOX利用規約</a>と<a href="https://tsumugi-official.studio.site/rule">春日部つむぎ公式規約</a>をご確認ください。</p>
+<div class="actions"><a href="https://github.com/tyamada/koyomi-live2d/blob/main/LICENSE.md">利用条件</a><a href="https://github.com/tyamada/koyomi-live2d/blob/main/CREDITS.md">表記例</a><a href="https://github.com/tyamada/koyomi-live2d/blob/main/VOICE.md">音声付き動画一覧</a></div></section>
+</main><footer><a href="https://github.com/tyamada/koyomi-live2d">GitHub ↗</a><a href="#koyomi-vtube-studio">先頭へ ↑</a></footer>
+<script>
+const face=document.getElementById('face'), buttons=document.querySelectorAll('.switch button');
+buttons.forEach((b,i)=>b.addEventListener('click',()=>{
+ buttons.forEach(t=>t.setAttribute('aria-pressed',String(t===b)));
+ face.style.backgroundPosition=(i%3*50)+'% '+(i<3?0:92)+'%';
+ face.setAttribute('aria-label','こよみの表情　'+b.textContent);
+}));
+</script></body></html>

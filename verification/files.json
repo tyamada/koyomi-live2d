@@ -1,0 +1,2535 @@
+{
+  "version": "v38 adopted voice I; public runtime silent",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 22,
+      "sha256": "1c7147a812089f60b1527f02a150853761d50adc9e0de9b0968df6eb290af960"
+    },
+    {
+      "path": "CREDITS.md",
+      "bytes": 1630,
+      "sha256": "377f767d159908fe537e5e7a7f60e940b52c6c59d1ab23c44f4489217e6ff410"
+    },
+    {
+      "path": "LICENSE.md",
+      "bytes": 3320,
+      "sha256": "8267de325e3aedad08b425555388db10f650c56bb1b220dc9c0b6add9cb6ab3d"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3480,
+      "sha256": "6fff6e9b5f3180eb59990975584164ca6bbc03ebb3111ba3e490b64a98f8072a"
+    },
+    {
+      "path": "audio/README.md",
+      "bytes": 1423,
+      "sha256": "3d45d8e4ed9cccccc7c1fec2c58aeab5fa46e4699fee16cee60e6f29a02b34d9"
+    },
+    {
+      "path": "audio/script.txt",
+      "bytes": 162,
+      "sha256": "fac7510a8be06db1be56216b3a0574602bb49c3fee69818409e6cd04e9ba5979"
+    },
+    {
+      "path": "audio/self-introduction.audio-query.json",
+      "bytes": 14274,
+      "sha256": "7b294450812b3d1b15b131bcc2365aefd1784cd9e216a3731a029e71d6df5e69"
+    },
+    {
+      "path": "development/README.md",
+      "bytes": 1408,
+      "sha256": "4b713fe10d11df56ac4d988365515b5ca6acb3bd476274d12a3ee942b1f3023e"
+    },
+    {
+      "path": "development/full-body-hands/README.md",
+      "bytes": 1333,
+      "sha256": "ee93bc588e34483c49cbe5b16b06d2cc7543f110ddd7f230845f7136ceecea89"
+    },
+    {
+      "path": "development/full-body-hands/full-body-front-v1.png",
+      "bytes": 1257007,
+      "sha256": "0e35840326a57b73f8ae0a9956ab4b401ea8bd44893c176bd00aa490d4c1c443"
+    },
+    {
+      "path": "development/full-body-hands/generation.json",
+      "bytes": 823,
+      "sha256": "0afc707a7b48511104e8dfbc02cafa799b716dc8406e39029501b7c6ac61e43e"
+    },
+    {
+      "path": "development/full-body-hands/hand-pose-guide.png",
+      "bytes": 1316595,
+      "sha256": "e48ed1b0f6851e532441519d0300cc369cc8e963bd88603b8ef2929036ab815f"
+    },
+    {
+      "path": "development/v22-hair-profile/README.md",
+      "bytes": 1259,
+      "sha256": "8534497214cc97aac0a30c47486fbaa51b86dd5242abc31a04ffdf1111695fdf"
+    },
+    {
+      "path": "development/v22-hair-profile/hair-layer-inventory.jpg",
+      "bytes": 29800,
+      "sha256": "4d2f46906db297475ba01119194807517f516e92c1ef3f8d1ae390ea2fea13f5"
+    },
+    {
+      "path": "development/v22-hair-profile/hair-neutral-recomposite.png",
+      "bytes": 642648,
+      "sha256": "00b55c878f49a61301caed6925cb3ecc001d8acbda80b788e800d09715b85e17"
+    },
+    {
+      "path": "development/v22-hair-profile/reference/profile-drawing-draft.png",
+      "bytes": 2101899,
+      "sha256": "f02e20e538ab51c3efb82476894d3352460bb8d95ce724ad4d441d055c35dceb"
+    },
+    {
+      "path": "development/v22-hair-profile/source/hair-parts/60_Hair_Crown_Fixed.png",
+      "bytes": 219178,
+      "sha256": "1dad6b2dc5bacc6ffc41b357380bd85826f8e63ebe265f013aa26968fe6f036f"
+    },
+    {
+      "path": "development/v22-hair-profile/source/hair-parts/61_Hair_Outer_R.png",
+      "bytes": 100374,
+      "sha256": "b6b61337d71f4fdf16cfb0f6c633e0c47098c4ab6506ac5717072852f49b8d4f"
+    },
+    {
+      "path": "development/v22-hair-profile/source/hair-parts/61_Hair_Outer_R_境界.svg",
+      "bytes": 172,
+      "sha256": "99dcca57acf9ffcb166d15872076d3265421728122d57e18215a5ac1d24375bf"
+    },
+    {
+      "path": "development/v22-hair-profile/source/hair-parts/62_Hair_Side_R.png",
+      "bytes": 145791,
+      "sha256": "7e94eea99fed1aa1ec88205ead8bb2f78a0bd4fdce4c986e4523b5caa1294f07"
+    },
+    {
+      "path": "development/v22-hair-profile/source/hair-parts/62_Hair_Side_R_境界.svg",
+      "bytes": 200,
+      "sha256": "0f62e3ee6ce60f965eee34d0df5ffa3a3efe9dd78431a37e350265356ebab8ed"
+    },
+    {
+      "path": "development/v22-hair-profile/source/hair-parts/63_Hair_Bang_R.png",
+      "bytes": 76007,
+      "sha256": "9448918752d0f17bb8de54e74acd58a0e04159741808b4b44b4d8f96be31f121"
+    },
+    {
+      "path": "development/v22-hair-profile/source/hair-parts/63_Hair_Bang_R_境界.svg",
+      "bytes": 201,
+      "sha256": "8b547d105f290d51e481afc78316ee8ee1545964ea7f2f7675bf30cf56456385"
+    },
+    {
+      "path": "development/v22-hair-profile/source/hair-parts/64_Hair_Bang_C.png",
+      "bytes": 92153,
+      "sha256": "20b4c08433235b62d258c2c50f475ec6b121e5138460a2a1df2d44539fa28d99"
+    },
+    {
+      "path": "development/v22-hair-profile/source/hair-parts/64_Hair_Bang_C_境界.svg",
+      "bytes": 242,
+      "sha256": "f0f57ba110e963afd6f2731c77a05ca8bbfd70a9127983d6f9d30a3b6f0528e9"
+    },
+    {
+      "path": "development/v22-hair-profile/source/hair-parts/65_Hair_Side_L.png",
+      "bytes": 117682,
+      "sha256": "ee047503edfe311ca8efdbb8bbd07817d6a5dee6337732466933ad50a3d6c619"
+    },
+    {
+      "path": "development/v22-hair-profile/source/hair-parts/65_Hair_Side_L_境界.svg",
+      "bytes": 226,
+      "sha256": "c450f133817713107a2b3b046eea72c14238d3ea9b3350e2a14d852e76bbda85"
+    },
+    {
+      "path": "development/v22-hair-profile/source/hair-parts/66_Hair_Outer_L.png",
+      "bytes": 102181,
+      "sha256": "8a88a2207a7ce89a425cb5b94183d7a969f131a6d74b67624df6bc6dc4bb905a"
+    },
+    {
+      "path": "development/v22-hair-profile/source/hair-parts/66_Hair_Outer_L_境界.svg",
+      "bytes": 187,
+      "sha256": "d62b7990942334eddbc3e35be172b6a3825406bae82e6eec05f81b7fd0804867"
+    },
+    {
+      "path": "development/v22-hair-profile/source/hair-seven-layers.psd",
+      "bytes": 6098642,
+      "sha256": "5bfc4562d044e13ae5d605c2071d1e173ff4e2636e95de5b36cd50d92513aedd"
+    },
+    {
+      "path": "development/v22-hair-profile/source/koyomi-v22-work.cmo3",
+      "bytes": 7540387,
+      "sha256": "c3ab16f27107d852dd64b1799998c2a825dda5bb7f8557de4934892cd4b58169"
+    },
+    {
+      "path": "development/v22-hair-profile/source-check.json",
+      "bytes": 2137,
+      "sha256": "d100403c351253f12d5997bf5a14fd6512829095309439275698d12d2b5e654e"
+    },
+    {
+      "path": "development/v23-expression-study/README.md",
+      "bytes": 2896,
+      "sha256": "20b8c0edfbbae160cfe7262c4b6285327830eb7b0b255bf5fa1a66860790704d"
+    },
+    {
+      "path": "development/v23-expression-study/preview/showcase-30s-silent.mp4",
+      "bytes": 1332457,
+      "sha256": "5ff7b0fbe4fbe49749b44e70cb1b12a464dfd9b6ee66d1f4b3c086d9a289979a"
+    },
+    {
+      "path": "development/v23-expression-study/preview/showcase-30s.mp4",
+      "bytes": 1506973,
+      "sha256": "8b2a641df0f36970af7b2424d5566e15787c913288e5f64ce5a506ec426b29a0"
+    },
+    {
+      "path": "development/v23-expression-study/preview/six-expressions.jpg",
+      "bytes": 129658,
+      "sha256": "8772782eba200a7e9237120e9c71202ff2c7f018b67b03009642d684d94dcb48"
+    },
+    {
+      "path": "development/v23-expression-study/runtime/expressions/01_normal.exp3.json",
+      "bytes": 446,
+      "sha256": "4623ba9783324b4953c6cb4692dd8a734f7fe8437ffeb33a0ab9b0b155c20b26"
+    },
+    {
+      "path": "development/v23-expression-study/runtime/expressions/02_happy.exp3.json",
+      "bytes": 451,
+      "sha256": "557c2e9eb9366241849736d7852004f517c847be75292626a3621499cb642502"
+    },
+    {
+      "path": "development/v23-expression-study/runtime/expressions/03_surprised.exp3.json",
+      "bytes": 452,
+      "sha256": "686180f8411d03efcb7f5fc29dd2af5af7ffb9d9a9728cee6dd38122c00c82d8"
+    },
+    {
+      "path": "development/v23-expression-study/runtime/expressions/04_idea.exp3.json",
+      "bytes": 451,
+      "sha256": "a8469a1ae92a7293e6375ad31af0eb0cb578ee42c7ae76356a145d00c86c99e9"
+    },
+    {
+      "path": "development/v23-expression-study/runtime/expressions/05_lets_try.exp3.json",
+      "bytes": 448,
+      "sha256": "83e6d1a172ac1948b59758e0343ae82edb340846127216f7ca2dc034bbb78219"
+    },
+    {
+      "path": "development/v23-expression-study/runtime/expressions/06_noticed.exp3.json",
+      "bytes": 459,
+      "sha256": "a27d9c6351aaffbe2a2cef529fedc7032df6cfac97cdfb9e34e9f7cd385d0fe8"
+    },
+    {
+      "path": "development/v23-expression-study/runtime/koyomi.cdi3.json",
+      "bytes": 2321,
+      "sha256": "723800e151a95ccf1056a4c113a77a5cca62b34589419f30c8cf6c63750de764"
+    },
+    {
+      "path": "development/v23-expression-study/runtime/koyomi.moc3",
+      "bytes": 69056,
+      "sha256": "7e3b8cf4cce09a636635caad4a7ca0a76d7c43f7d1ba1234668189cf67a6e380"
+    },
+    {
+      "path": "development/v23-expression-study/runtime/koyomi.model3.json",
+      "bytes": 1252,
+      "sha256": "87df11ebcac87b910a5136892ad35032f898ebaab3bfa0b70f7f3eb583ce2243"
+    },
+    {
+      "path": "development/v23-expression-study/runtime/motions/showcase-30s.motion3.json",
+      "bytes": 25339,
+      "sha256": "6f966625907f36421d7bf1850bc7e249572ec39823d9ef98ae97cc60a8802ccf"
+    },
+    {
+      "path": "development/v23-expression-study/runtime/textures/texture_00.png",
+      "bytes": 1480695,
+      "sha256": "d42e49cc4fc35f248dbb21946a18f2faff353bfc787f570290d5254939f9a6aa"
+    },
+    {
+      "path": "development/v23-expression-study/scene.json",
+      "bytes": 1444,
+      "sha256": "4413ff30527ac83dcb09a2683309116855976afe4dd41536b0d16a4672b53610"
+    },
+    {
+      "path": "development/v23-expression-study/verification.json",
+      "bytes": 2921,
+      "sha256": "53552353da678cfd5bb196f22b910d5b1bae59c104cf9f2d3b399decc44273ea"
+    },
+    {
+      "path": "development/v32-profile-art/README.md",
+      "bytes": 2006,
+      "sha256": "21939976e671d29dc958c116392966f4bc090f3665ff048452cc644c3ecce7b8"
+    },
+    {
+      "path": "development/v32-profile-art/generation-notes.md",
+      "bytes": 1404,
+      "sha256": "aa69b75fe31e68216e72bcba4793ec78bfcd280df5ac664528e2d40fade97e92"
+    },
+    {
+      "path": "development/v32-profile-art/left45-left80-right80-candidates.png",
+      "bytes": 1491368,
+      "sha256": "56c9479b51d21b19e3e21ba93f0f191fcf5b576d6c4f8803ed33011c2d13b337"
+    },
+    {
+      "path": "development/v32-profile-art/right45-head-candidate.png",
+      "bytes": 1437958,
+      "sha256": "4687940f605a79614a24c45c04eaf96b5c36a43e899bc78aaa3af19e17b84586"
+    },
+    {
+      "path": "development/v32-profile-art/verification.json",
+      "bytes": 1157,
+      "sha256": "55ddd84ae7cc2b46130ff6feb46ec987e2d042a9f8465a762b45d219fc513354"
+    },
+    {
+      "path": "development/v32-profile-rig/CREDITS.md",
+      "bytes": 1713,
+      "sha256": "7e454eba7876835e200d06016d3922cd7e34fdd459eaf9837a9093b2e34511c1"
+    },
+    {
+      "path": "development/v32-profile-rig/LICENSE.md",
+      "bytes": 1764,
+      "sha256": "a3113085d7aaa2517c2992e021cf2335de8eccc9b99469d730935ab259b3f278"
+    },
+    {
+      "path": "development/v32-profile-rig/README.md",
+      "bytes": 5235,
+      "sha256": "6771fc3774bc48a0f9208801bbb83f3715c5515cd2fd2a2ffce07466dc94bb15"
+    },
+    {
+      "path": "development/v32-profile-rig/preview/profile-r45-six-expressions.jpg",
+      "bytes": 133661,
+      "sha256": "a575bfdce04f1d21eaec42c2575fe3317b34711cb7d65f174537648184440ac0"
+    },
+    {
+      "path": "development/v32-profile-rig/preview/showcase-30s-silent.mp4",
+      "bytes": 1442780,
+      "sha256": "c9feda14cd00f42fb76f60b96d974d2a0d083f737d88c84b00b2301c305ebbae"
+    },
+    {
+      "path": "development/v32-profile-rig/preview/showcase-30s.mp4",
+      "bytes": 1617102,
+      "sha256": "ca2d7d55badb5b0fe8535a459155f5038512d0be6e030e85675677928cf7d578"
+    },
+    {
+      "path": "development/v32-profile-rig/preview/showcase-r45-30s-silent.mp4",
+      "bytes": 1701449,
+      "sha256": "0c12bdfa334d0b7518a1d060c0e6ce457a17292aa19c70e8da25303908502b33"
+    },
+    {
+      "path": "development/v32-profile-rig/preview/showcase-r45-30s.mp4",
+      "bytes": 1875933,
+      "sha256": "1bc8dd0fa12d2f466e30223d6cda1cc8b01dbe23f8d131a8c2ae469ec27792ca"
+    },
+    {
+      "path": "development/v32-profile-rig/preview/six-expressions.jpg",
+      "bytes": 129955,
+      "sha256": "16cba6d55297476c3828628076e142eabee40f12ec76a38b220ea5664ac6f18b"
+    },
+    {
+      "path": "development/v32-profile-rig/runtime/expressions/01_normal.exp3.json",
+      "bytes": 1066,
+      "sha256": "60df07353446c4f4fe2348e17f6ebfdac755366d22c2ade1013d9e4f8b2717ee"
+    },
+    {
+      "path": "development/v32-profile-rig/runtime/expressions/02_happy.exp3.json",
+      "bytes": 1082,
+      "sha256": "5c2dc0d4a137376f01048eba7a3c2c02f26452768875af45831d22cf87d2461a"
+    },
+    {
+      "path": "development/v32-profile-rig/runtime/expressions/03_surprised.exp3.json",
+      "bytes": 1076,
+      "sha256": "cd35fb24cd70ee978cf8dd063f1f274a2c04195c8b2da734301833f60981bb09"
+    },
+    {
+      "path": "development/v32-profile-rig/runtime/expressions/04_idea.exp3.json",
+      "bytes": 1086,
+      "sha256": "4f7402d5becf909c6f754a771641f99507c7024a41aa5eed87a4b9eef9c5a281"
+    },
+    {
+      "path": "development/v32-profile-rig/runtime/expressions/05_lets_try.exp3.json",
+      "bytes": 1088,
+      "sha256": "c499a7f1c61d6dd76cc56b4c20f5eafe9e86bf58974fae088a3ca198032afee5"
+    },
+    {
+      "path": "development/v32-profile-rig/runtime/expressions/06_noticed.exp3.json",
+      "bytes": 1095,
+      "sha256": "f3069b2d68767c558a8ad78ab027f17a9fa3dda12a9dd40d881b0b60a357bd8e"
+    },
+    {
+      "path": "development/v32-profile-rig/runtime/koyomi-v32.cdi3.json",
+      "bytes": 2230,
+      "sha256": "2a9806c3013483261c491a44556df0ac36b8f8f76e9af9d747922ec642472dd8"
+    },
+    {
+      "path": "development/v32-profile-rig/runtime/koyomi-v32.moc3",
+      "bytes": 96832,
+      "sha256": "f91968a407d4703697f2fc734d91f674b8614bca6ab08ed7bc9430507d0816ee"
+    },
+    {
+      "path": "development/v32-profile-rig/runtime/koyomi-v32.model3.json",
+      "bytes": 2606,
+      "sha256": "b58e6d908b1311acdbc667c2aec255106deb79c769e3ccbddb3a191e4ae029d7"
+    },
+    {
+      "path": "development/v32-profile-rig/runtime/koyomi-v32.physics3.json",
+      "bytes": 8243,
+      "sha256": "845a8490d16d6ebabde515df8e22eb0ad3168a9fdf6e7cee4d372ffdbb887af0"
+    },
+    {
+      "path": "development/v32-profile-rig/runtime/motions/brow-angle-check.motion3.json",
+      "bytes": 1484,
+      "sha256": "ba1c8758270af7f98739b12a64afb67a360200315ba71a09210b50dfa908e16d"
+    },
+    {
+      "path": "development/v32-profile-rig/runtime/motions/brow-check.motion3.json",
+      "bytes": 1301,
+      "sha256": "e5e32dd1c70efe520dfff1cd3e77f92af1801c5d73cf0a3f2f88c071142b038e"
+    },
+    {
+      "path": "development/v32-profile-rig/runtime/motions/gaze-check.motion3.json",
+      "bytes": 2775,
+      "sha256": "63e1326959b50bd3edead07b3aee91622fad181ab020ec07e0129631e3c44cb5"
+    },
+    {
+      "path": "development/v32-profile-rig/runtime/motions/hair-strands-check.motion3.json",
+      "bytes": 130594,
+      "sha256": "6879c296f288e4915e5077e211cfdeeaae0e4ffa2193d0f0b1601a984094ebec"
+    },
+    {
+      "path": "development/v32-profile-rig/runtime/motions/head-turn-check.motion3.json",
+      "bytes": 4000,
+      "sha256": "a98ab5970429924944784540a3a6be1f9410cb0d6c4ae1b74246c243d5bb6d3d"
+    },
+    {
+      "path": "development/v32-profile-rig/runtime/motions/mouth-check.motion3.json",
+      "bytes": 1374,
+      "sha256": "f1c910cf6f37aad459ec7813e7d5158429c4d1b82033d9f744328b00468241f5"
+    },
+    {
+      "path": "development/v32-profile-rig/runtime/motions/physics-check.motion3.json",
+      "bytes": 1472,
+      "sha256": "633841e3bbd84fa4d9bd00d2f8e21a4d9d000396ed710fac03e087011fd0dd2a"
+    },
+    {
+      "path": "development/v32-profile-rig/runtime/motions/showcase-30s.motion3.json",
+      "bytes": 30028,
+      "sha256": "c5164b80d0863e4859d8964206444108b730fe00db54f54c93463b4e20aff560"
+    },
+    {
+      "path": "development/v32-profile-rig/runtime/motions/showcase-r45.motion3.json",
+      "bytes": 30184,
+      "sha256": "513913e3a6915f0d89b754853d1ac9075fbde2ad1bbc9c7c6b798ce8fb501cb4"
+    },
+    {
+      "path": "development/v32-profile-rig/runtime/textures/texture_00.png",
+      "bytes": 2507835,
+      "sha256": "f976db08f1775be222bcd849264d6de0f1db7c9fa87c6f430d4bb2c1c3ad5ceb"
+    },
+    {
+      "path": "development/v32-profile-rig/source/generation.json",
+      "bytes": 2434,
+      "sha256": "1944434260f2e9e28f0b5e790a4ac487478979e509d3d36b40f726472995d506"
+    },
+    {
+      "path": "development/v32-profile-rig/source/koyomi-v32.cmo3",
+      "bytes": 14480654,
+      "sha256": "c30bcbe8aadb6da374f37f0fa41ca2054353b315687ff1b4fd6b3995e7a3395e"
+    },
+    {
+      "path": "development/v32-profile-rig/source/koyomi-v32.psd",
+      "bytes": 15061102,
+      "sha256": "2b13a617bc00a05ccbd56144ea1817974e600a5d8dfec1e1c7b41027e3141ab1"
+    },
+    {
+      "path": "development/v32-profile-rig/source/preservation.json",
+      "bytes": 322,
+      "sha256": "bf974c7e945027c1703ce6b669ada4df66f63b0934da4765fff4abc5a91241aa"
+    },
+    {
+      "path": "development/v32-profile-rig/source/profile-r45/P32_R45_Back.png",
+      "bytes": 407302,
+      "sha256": "b4bd1b01143bb80530cbeb19906b2938315bcaa41909e747c9a1ec7da5393202"
+    },
+    {
+      "path": "development/v32-profile-rig/source/profile-r45/P32_R45_Face.png",
+      "bytes": 275128,
+      "sha256": "e4a71e9f5bfd2bf110a8aa6e4afc55d6e130c9be0efecf1704a2b07b6e0bede4"
+    },
+    {
+      "path": "development/v32-profile-rig/source/profile-r45/P32_R45_Front.png",
+      "bytes": 318880,
+      "sha256": "641c247253bd778d0dbcc664ebbf8f10f39b668d326a5c5f304bb1d52336ec00"
+    },
+    {
+      "path": "development/v32-profile-rig/source/profile-r45-add.psd",
+      "bytes": 5979490,
+      "sha256": "8ab0239c4d689a543ec9f098862f7fb2a2c0a2976cb669cd0d908930d0896c6d"
+    },
+    {
+      "path": "development/v32-profile-rig/source/profile-r45-composite.png",
+      "bytes": 914521,
+      "sha256": "4c1e55c26e28cd27108e9339a800493c7c78e8b47d7a59017fc4ef49b761e028"
+    },
+    {
+      "path": "development/v32-profile-rig/source/profile-source.json",
+      "bytes": 1338,
+      "sha256": "ff9dd597327abc879da8845214a7ec2836d1eb8ae2ecd89deffcb3cef323d84c"
+    },
+    {
+      "path": "development/v32-profile-rig/source/right45-refined.png",
+      "bytes": 1371032,
+      "sha256": "6df1f24a75d758e7143e0713fbd1edfe124bcd1eff506153268737144c54b31a"
+    },
+    {
+      "path": "development/v32-profile-rig/source/right45-underpaint.png",
+      "bytes": 1363614,
+      "sha256": "6415d631b666ffa31f01178f09bddde55eebdc68e2649a649a97297fca00f83d"
+    },
+    {
+      "path": "development/v32-profile-rig/verification/audio-capture-r45.json",
+      "bytes": 113,
+      "sha256": "41b31c6cfd0c73fc5e47ec65be8c1f4eaf06923e896f252b4f84eb31acea873f"
+    },
+    {
+      "path": "development/v32-profile-rig/verification/audio-capture.json",
+      "bytes": 113,
+      "sha256": "7c01ef775b8d3d3cc7d989245bf7ecb558c8314bdc8a9f13a5d0fca65e5ff541"
+    },
+    {
+      "path": "development/v32-profile-rig/verification/core.json",
+      "bytes": 840,
+      "sha256": "c89fc73345e808cf7d4ecfc94af5ba25dcb8131d7203b9d3e4ef4b0a6c6be7b8"
+    },
+    {
+      "path": "development/v32-profile-rig/verification/front-video-verification.json",
+      "bytes": 1068,
+      "sha256": "c0a1b545f775e0f9f57931b04c6579061e6bfb22758aacc61375955048034d0c"
+    },
+    {
+      "path": "development/v32-profile-rig/verification/motion-preservation.json",
+      "bytes": 1614,
+      "sha256": "9a567dd8834cc09120f3a132306e4e07b7c3a9c41bf862354816adba1caf46aa"
+    },
+    {
+      "path": "development/v32-profile-rig/verification/r45-video-verification.json",
+      "bytes": 1066,
+      "sha256": "b62a86f3828bbe12d7e1f577474fb1991db1b7a26dc3e5bc305fe6225d54139a"
+    },
+    {
+      "path": "development/v32-profile-rig/verification/runtime.json",
+      "bytes": 6639,
+      "sha256": "840cdf5c0493b719e6c02adb19d1068a65b4bdcea3ec6525ff2ad3d151cf382f"
+    },
+    {
+      "path": "development/v33-smooth-turn/CREDITS.md",
+      "bytes": 1741,
+      "sha256": "bc9628bc1b5c55335aa9f94c85f234f4a0a7a2efbe52cd9fee8a772f8def646a"
+    },
+    {
+      "path": "development/v33-smooth-turn/LICENSE.md",
+      "bytes": 1764,
+      "sha256": "30a0cd647fdeed20c05f6ee496e8b92f023afcf082f0bcdb734b030564fb4210"
+    },
+    {
+      "path": "development/v33-smooth-turn/README.md",
+      "bytes": 6029,
+      "sha256": "2c8a1210c4c1a70a8e74397e7e78085a71bba562bf108b8cb086966d42e5b0ed"
+    },
+    {
+      "path": "development/v33-smooth-turn/preview/profile-r45-six-expressions.jpg",
+      "bytes": 130918,
+      "sha256": "7347521f0b59a13ae87926bf0145537b59f4f00854fd5c9ccf62ee1eac7fd645"
+    },
+    {
+      "path": "development/v33-smooth-turn/preview/profile-turn-six-expressions.jpg",
+      "bytes": 130052,
+      "sha256": "865410d39152dff9c643a94a89b24ad6b8d35abb07493e085b3f8107e33d9cb6"
+    },
+    {
+      "path": "development/v33-smooth-turn/preview/showcase-r45-30s-silent.mp4",
+      "bytes": 1492141,
+      "sha256": "24089e420a76ee11f4b5e8ee04365c5f3059d21fcba6122e804153d7a58fb352"
+    },
+    {
+      "path": "development/v33-smooth-turn/preview/showcase-r45-30s.mp4",
+      "bytes": 1666635,
+      "sha256": "3a5f48b2ef45a19fd0b4645b12bf914c6694c6e3dcf1442f7c5d98bf9308f4e9"
+    },
+    {
+      "path": "development/v33-smooth-turn/preview/showcase-turn-30s-silent.mp4",
+      "bytes": 2738992,
+      "sha256": "4582c8c4eb51ebb398b0274b092d6cbc5bc41b1838f35b16c1da14c86162a48a"
+    },
+    {
+      "path": "development/v33-smooth-turn/preview/showcase-turn-30s.mp4",
+      "bytes": 2914334,
+      "sha256": "01a868b3befdc098be7f05a18193e2d2183d33eb5aacef50aeb3d6e3af0c9da7"
+    },
+    {
+      "path": "development/v33-smooth-turn/preview/smooth-turn-check.mp4",
+      "bytes": 1384933,
+      "sha256": "1ce9b8cd2253d1f604b63a70f8a7a7c42dc06859d7177fabd097deafa226bbd8"
+    },
+    {
+      "path": "development/v33-smooth-turn/preview/smooth-turn-comparison.jpg",
+      "bytes": 108610,
+      "sha256": "47336a12bb32839073e383d184102e3871652ff01ea6605e8fc1994271c572a8"
+    },
+    {
+      "path": "development/v33-smooth-turn/runtime/expressions/01_normal.exp3.json",
+      "bytes": 1066,
+      "sha256": "60df07353446c4f4fe2348e17f6ebfdac755366d22c2ade1013d9e4f8b2717ee"
+    },
+    {
+      "path": "development/v33-smooth-turn/runtime/expressions/02_happy.exp3.json",
+      "bytes": 1082,
+      "sha256": "5c2dc0d4a137376f01048eba7a3c2c02f26452768875af45831d22cf87d2461a"
+    },
+    {
+      "path": "development/v33-smooth-turn/runtime/expressions/03_surprised.exp3.json",
+      "bytes": 1076,
+      "sha256": "cd35fb24cd70ee978cf8dd063f1f274a2c04195c8b2da734301833f60981bb09"
+    },
+    {
+      "path": "development/v33-smooth-turn/runtime/expressions/04_idea.exp3.json",
+      "bytes": 1086,
+      "sha256": "4f7402d5becf909c6f754a771641f99507c7024a41aa5eed87a4b9eef9c5a281"
+    },
+    {
+      "path": "development/v33-smooth-turn/runtime/expressions/05_lets_try.exp3.json",
+      "bytes": 1088,
+      "sha256": "c499a7f1c61d6dd76cc56b4c20f5eafe9e86bf58974fae088a3ca198032afee5"
+    },
+    {
+      "path": "development/v33-smooth-turn/runtime/expressions/06_noticed.exp3.json",
+      "bytes": 1095,
+      "sha256": "f3069b2d68767c558a8ad78ab027f17a9fa3dda12a9dd40d881b0b60a357bd8e"
+    },
+    {
+      "path": "development/v33-smooth-turn/runtime/koyomi-v33.cdi3.json",
+      "bytes": 2177,
+      "sha256": "dc8365a4adc391d704d111e6a729191b5267794df1d97dcfab29242f7dde8ae5"
+    },
+    {
+      "path": "development/v33-smooth-turn/runtime/koyomi-v33.moc3",
+      "bytes": 84736,
+      "sha256": "8b480f9efbf88fb71581108dfc4e10b63df03e72337525a5be5af0dfe26a8f99"
+    },
+    {
+      "path": "development/v33-smooth-turn/runtime/koyomi-v33.model3.json",
+      "bytes": 2941,
+      "sha256": "9f1faefdfbe6905d91854493ae714482449976c09ae8b344b59378973b189faf"
+    },
+    {
+      "path": "development/v33-smooth-turn/runtime/koyomi-v33.physics3.json",
+      "bytes": 8243,
+      "sha256": "845a8490d16d6ebabde515df8e22eb0ad3168a9fdf6e7cee4d372ffdbb887af0"
+    },
+    {
+      "path": "development/v33-smooth-turn/runtime/motions/brow-angle-check.motion3.json",
+      "bytes": 1484,
+      "sha256": "ba1c8758270af7f98739b12a64afb67a360200315ba71a09210b50dfa908e16d"
+    },
+    {
+      "path": "development/v33-smooth-turn/runtime/motions/brow-check.motion3.json",
+      "bytes": 1301,
+      "sha256": "e5e32dd1c70efe520dfff1cd3e77f92af1801c5d73cf0a3f2f88c071142b038e"
+    },
+    {
+      "path": "development/v33-smooth-turn/runtime/motions/gaze-check.motion3.json",
+      "bytes": 2775,
+      "sha256": "63e1326959b50bd3edead07b3aee91622fad181ab020ec07e0129631e3c44cb5"
+    },
+    {
+      "path": "development/v33-smooth-turn/runtime/motions/hair-strands-check.motion3.json",
+      "bytes": 130594,
+      "sha256": "6879c296f288e4915e5077e211cfdeeaae0e4ffa2193d0f0b1601a984094ebec"
+    },
+    {
+      "path": "development/v33-smooth-turn/runtime/motions/head-turn-check.motion3.json",
+      "bytes": 4000,
+      "sha256": "a98ab5970429924944784540a3a6be1f9410cb0d6c4ae1b74246c243d5bb6d3d"
+    },
+    {
+      "path": "development/v33-smooth-turn/runtime/motions/mouth-check.motion3.json",
+      "bytes": 1374,
+      "sha256": "f1c910cf6f37aad459ec7813e7d5158429c4d1b82033d9f744328b00468241f5"
+    },
+    {
+      "path": "development/v33-smooth-turn/runtime/motions/physics-check.motion3.json",
+      "bytes": 1472,
+      "sha256": "633841e3bbd84fa4d9bd00d2f8e21a4d9d000396ed710fac03e087011fd0dd2a"
+    },
+    {
+      "path": "development/v33-smooth-turn/runtime/motions/showcase-30s.motion3.json",
+      "bytes": 30028,
+      "sha256": "c5164b80d0863e4859d8964206444108b730fe00db54f54c93463b4e20aff560"
+    },
+    {
+      "path": "development/v33-smooth-turn/runtime/motions/showcase-front.motion3.json",
+      "bytes": 30184,
+      "sha256": "48ec6b27232d880b8fae6c17e6db186746133c9bb63dc2a406c0805eb9fa07a3"
+    },
+    {
+      "path": "development/v33-smooth-turn/runtime/motions/showcase-r45.motion3.json",
+      "bytes": 30184,
+      "sha256": "513913e3a6915f0d89b754853d1ac9075fbde2ad1bbc9c7c6b798ce8fb501cb4"
+    },
+    {
+      "path": "development/v33-smooth-turn/runtime/motions/showcase-turn.motion3.json",
+      "bytes": 30985,
+      "sha256": "f8f1c9447f4f4839583d5f712acc291b90f92757d2f56368eb4953e1213004cf"
+    },
+    {
+      "path": "development/v33-smooth-turn/runtime/motions/smooth-turn-check.motion3.json",
+      "bytes": 3689,
+      "sha256": "801b9eeace0e3581172fe34de1b5f0e3d6ef3e6ced27576b7ae33a0a97a13f3b"
+    },
+    {
+      "path": "development/v33-smooth-turn/runtime/textures/texture_00.png",
+      "bytes": 2150398,
+      "sha256": "0126892e75aece8838ef0ed5046011b44a4cd64cbc28456e97c4fc9ecf15e0fa"
+    },
+    {
+      "path": "development/v33-smooth-turn/source/02_Body_Neck.png",
+      "bytes": 102439,
+      "sha256": "a8d62d18d933d4f147454bc8b83580810b2760c54f11bc405bd82b6bda54e54b"
+    },
+    {
+      "path": "development/v33-smooth-turn/source/02_Body_Neck.svg",
+      "bytes": 1833074,
+      "sha256": "32b2aa9c853647ed9bcc94e95dc69783cce269cff7021e6b15f31576ab9fb86e"
+    },
+    {
+      "path": "development/v33-smooth-turn/source/03_Skin_Head.png",
+      "bytes": 307632,
+      "sha256": "e6bd655e428d99f1b509047710248eba11e53fa93f912b181091d709b057d39d"
+    },
+    {
+      "path": "development/v33-smooth-turn/source/03_Skin_Head.svg",
+      "bytes": 3027433,
+      "sha256": "fa9a5da2c57ee704dbf7ef3c691bd3350e27793301b5baa14407122931901918"
+    },
+    {
+      "path": "development/v33-smooth-turn/source/baseline.json",
+      "bytes": 395,
+      "sha256": "4aeeb058bee1a09ba6f276a37fb30af59de89f67a2be192f294b9bbd938df251"
+    },
+    {
+      "path": "development/v33-smooth-turn/source/koyomi-v33.cmo3",
+      "bytes": 22384569,
+      "sha256": "c2afbb176421012bce1bd406f81b073db08d9ecf45f5ed4f8120d08fee3dbdc7"
+    },
+    {
+      "path": "development/v33-smooth-turn/source/koyomi-v33.psd",
+      "bytes": 13266094,
+      "sha256": "2a8e6d45ebc5f72d720afcc27ec8ea4b64a2073ab14ecb288ea06228cdad35bd"
+    },
+    {
+      "path": "development/v33-smooth-turn/source/neck-update-original-layers.psd",
+      "bytes": 11808530,
+      "sha256": "6a4cea7767a772f22ccfcff5763d72a4928cb1e9e36600b0b202eaa2d40d2079"
+    },
+    {
+      "path": "development/v33-smooth-turn/source/rig-notes.json",
+      "bytes": 1502,
+      "sha256": "b51d307bd0b20b4a47bfeda9f0ffbf1b3059cdf7f2c9b719d71b4fc7355927e7"
+    },
+    {
+      "path": "development/v33-smooth-turn/source/source-preservation.json",
+      "bytes": 573,
+      "sha256": "3f3f6cecae3f37b49f3011023e12c08cf9292cf89ae4968a29056fd1fb991c19"
+    },
+    {
+      "path": "development/v33-smooth-turn/verification/audio-capture-r45.json",
+      "bytes": 113,
+      "sha256": "f75d37d6fcaf60e4009644288e32d8cae0ceb7cceb2be02cda70b069b2dd6942"
+    },
+    {
+      "path": "development/v33-smooth-turn/verification/audio-capture-turn.json",
+      "bytes": 113,
+      "sha256": "e273786c6d9be1aefbf3e589b6e32c0bd205c8d052840e8c7b084443c1fe9b11"
+    },
+    {
+      "path": "development/v33-smooth-turn/verification/core.json",
+      "bytes": 1179,
+      "sha256": "87963299e129c98303cf35cba7f0802e9437eddf5386639c2f637bb06de6e0ba"
+    },
+    {
+      "path": "development/v33-smooth-turn/verification/editor-recovery.json",
+      "bytes": 349,
+      "sha256": "b93b503427a4f6f5b4998d636afa906678edc92abcaadf013cdce7f1b239ed58"
+    },
+    {
+      "path": "development/v33-smooth-turn/verification/motion-preservation.json",
+      "bytes": 1041,
+      "sha256": "e266ab80188b74c05920cdef8507099303ac0281c4167fcd92b89142efe372e9"
+    },
+    {
+      "path": "development/v33-smooth-turn/verification/r45-video-verification.json",
+      "bytes": 1066,
+      "sha256": "264cdc4b20ca4c79706eb3de1928085c8163210eab01092d9df3eb00437737cc"
+    },
+    {
+      "path": "development/v33-smooth-turn/verification/runtime.json",
+      "bytes": 7093,
+      "sha256": "911baa0654d46ef2e0ebb166d3392ce3fbd32cf2cc62d066975d1581c144e9b0"
+    },
+    {
+      "path": "development/v33-smooth-turn/verification/sweep-verification.json",
+      "bytes": 342,
+      "sha256": "619853e977d7ee6807dccac7680ca130985827cdc8cdbc01e45c683af6e7de51"
+    },
+    {
+      "path": "development/v33-smooth-turn/verification/turn-video-verification.json",
+      "bytes": 1066,
+      "sha256": "fe2d4b00e6661afa67fb58b28ce2368ee2d079f7999c2e0b4172b669953e7290"
+    },
+    {
+      "path": "development/v34-depth-study/CREDITS.md",
+      "bytes": 1806,
+      "sha256": "b90c615ca38f1376189ac577ae42bf581d7b9c816ab7b92eee7290ba74320016"
+    },
+    {
+      "path": "development/v34-depth-study/LICENSE.md",
+      "bytes": 1764,
+      "sha256": "30a0cd647fdeed20c05f6ee496e8b92f023afcf082f0bcdb734b030564fb4210"
+    },
+    {
+      "path": "development/v34-depth-study/README.md",
+      "bytes": 5639,
+      "sha256": "d7eb82965f6351362c05e0a6d1e0e60a3c4e0ebddd6e64b879e614c4f98cec4c"
+    },
+    {
+      "path": "development/v34-depth-study/preview/profile-r45-six-expressions.jpg",
+      "bytes": 130365,
+      "sha256": "023fd83a6aa247b74f6b880a50bd0bfb509d00a6bd9a7c014d262efb1623ec5c"
+    },
+    {
+      "path": "development/v34-depth-study/preview/profile-turn-six-expressions.jpg",
+      "bytes": 129763,
+      "sha256": "ea1db4fd056d67806e50020f5bd25a5f604a7ebb4a3020c874f477af157758c4"
+    },
+    {
+      "path": "development/v34-depth-study/preview/showcase-r45-30s-silent.mp4",
+      "bytes": 1477810,
+      "sha256": "504d06da82aa49c665ac8d0dbe9f0f92f521b845595cd34fd1b3920f04d99e63"
+    },
+    {
+      "path": "development/v34-depth-study/preview/showcase-r45-30s.mp4",
+      "bytes": 1653307,
+      "sha256": "e174fdcf0b4e6d37ca8e3f5bec9d0eaf4d97c50a8a1578378d6e054c7ba905b8"
+    },
+    {
+      "path": "development/v34-depth-study/preview/showcase-turn-30s-silent.mp4",
+      "bytes": 2746691,
+      "sha256": "dbcf109e801342c8c6bdf2cac877e384e99af79b59edc35829ff6f332a7d6e90"
+    },
+    {
+      "path": "development/v34-depth-study/preview/showcase-turn-30s.mp4",
+      "bytes": 2921359,
+      "sha256": "2670a68e411dd8c363274e7434f8428e6f2f960b976fc30ea5998e7d0fd1ab1b"
+    },
+    {
+      "path": "development/v34-depth-study/preview/smooth-turn-check.mp4",
+      "bytes": 1387121,
+      "sha256": "47eef335c0636fd1c1fafb4a5492bba47c0f5267da01c5f37bba8d7bead1ed42"
+    },
+    {
+      "path": "development/v34-depth-study/preview/smooth-turn-comparison.jpg",
+      "bytes": 108219,
+      "sha256": "171f81f5aeb5fe9261887d24f7c3ffc2e4c621ba1386e7fb8e56c231610b91cc"
+    },
+    {
+      "path": "development/v34-depth-study/preview/v33-v34-right-comparison.jpg",
+      "bytes": 86040,
+      "sha256": "c9d5b7bf420ede53de2fdbf2fe37be12e983663b0ce4dc2794f24bee85dceb84"
+    },
+    {
+      "path": "development/v34-depth-study/runtime/expressions/01_normal.exp3.json",
+      "bytes": 1066,
+      "sha256": "60df07353446c4f4fe2348e17f6ebfdac755366d22c2ade1013d9e4f8b2717ee"
+    },
+    {
+      "path": "development/v34-depth-study/runtime/expressions/02_happy.exp3.json",
+      "bytes": 1082,
+      "sha256": "5c2dc0d4a137376f01048eba7a3c2c02f26452768875af45831d22cf87d2461a"
+    },
+    {
+      "path": "development/v34-depth-study/runtime/expressions/03_surprised.exp3.json",
+      "bytes": 1076,
+      "sha256": "cd35fb24cd70ee978cf8dd063f1f274a2c04195c8b2da734301833f60981bb09"
+    },
+    {
+      "path": "development/v34-depth-study/runtime/expressions/04_idea.exp3.json",
+      "bytes": 1086,
+      "sha256": "4f7402d5becf909c6f754a771641f99507c7024a41aa5eed87a4b9eef9c5a281"
+    },
+    {
+      "path": "development/v34-depth-study/runtime/expressions/05_lets_try.exp3.json",
+      "bytes": 1088,
+      "sha256": "c499a7f1c61d6dd76cc56b4c20f5eafe9e86bf58974fae088a3ca198032afee5"
+    },
+    {
+      "path": "development/v34-depth-study/runtime/expressions/06_noticed.exp3.json",
+      "bytes": 1095,
+      "sha256": "f3069b2d68767c558a8ad78ab027f17a9fa3dda12a9dd40d881b0b60a357bd8e"
+    },
+    {
+      "path": "development/v34-depth-study/runtime/koyomi-v34.cdi3.json",
+      "bytes": 2239,
+      "sha256": "344f1d9b56d09ffab5a50a84c3f63950bf68b5778ecc40c75a824f2f52df0b13"
+    },
+    {
+      "path": "development/v34-depth-study/runtime/koyomi-v34.moc3",
+      "bytes": 93056,
+      "sha256": "70a1b027b1c186f92570b0c9fbe7c82308e288e71d6a71b061cceae94a62830e"
+    },
+    {
+      "path": "development/v34-depth-study/runtime/koyomi-v34.model3.json",
+      "bytes": 2941,
+      "sha256": "89520d213f0599e1452c7f3de005575acecc9843eefbc726966915590971c399"
+    },
+    {
+      "path": "development/v34-depth-study/runtime/koyomi-v34.physics3.json",
+      "bytes": 8243,
+      "sha256": "845a8490d16d6ebabde515df8e22eb0ad3168a9fdf6e7cee4d372ffdbb887af0"
+    },
+    {
+      "path": "development/v34-depth-study/runtime/motions/brow-angle-check.motion3.json",
+      "bytes": 1484,
+      "sha256": "ba1c8758270af7f98739b12a64afb67a360200315ba71a09210b50dfa908e16d"
+    },
+    {
+      "path": "development/v34-depth-study/runtime/motions/brow-check.motion3.json",
+      "bytes": 1301,
+      "sha256": "e5e32dd1c70efe520dfff1cd3e77f92af1801c5d73cf0a3f2f88c071142b038e"
+    },
+    {
+      "path": "development/v34-depth-study/runtime/motions/gaze-check.motion3.json",
+      "bytes": 2775,
+      "sha256": "63e1326959b50bd3edead07b3aee91622fad181ab020ec07e0129631e3c44cb5"
+    },
+    {
+      "path": "development/v34-depth-study/runtime/motions/hair-strands-check.motion3.json",
+      "bytes": 130594,
+      "sha256": "6879c296f288e4915e5077e211cfdeeaae0e4ffa2193d0f0b1601a984094ebec"
+    },
+    {
+      "path": "development/v34-depth-study/runtime/motions/head-turn-check.motion3.json",
+      "bytes": 4000,
+      "sha256": "a98ab5970429924944784540a3a6be1f9410cb0d6c4ae1b74246c243d5bb6d3d"
+    },
+    {
+      "path": "development/v34-depth-study/runtime/motions/mouth-check.motion3.json",
+      "bytes": 1374,
+      "sha256": "f1c910cf6f37aad459ec7813e7d5158429c4d1b82033d9f744328b00468241f5"
+    },
+    {
+      "path": "development/v34-depth-study/runtime/motions/physics-check.motion3.json",
+      "bytes": 1472,
+      "sha256": "633841e3bbd84fa4d9bd00d2f8e21a4d9d000396ed710fac03e087011fd0dd2a"
+    },
+    {
+      "path": "development/v34-depth-study/runtime/motions/showcase-30s.motion3.json",
+      "bytes": 30028,
+      "sha256": "c5164b80d0863e4859d8964206444108b730fe00db54f54c93463b4e20aff560"
+    },
+    {
+      "path": "development/v34-depth-study/runtime/motions/showcase-front.motion3.json",
+      "bytes": 30184,
+      "sha256": "48ec6b27232d880b8fae6c17e6db186746133c9bb63dc2a406c0805eb9fa07a3"
+    },
+    {
+      "path": "development/v34-depth-study/runtime/motions/showcase-r45.motion3.json",
+      "bytes": 30184,
+      "sha256": "513913e3a6915f0d89b754853d1ac9075fbde2ad1bbc9c7c6b798ce8fb501cb4"
+    },
+    {
+      "path": "development/v34-depth-study/runtime/motions/showcase-turn.motion3.json",
+      "bytes": 30985,
+      "sha256": "f8f1c9447f4f4839583d5f712acc291b90f92757d2f56368eb4953e1213004cf"
+    },
+    {
+      "path": "development/v34-depth-study/runtime/motions/smooth-turn-check.motion3.json",
+      "bytes": 3689,
+      "sha256": "801b9eeace0e3581172fe34de1b5f0e3d6ef3e6ced27576b7ae33a0a97a13f3b"
+    },
+    {
+      "path": "development/v34-depth-study/runtime/textures/texture_00.png",
+      "bytes": 2166731,
+      "sha256": "5fd394a524f460e23feebd7c6bcf949706cbd769541eefaf8cd923a4be4b2178"
+    },
+    {
+      "path": "development/v34-depth-study/source/02_Body_Neck.png",
+      "bytes": 102439,
+      "sha256": "a8d62d18d933d4f147454bc8b83580810b2760c54f11bc405bd82b6bda54e54b"
+    },
+    {
+      "path": "development/v34-depth-study/source/02_Body_Neck.svg",
+      "bytes": 1833074,
+      "sha256": "32b2aa9c853647ed9bcc94e95dc69783cce269cff7021e6b15f31576ab9fb86e"
+    },
+    {
+      "path": "development/v34-depth-study/source/03_Skin_Head.png",
+      "bytes": 307632,
+      "sha256": "e6bd655e428d99f1b509047710248eba11e53fa93f912b181091d709b057d39d"
+    },
+    {
+      "path": "development/v34-depth-study/source/03_Skin_Head.svg",
+      "bytes": 3027433,
+      "sha256": "fa9a5da2c57ee704dbf7ef3c691bd3350e27793301b5baa14407122931901918"
+    },
+    {
+      "path": "development/v34-depth-study/source/H34_FarEarCover.png",
+      "bytes": 18735,
+      "sha256": "18dcf0373da0f0992cc5676eb2a886c5e7bd4e79eb83e6b375cf7203c5442331"
+    },
+    {
+      "path": "development/v34-depth-study/source/H34_FarEarCover.svg",
+      "bytes": 293938,
+      "sha256": "e4ee79e9157e761fe2c2c47d376024b9e8d03c5ee281ebb98e3334451b745ed8"
+    },
+    {
+      "path": "development/v34-depth-study/source/N34_BridgeMask.png",
+      "bytes": 8085,
+      "sha256": "f0ab382be76c480ff73fdc91f8f92af403d030c8213b19e6c3965df17d2b11e4"
+    },
+    {
+      "path": "development/v34-depth-study/source/N34_BridgeMask.svg",
+      "bytes": 410496,
+      "sha256": "8620f81e53122e9485e4c439f2d7a59c523f68b6a9bfd523acf9a5c59ecce7d6"
+    },
+    {
+      "path": "development/v34-depth-study/source/baseline.json",
+      "bytes": 395,
+      "sha256": "4aeeb058bee1a09ba6f276a37fb30af59de89f67a2be192f294b9bbd938df251"
+    },
+    {
+      "path": "development/v34-depth-study/source/depth-overlap-add.psd",
+      "bytes": 4227518,
+      "sha256": "809b95f32c94c454daa0236e20026885d0f5c5953f68c8050b70ecc5e3834a93"
+    },
+    {
+      "path": "development/v34-depth-study/source/koyomi-v34.cmo3",
+      "bytes": 22445153,
+      "sha256": "937b188cf35eeedb63fa4a23b7747116e023726709c64248c096f6fe81fa2b8e"
+    },
+    {
+      "path": "development/v34-depth-study/source/koyomi-v34.psd",
+      "bytes": 13299162,
+      "sha256": "c592800d8de5d8bc76b40fc3cff9621bcb0773132befd93bfca095385b7c8c2e"
+    },
+    {
+      "path": "development/v34-depth-study/source/neck-update-original-layers.psd",
+      "bytes": 11808530,
+      "sha256": "6a4cea7767a772f22ccfcff5763d72a4928cb1e9e36600b0b202eaa2d40d2079"
+    },
+    {
+      "path": "development/v34-depth-study/source/overlap-source.json",
+      "bytes": 387,
+      "sha256": "8ab3ea7fffaea7a0c344bfce945cb8b885ee1ca21e61f45a5d335ba6d435bebb"
+    },
+    {
+      "path": "development/v34-depth-study/source/rig-notes.json",
+      "bytes": 1629,
+      "sha256": "6e9111434405aa263ca408900c4ad490a95d8c3fc98e41db916c7413d51533cd"
+    },
+    {
+      "path": "development/v34-depth-study/source/source-preservation.json",
+      "bytes": 149,
+      "sha256": "13aacc5db412d90709848273ee1ff85cf9aa5dc1ee730b61ce390e1734b55012"
+    },
+    {
+      "path": "development/v34-depth-study/source/v34-hair-reference.png",
+      "bytes": 110073,
+      "sha256": "ad1d2dcaab7eeffe4e2b140aa547af84c239fe4d44ca35bf58341b48d5332b6a"
+    },
+    {
+      "path": "development/v34-depth-study/verification/audio-capture-r45.json",
+      "bytes": 113,
+      "sha256": "d469585524a01ac57862422dd528699ce443ab535c51bcfdae339152810ac64e"
+    },
+    {
+      "path": "development/v34-depth-study/verification/audio-capture-turn.json",
+      "bytes": 113,
+      "sha256": "c1f077cfeee8b5d590d04425eb0e6a7b8f148a6b67616b26a76310102b7d8397"
+    },
+    {
+      "path": "development/v34-depth-study/verification/core.json",
+      "bytes": 1427,
+      "sha256": "983f58dc45d7abd3c3f487c23f16be5031c82dea765f3118e1509e4bff9f99b0"
+    },
+    {
+      "path": "development/v34-depth-study/verification/editor-roundtrip.json",
+      "bytes": 443,
+      "sha256": "21a4837490ef5465f3870e07536beb7bf0ad907f1fad48ebc9deaaec2a49c7b5"
+    },
+    {
+      "path": "development/v34-depth-study/verification/motion-preservation.json",
+      "bytes": 1361,
+      "sha256": "d0b88247c8a9843e74bb3e392c6b04ab7fecc10ef0dfb72d8a98be4c97a7f508"
+    },
+    {
+      "path": "development/v34-depth-study/verification/mouth-switch.json",
+      "bytes": 373,
+      "sha256": "62f3a6fd9d6296e79dbc43c925737f0579b4791f6b21903b00fa19afde29b404"
+    },
+    {
+      "path": "development/v34-depth-study/verification/overlap-core.json",
+      "bytes": 172,
+      "sha256": "6703a24ed667feeb80967eca2d29f1ac6879ab1baed56fccd2e2ca99e424ea6f"
+    },
+    {
+      "path": "development/v34-depth-study/verification/r45-video-verification.json",
+      "bytes": 1068,
+      "sha256": "6f03ad068527e29900019d4bcbf60cf09bdf99572abe1609b76b68db158467ee"
+    },
+    {
+      "path": "development/v34-depth-study/verification/runtime.json",
+      "bytes": 7148,
+      "sha256": "5919618c00a31ff481a4c4f7c2a956bb9d88b91d1896fc38fa54585ab4ce7744"
+    },
+    {
+      "path": "development/v34-depth-study/verification/sweep-verification.json",
+      "bytes": 342,
+      "sha256": "9e9d84032fb08e9738f48b427554c090bf903a3ba1f42ca0ca7ea4e00e38cfc6"
+    },
+    {
+      "path": "development/v34-depth-study/verification/turn-video-verification.json",
+      "bytes": 1065,
+      "sha256": "f5e6e786b6da690a68dfa09533a3fc735114a78352fa3c80101f4e49213b5bcf"
+    },
+    {
+      "path": "development/v34-depth-study/verification/v33-editor-recovery.json",
+      "bytes": 176,
+      "sha256": "299a23515e49ce21f363e7e7056cf48f5c27b52e7969fd1384bd6619c509a17e"
+    },
+    {
+      "path": "development/v35-left-turn-study/CREDITS.md",
+      "bytes": 1590,
+      "sha256": "01b0672588ce266b61416f516b7c07c0c7ee37a2d928aca16a98586969a37b4e"
+    },
+    {
+      "path": "development/v35-left-turn-study/LICENSE.md",
+      "bytes": 1761,
+      "sha256": "55d6678bd746d6aacb445e8edab7e42323702e941d6055c6c49b1c7e95965690"
+    },
+    {
+      "path": "development/v35-left-turn-study/README.md",
+      "bytes": 4645,
+      "sha256": "107e34d5146186de1c461380b1106ad5993712e7d86f35b8a04c5b382dec7d3d"
+    },
+    {
+      "path": "development/v35-left-turn-study/preview/profile-both-six-expressions.jpg",
+      "bytes": 129735,
+      "sha256": "5d9636a9db0bf6cfaceaa51a2bf2f7b6c9b267edaaea41cca88f8a9f5117d6d9"
+    },
+    {
+      "path": "development/v35-left-turn-study/preview/profile-l45-six-expressions.jpg",
+      "bytes": 131043,
+      "sha256": "943d99a1a3bb2b38a1be527ef5ee71eaf59ff3b98e3da19bd646197064c6a009"
+    },
+    {
+      "path": "development/v35-left-turn-study/preview/showcase-both-30s-silent.mp4",
+      "bytes": 2772744,
+      "sha256": "b1d7cee12c1a58ef062cc35bf4c3701eb38c4239fbc4562da558c5f5cfcd6da5"
+    },
+    {
+      "path": "development/v35-left-turn-study/preview/showcase-both-30s.mp4",
+      "bytes": 2946765,
+      "sha256": "d2f3c151f75f83c0a07175f60906f9a5024f743a2d59d594966876af68607d42"
+    },
+    {
+      "path": "development/v35-left-turn-study/preview/showcase-l45-30s-silent.mp4",
+      "bytes": 1626113,
+      "sha256": "4d83eec40d625b2b08330c2ccd66d295c938a5c1ae2cda25c2623e2c10edbcdc"
+    },
+    {
+      "path": "development/v35-left-turn-study/preview/showcase-l45-30s.mp4",
+      "bytes": 1800597,
+      "sha256": "439f153633fa7a6ad264c408531c12411ac99b4590d0002960454e0a129caa98"
+    },
+    {
+      "path": "development/v35-left-turn-study/preview/smooth-left-check.mp4",
+      "bytes": 1383150,
+      "sha256": "ec0eb427299db700638553172b97bd02f1862496edc3a6df11da71171564374a"
+    },
+    {
+      "path": "development/v35-left-turn-study/preview/smooth-left-comparison.jpg",
+      "bytes": 108362,
+      "sha256": "7b5c07a04c64e949a8b0cb3630bae4d5a955d24fcf8d945c21b502919cb19260"
+    },
+    {
+      "path": "development/v35-left-turn-study/runtime/expressions/01_normal.exp3.json",
+      "bytes": 1066,
+      "sha256": "60df07353446c4f4fe2348e17f6ebfdac755366d22c2ade1013d9e4f8b2717ee"
+    },
+    {
+      "path": "development/v35-left-turn-study/runtime/expressions/02_happy.exp3.json",
+      "bytes": 1082,
+      "sha256": "5c2dc0d4a137376f01048eba7a3c2c02f26452768875af45831d22cf87d2461a"
+    },
+    {
+      "path": "development/v35-left-turn-study/runtime/expressions/03_surprised.exp3.json",
+      "bytes": 1076,
+      "sha256": "cd35fb24cd70ee978cf8dd063f1f274a2c04195c8b2da734301833f60981bb09"
+    },
+    {
+      "path": "development/v35-left-turn-study/runtime/expressions/04_idea.exp3.json",
+      "bytes": 1086,
+      "sha256": "4f7402d5becf909c6f754a771641f99507c7024a41aa5eed87a4b9eef9c5a281"
+    },
+    {
+      "path": "development/v35-left-turn-study/runtime/expressions/05_lets_try.exp3.json",
+      "bytes": 1088,
+      "sha256": "c499a7f1c61d6dd76cc56b4c20f5eafe9e86bf58974fae088a3ca198032afee5"
+    },
+    {
+      "path": "development/v35-left-turn-study/runtime/expressions/06_noticed.exp3.json",
+      "bytes": 1095,
+      "sha256": "f3069b2d68767c558a8ad78ab027f17a9fa3dda12a9dd40d881b0b60a357bd8e"
+    },
+    {
+      "path": "development/v35-left-turn-study/runtime/koyomi-v35.cdi3.json",
+      "bytes": 2239,
+      "sha256": "344f1d9b56d09ffab5a50a84c3f63950bf68b5778ecc40c75a824f2f52df0b13"
+    },
+    {
+      "path": "development/v35-left-turn-study/runtime/koyomi-v35.moc3",
+      "bytes": 97600,
+      "sha256": "691edada03b3dab04cda2c0cd2a1cc39c476806cb79b44e6b612c9d2120cbc88"
+    },
+    {
+      "path": "development/v35-left-turn-study/runtime/koyomi-v35.model3.json",
+      "bytes": 3435,
+      "sha256": "0fd979fafa1088ae0f5d9c8ed1e1ce3ec58cdebff0b5a2777015ec8bf1ff1529"
+    },
+    {
+      "path": "development/v35-left-turn-study/runtime/koyomi-v35.physics3.json",
+      "bytes": 8243,
+      "sha256": "845a8490d16d6ebabde515df8e22eb0ad3168a9fdf6e7cee4d372ffdbb887af0"
+    },
+    {
+      "path": "development/v35-left-turn-study/runtime/motions/brow-angle-check.motion3.json",
+      "bytes": 1484,
+      "sha256": "ba1c8758270af7f98739b12a64afb67a360200315ba71a09210b50dfa908e16d"
+    },
+    {
+      "path": "development/v35-left-turn-study/runtime/motions/brow-check.motion3.json",
+      "bytes": 1301,
+      "sha256": "e5e32dd1c70efe520dfff1cd3e77f92af1801c5d73cf0a3f2f88c071142b038e"
+    },
+    {
+      "path": "development/v35-left-turn-study/runtime/motions/gaze-check.motion3.json",
+      "bytes": 2775,
+      "sha256": "63e1326959b50bd3edead07b3aee91622fad181ab020ec07e0129631e3c44cb5"
+    },
+    {
+      "path": "development/v35-left-turn-study/runtime/motions/hair-strands-check.motion3.json",
+      "bytes": 130594,
+      "sha256": "6879c296f288e4915e5077e211cfdeeaae0e4ffa2193d0f0b1601a984094ebec"
+    },
+    {
+      "path": "development/v35-left-turn-study/runtime/motions/head-turn-check.motion3.json",
+      "bytes": 4000,
+      "sha256": "a98ab5970429924944784540a3a6be1f9410cb0d6c4ae1b74246c243d5bb6d3d"
+    },
+    {
+      "path": "development/v35-left-turn-study/runtime/motions/mouth-check.motion3.json",
+      "bytes": 1374,
+      "sha256": "f1c910cf6f37aad459ec7813e7d5158429c4d1b82033d9f744328b00468241f5"
+    },
+    {
+      "path": "development/v35-left-turn-study/runtime/motions/physics-check.motion3.json",
+      "bytes": 1472,
+      "sha256": "633841e3bbd84fa4d9bd00d2f8e21a4d9d000396ed710fac03e087011fd0dd2a"
+    },
+    {
+      "path": "development/v35-left-turn-study/runtime/motions/showcase-30s.motion3.json",
+      "bytes": 30028,
+      "sha256": "c5164b80d0863e4859d8964206444108b730fe00db54f54c93463b4e20aff560"
+    },
+    {
+      "path": "development/v35-left-turn-study/runtime/motions/showcase-both.motion3.json",
+      "bytes": 31437,
+      "sha256": "6e6ed2e88cf4e918de9ea775f492fd52291ff3d2dc7126298dad13586befd5aa"
+    },
+    {
+      "path": "development/v35-left-turn-study/runtime/motions/showcase-front.motion3.json",
+      "bytes": 30184,
+      "sha256": "48ec6b27232d880b8fae6c17e6db186746133c9bb63dc2a406c0805eb9fa07a3"
+    },
+    {
+      "path": "development/v35-left-turn-study/runtime/motions/showcase-l45.motion3.json",
+      "bytes": 30186,
+      "sha256": "53cff57237c2d3f1f863701eda2c5a49f383e38b14dcbd93f905f932b1919b63"
+    },
+    {
+      "path": "development/v35-left-turn-study/runtime/motions/showcase-r45.motion3.json",
+      "bytes": 30184,
+      "sha256": "513913e3a6915f0d89b754853d1ac9075fbde2ad1bbc9c7c6b798ce8fb501cb4"
+    },
+    {
+      "path": "development/v35-left-turn-study/runtime/motions/showcase-turn.motion3.json",
+      "bytes": 30985,
+      "sha256": "f8f1c9447f4f4839583d5f712acc291b90f92757d2f56368eb4953e1213004cf"
+    },
+    {
+      "path": "development/v35-left-turn-study/runtime/motions/smooth-left-check.motion3.json",
+      "bytes": 3697,
+      "sha256": "c795716b113443d83f57ea70a1eaade315c4ffbffceb2ad359568efdc97938bb"
+    },
+    {
+      "path": "development/v35-left-turn-study/runtime/motions/smooth-turn-check.motion3.json",
+      "bytes": 3689,
+      "sha256": "801b9eeace0e3581172fe34de1b5f0e3d6ef3e6ced27576b7ae33a0a97a13f3b"
+    },
+    {
+      "path": "development/v35-left-turn-study/runtime/textures/texture_00.png",
+      "bytes": 2166731,
+      "sha256": "5fd394a524f460e23feebd7c6bcf949706cbd769541eefaf8cd923a4be4b2178"
+    },
+    {
+      "path": "development/v35-left-turn-study/source/koyomi-v35.cmo3",
+      "bytes": 22447171,
+      "sha256": "1155013d9daf05e64b17b50f446739ecd8449e8afb0669b18b3624de2ae2ca73"
+    },
+    {
+      "path": "development/v35-left-turn-study/source/koyomi-v35.psd",
+      "bytes": 13299162,
+      "sha256": "c592800d8de5d8bc76b40fc3cff9621bcb0773132befd93bfca095385b7c8c2e"
+    },
+    {
+      "path": "development/v35-left-turn-study/source/rig-notes-v35.json",
+      "bytes": 1212,
+      "sha256": "9af2e465fcf6b2f8be7d5cf4281e665d650a4032b78b2787167288ef593bacf0"
+    },
+    {
+      "path": "development/v35-left-turn-study/source/v35-preservation.json",
+      "bytes": 758,
+      "sha256": "f7d7c72637a04a96a9888d9757536eb63b6fe7f7ebc8cb090270984e9cb1aff0"
+    },
+    {
+      "path": "development/v35-left-turn-study/verification/audio-capture-both.json",
+      "bytes": 111,
+      "sha256": "6c39bc77524dbf4f647ea006e6af7ae701f45f3e87a207c89b508019cda55778"
+    },
+    {
+      "path": "development/v35-left-turn-study/verification/audio-capture-l45.json",
+      "bytes": 113,
+      "sha256": "9fb96b28b9b4337c6129be75141d1834fede02d86d76c085ef3350585c37e20e"
+    },
+    {
+      "path": "development/v35-left-turn-study/verification/both-video-verification.json",
+      "bytes": 1067,
+      "sha256": "dcdd9e1ce256c0b89c0a27bed18f401bc88fb2b5370a2285836bfa09339ffc45"
+    },
+    {
+      "path": "development/v35-left-turn-study/verification/core.json",
+      "bytes": 284,
+      "sha256": "5bef7099882e1a8a8d1e5d5fe72b9ece1ecd26fadefc65f0dd1c515f9f12ed2f"
+    },
+    {
+      "path": "development/v35-left-turn-study/verification/editor-roundtrip.json",
+      "bytes": 437,
+      "sha256": "84d0567c8d8decedc1cf76c9e0d5d716789d0d6cc34b6aece09fa8300bc24f4d"
+    },
+    {
+      "path": "development/v35-left-turn-study/verification/invariants.json",
+      "bytes": 758,
+      "sha256": "f7d7c72637a04a96a9888d9757536eb63b6fe7f7ebc8cb090270984e9cb1aff0"
+    },
+    {
+      "path": "development/v35-left-turn-study/verification/l45-video-verification.json",
+      "bytes": 1068,
+      "sha256": "94ee3c99e6b0efb6e9c2ceddd5265316ba83943340742e30eff9de6b34bb8ac0"
+    },
+    {
+      "path": "development/v35-left-turn-study/verification/sweep-verification.json",
+      "bytes": 344,
+      "sha256": "b90782f5b51e014ca3163016c09652433e92abde204602770ccf8695244350b3"
+    },
+    {
+      "path": "development/v36-left-depth-study/CREDITS.md",
+      "bytes": 1626,
+      "sha256": "07e417686a029f20a052235565bffda33cf7ca7acf344eed9fe091b7ed0ba61b"
+    },
+    {
+      "path": "development/v36-left-depth-study/LICENSE.md",
+      "bytes": 1764,
+      "sha256": "836c4aa00419aa5b77f4e3a3d5e06fe1eeef31772f2f58fdc9ec390ed7afb62c"
+    },
+    {
+      "path": "development/v36-left-depth-study/README.md",
+      "bytes": 6007,
+      "sha256": "1b5d5217b2512bf65d8427423b51a4a8bfb60bd7fdc43eb710d7da271b6fc1c9"
+    },
+    {
+      "path": "development/v36-left-depth-study/preview/blink-mouth-check.jpg",
+      "bytes": 213958,
+      "sha256": "454836b01d1d02cb91b3224f9a8065864006ff7e1969e43ff7ea1acc7620ba0a"
+    },
+    {
+      "path": "development/v36-left-depth-study/preview/profile-both-six-expressions.jpg",
+      "bytes": 129947,
+      "sha256": "222168cc674b4cb3978f0f1eb351f734500e5d79588e5cf8102c3d818e1b7eac"
+    },
+    {
+      "path": "development/v36-left-depth-study/preview/profile-l45-six-expressions.jpg",
+      "bytes": 131162,
+      "sha256": "797f9c4623dca010ca9f8c9c65b7eb8c406e76e70c0529a9a4f5707edffa095f"
+    },
+    {
+      "path": "development/v36-left-depth-study/preview/showcase-both-30s-silent.mp4",
+      "bytes": 2759202,
+      "sha256": "cddc5267456fa35d56a3f582a4aea877120b9878cadd95daea9051e88d5111ae"
+    },
+    {
+      "path": "development/v36-left-depth-study/preview/showcase-both-30s.mp4",
+      "bytes": 2934214,
+      "sha256": "0299c7c543b7d16d63493a5b14d2bff8876e2eaf73769834fc5b49013aebd148"
+    },
+    {
+      "path": "development/v36-left-depth-study/preview/showcase-l45-30s-silent.mp4",
+      "bytes": 1636677,
+      "sha256": "54959049c39a2a55535aaef1506c9b4152bfac83e2d27ba647313d9c98131620"
+    },
+    {
+      "path": "development/v36-left-depth-study/preview/showcase-l45-30s.mp4",
+      "bytes": 1812063,
+      "sha256": "d016e6416e46c53b54665c456b63865aa6b4810dae906dc574dffa717f606bf2"
+    },
+    {
+      "path": "development/v36-left-depth-study/preview/smooth-left-check.mp4",
+      "bytes": 1396578,
+      "sha256": "ad1a0c4e791e67486db25600703d6e062b8825176621387ba4f779e71f7976fb"
+    },
+    {
+      "path": "development/v36-left-depth-study/preview/smooth-left-comparison.jpg",
+      "bytes": 108357,
+      "sha256": "67ebc6647a9606ab5a27407d6ecc32e2e3803df4475f7788bf8ed51915ad0bf1"
+    },
+    {
+      "path": "development/v36-left-depth-study/preview/v35-v36-left-comparison.jpg",
+      "bytes": 44902,
+      "sha256": "97ee61ae84be31b937bed3ce32ff7077e9b6ade908fd3ff53a4dd7940be25ae8"
+    },
+    {
+      "path": "development/v36-left-depth-study/runtime/expressions/01_normal.exp3.json",
+      "bytes": 1066,
+      "sha256": "60df07353446c4f4fe2348e17f6ebfdac755366d22c2ade1013d9e4f8b2717ee"
+    },
+    {
+      "path": "development/v36-left-depth-study/runtime/expressions/02_happy.exp3.json",
+      "bytes": 1082,
+      "sha256": "5c2dc0d4a137376f01048eba7a3c2c02f26452768875af45831d22cf87d2461a"
+    },
+    {
+      "path": "development/v36-left-depth-study/runtime/expressions/03_surprised.exp3.json",
+      "bytes": 1076,
+      "sha256": "cd35fb24cd70ee978cf8dd063f1f274a2c04195c8b2da734301833f60981bb09"
+    },
+    {
+      "path": "development/v36-left-depth-study/runtime/expressions/04_idea.exp3.json",
+      "bytes": 1086,
+      "sha256": "4f7402d5becf909c6f754a771641f99507c7024a41aa5eed87a4b9eef9c5a281"
+    },
+    {
+      "path": "development/v36-left-depth-study/runtime/expressions/05_lets_try.exp3.json",
+      "bytes": 1088,
+      "sha256": "c499a7f1c61d6dd76cc56b4c20f5eafe9e86bf58974fae088a3ca198032afee5"
+    },
+    {
+      "path": "development/v36-left-depth-study/runtime/expressions/06_noticed.exp3.json",
+      "bytes": 1095,
+      "sha256": "f3069b2d68767c558a8ad78ab027f17a9fa3dda12a9dd40d881b0b60a357bd8e"
+    },
+    {
+      "path": "development/v36-left-depth-study/runtime/koyomi-v36.cdi3.json",
+      "bytes": 2300,
+      "sha256": "d9dacf003b8ae77d0f4b99d320762aae092f7858b0e38d6aee1d59c03f4e605c"
+    },
+    {
+      "path": "development/v36-left-depth-study/runtime/koyomi-v36.moc3",
+      "bytes": 105536,
+      "sha256": "9157554ee946b60a2a4c56449352c5518a2fe9f9f4f3d183fa78e1d24bec6d2c"
+    },
+    {
+      "path": "development/v36-left-depth-study/runtime/koyomi-v36.model3.json",
+      "bytes": 3435,
+      "sha256": "2194608e87a30aca01a4721eb879af82d232d0e2d768ae0d3f12bc72c53e63dd"
+    },
+    {
+      "path": "development/v36-left-depth-study/runtime/koyomi-v36.physics3.json",
+      "bytes": 8243,
+      "sha256": "845a8490d16d6ebabde515df8e22eb0ad3168a9fdf6e7cee4d372ffdbb887af0"
+    },
+    {
+      "path": "development/v36-left-depth-study/runtime/motions/brow-angle-check.motion3.json",
+      "bytes": 1484,
+      "sha256": "ba1c8758270af7f98739b12a64afb67a360200315ba71a09210b50dfa908e16d"
+    },
+    {
+      "path": "development/v36-left-depth-study/runtime/motions/brow-check.motion3.json",
+      "bytes": 1301,
+      "sha256": "e5e32dd1c70efe520dfff1cd3e77f92af1801c5d73cf0a3f2f88c071142b038e"
+    },
+    {
+      "path": "development/v36-left-depth-study/runtime/motions/gaze-check.motion3.json",
+      "bytes": 2775,
+      "sha256": "63e1326959b50bd3edead07b3aee91622fad181ab020ec07e0129631e3c44cb5"
+    },
+    {
+      "path": "development/v36-left-depth-study/runtime/motions/hair-strands-check.motion3.json",
+      "bytes": 130594,
+      "sha256": "6879c296f288e4915e5077e211cfdeeaae0e4ffa2193d0f0b1601a984094ebec"
+    },
+    {
+      "path": "development/v36-left-depth-study/runtime/motions/head-turn-check.motion3.json",
+      "bytes": 4000,
+      "sha256": "a98ab5970429924944784540a3a6be1f9410cb0d6c4ae1b74246c243d5bb6d3d"
+    },
+    {
+      "path": "development/v36-left-depth-study/runtime/motions/mouth-check.motion3.json",
+      "bytes": 1374,
+      "sha256": "f1c910cf6f37aad459ec7813e7d5158429c4d1b82033d9f744328b00468241f5"
+    },
+    {
+      "path": "development/v36-left-depth-study/runtime/motions/physics-check.motion3.json",
+      "bytes": 1472,
+      "sha256": "633841e3bbd84fa4d9bd00d2f8e21a4d9d000396ed710fac03e087011fd0dd2a"
+    },
+    {
+      "path": "development/v36-left-depth-study/runtime/motions/showcase-30s.motion3.json",
+      "bytes": 30028,
+      "sha256": "c5164b80d0863e4859d8964206444108b730fe00db54f54c93463b4e20aff560"
+    },
+    {
+      "path": "development/v36-left-depth-study/runtime/motions/showcase-both.motion3.json",
+      "bytes": 31437,
+      "sha256": "6e6ed2e88cf4e918de9ea775f492fd52291ff3d2dc7126298dad13586befd5aa"
+    },
+    {
+      "path": "development/v36-left-depth-study/runtime/motions/showcase-front.motion3.json",
+      "bytes": 30184,
+      "sha256": "48ec6b27232d880b8fae6c17e6db186746133c9bb63dc2a406c0805eb9fa07a3"
+    },
+    {
+      "path": "development/v36-left-depth-study/runtime/motions/showcase-l45.motion3.json",
+      "bytes": 30186,
+      "sha256": "53cff57237c2d3f1f863701eda2c5a49f383e38b14dcbd93f905f932b1919b63"
+    },
+    {
+      "path": "development/v36-left-depth-study/runtime/motions/showcase-r45.motion3.json",
+      "bytes": 30184,
+      "sha256": "513913e3a6915f0d89b754853d1ac9075fbde2ad1bbc9c7c6b798ce8fb501cb4"
+    },
+    {
+      "path": "development/v36-left-depth-study/runtime/motions/showcase-turn.motion3.json",
+      "bytes": 30985,
+      "sha256": "f8f1c9447f4f4839583d5f712acc291b90f92757d2f56368eb4953e1213004cf"
+    },
+    {
+      "path": "development/v36-left-depth-study/runtime/motions/smooth-left-check.motion3.json",
+      "bytes": 3697,
+      "sha256": "c795716b113443d83f57ea70a1eaade315c4ffbffceb2ad359568efdc97938bb"
+    },
+    {
+      "path": "development/v36-left-depth-study/runtime/motions/smooth-turn-check.motion3.json",
+      "bytes": 3689,
+      "sha256": "801b9eeace0e3581172fe34de1b5f0e3d6ef3e6ced27576b7ae33a0a97a13f3b"
+    },
+    {
+      "path": "development/v36-left-depth-study/runtime/textures/texture_00.png",
+      "bytes": 2185439,
+      "sha256": "f1321069d8c991c27eb635331d0568eb63650aa2d56e544a218b0766d59af0a6"
+    },
+    {
+      "path": "development/v36-left-depth-study/source/H36_LeftEarCover.png",
+      "bytes": 19141,
+      "sha256": "0c06e2850b9f0fe44db0797713276a5f0d4b13cb9da96306fe918a873e84fe3e"
+    },
+    {
+      "path": "development/v36-left-depth-study/source/H36_LeftEarCover.svg",
+      "bytes": 371234,
+      "sha256": "4fe892b5c2df91b9b69d991784b99a2b86efe65c9c07fbf521c02d0feae394ac"
+    },
+    {
+      "path": "development/v36-left-depth-study/source/N36_LeftBridge.png",
+      "bytes": 7846,
+      "sha256": "92863e9b48e620840ab8cb8e83948db7819cbc5ec19508e53b4c5720e76c905f"
+    },
+    {
+      "path": "development/v36-left-depth-study/source/N36_LeftBridge.svg",
+      "bytes": 408779,
+      "sha256": "7d9f8fbfb152cf603ddcb46cd9e60441926eb90cff9d28adc7c82097be31f603"
+    },
+    {
+      "path": "development/v36-left-depth-study/source/koyomi-v36.cmo3",
+      "bytes": 22512525,
+      "sha256": "4263c1ef4c6f4526810d204f9f97ce25641bfd32703a0a598b80701a3cc16fc2"
+    },
+    {
+      "path": "development/v36-left-depth-study/source/koyomi-v36.psd",
+      "bytes": 13331314,
+      "sha256": "752b277d21cf8f736772d89fca1591a9563b8792c877dedf12aa2429d7c5a890"
+    },
+    {
+      "path": "development/v36-left-depth-study/source/left-overlap-add.psd",
+      "bytes": 4226602,
+      "sha256": "cb61590afec10fb2d7f8996a1635640027322c9aeeb156893b360897a8eb6202"
+    },
+    {
+      "path": "development/v36-left-depth-study/source/left-overlap-source.json",
+      "bytes": 484,
+      "sha256": "6be8e0ad534a5780a87a801fa059e56593bb3849c89ab9f3fa7e7ebdb51457f2"
+    },
+    {
+      "path": "development/v36-left-depth-study/source/rig-notes-v36.json",
+      "bytes": 2387,
+      "sha256": "e6ee203e74039a1347580ffe96aa6b3e017ebbf88777c682fd25954e5c29c8c2"
+    },
+    {
+      "path": "development/v36-left-depth-study/source/v36-preservation.json",
+      "bytes": 526,
+      "sha256": "03dd58a1976401ef96300de9c052964f02b62f36df6fa3a7d02c30376091cd8c"
+    },
+    {
+      "path": "development/v36-left-depth-study/verification/atlas-preservation.json",
+      "bytes": 350,
+      "sha256": "71ab881eccff7a43db673775d592bac99df8ff88d2b976228aa7bbf222cc73b8"
+    },
+    {
+      "path": "development/v36-left-depth-study/verification/audio-capture-both.json",
+      "bytes": 113,
+      "sha256": "74596499aa2114d6dd96d32dc9efd8ba6b59ac36a1f44c00dcd12a173049f458"
+    },
+    {
+      "path": "development/v36-left-depth-study/verification/audio-capture-l45.json",
+      "bytes": 113,
+      "sha256": "f48d6337f796cb304d83c6a7e5fd6ea8818b56018c967a7c1d3245c51c924ad0"
+    },
+    {
+      "path": "development/v36-left-depth-study/verification/both-video-verification.json",
+      "bytes": 1065,
+      "sha256": "61b587829af699f89a937600075fe4afbb209b2446d4b415192870fe200c94f5"
+    },
+    {
+      "path": "development/v36-left-depth-study/verification/closed-mesh-coverage.json",
+      "bytes": 415,
+      "sha256": "18a9a63f7abed6a05f91a3531f652ce4153a827bac87f212991cb74a4c48f290"
+    },
+    {
+      "path": "development/v36-left-depth-study/verification/core.json",
+      "bytes": 352,
+      "sha256": "56a97d32855ac46755528d4d66e62335ef60458c6c11788a7840e603ce9ed8f1"
+    },
+    {
+      "path": "development/v36-left-depth-study/verification/editor-roundtrip.json",
+      "bytes": 437,
+      "sha256": "4c399091bcc992f46a2b475b013e2c7cec699fe70cc59700c883ec8edb9bdeab"
+    },
+    {
+      "path": "development/v36-left-depth-study/verification/invariants.json",
+      "bytes": 526,
+      "sha256": "03dd58a1976401ef96300de9c052964f02b62f36df6fa3a7d02c30376091cd8c"
+    },
+    {
+      "path": "development/v36-left-depth-study/verification/l45-video-verification.json",
+      "bytes": 1064,
+      "sha256": "57f515053bed50fa7b762e6d90171ff7bf51f90459b0db1d791d53da748d407b"
+    },
+    {
+      "path": "development/v36-left-depth-study/verification/motion-preservation.json",
+      "bytes": 1324,
+      "sha256": "6bfd4f238136b6ac479508f93f0d149bde8edbd3b09f3b8c5cb620712b7eea51"
+    },
+    {
+      "path": "development/v36-left-depth-study/verification/sweep-verification.json",
+      "bytes": 346,
+      "sha256": "cf9ec1141dfafb5daff47e7e488a6765fa86561086d3b34832008aa7002eaf16"
+    },
+    {
+      "path": "development/v37-right80-study/LICENSE.md",
+      "bytes": 1678,
+      "sha256": "47381eed4b3d78e15815e4f413f7853cd4814a3d6428f87e04ceb3aa82ff0bc4"
+    },
+    {
+      "path": "development/v37-right80-study/README.md",
+      "bytes": 2784,
+      "sha256": "919cd7ddc6e39754317ad47a88bce8197d65442344d5415c785db624754cdf73"
+    },
+    {
+      "path": "development/v37-right80-study/generation-notes.md",
+      "bytes": 2968,
+      "sha256": "bd355b0854e1dc4d21325573aa3eea54603974f1d9b772f6356738eb35d20ee4"
+    },
+    {
+      "path": "development/v37-right80-study/right80-states-check.mp4",
+      "bytes": 168511,
+      "sha256": "8302a4cd993e19e2680444879d12274895b1a98ea6341c34f232f81890727238"
+    },
+    {
+      "path": "development/v37-right80-study/right80-states.jpg",
+      "bytes": 74879,
+      "sha256": "aae3409f2a01841752d6e278a32828925dc0b278f2d86b5ce1b6cc405804f996"
+    },
+    {
+      "path": "development/v37-right80-study/runtime/koyomi-v37-right80-study.2048/texture_00.png",
+      "bytes": 1676029,
+      "sha256": "4a48eca729a81835c2cad8d3bab48b53f55fa06743ec6b51e4c8c2504a70f50a"
+    },
+    {
+      "path": "development/v37-right80-study/runtime/koyomi-v37-right80-study.cdi3.json",
+      "bytes": 2226,
+      "sha256": "46f693beb7ea44d19af1f8152b36b2d21957c3127c11274ccc1dbdd53334a646"
+    },
+    {
+      "path": "development/v37-right80-study/runtime/koyomi-v37-right80-study.moc3",
+      "bytes": 14528,
+      "sha256": "8013d1443fb5ba95d15c0d886b1d9f47424b6ecd77c5813df70b782292d22d5b"
+    },
+    {
+      "path": "development/v37-right80-study/runtime/koyomi-v37-right80-study.model3.json",
+      "bytes": 534,
+      "sha256": "0bf0d044cdb0ace39a194b7f4ca12f41ed634cca64a798a35b7a17c441079478"
+    },
+    {
+      "path": "development/v37-right80-study/runtime/right80-states.motion3.json",
+      "bytes": 795,
+      "sha256": "bb5ca7fbf86fb0327fea39896bb492f04f0093528f384058c84447423916d08e"
+    },
+    {
+      "path": "development/v37-right80-study/runtime-verification.json",
+      "bytes": 8576,
+      "sha256": "43f464e5488b93b90efc830244077ba1c71e6d305b75a327e2b631519748e432"
+    },
+    {
+      "path": "development/v37-right80-study/source/koyomi-v37-right80-study.cmo3",
+      "bytes": 6410211,
+      "sha256": "c5275d45fb9c75345ce62c80a64df69fbc1bc9dc84882c154b3643a9fb97c6d6"
+    },
+    {
+      "path": "development/v37-right80-study/source/koyomi-v37-right80-study.psd",
+      "bytes": 8674210,
+      "sha256": "8c6251b31aaf746c1515dc2f60f26cea3e40d5a36a5f2a1af40ad31deba032ef"
+    },
+    {
+      "path": "development/v37-right80-study/source/right80-blink-speaking.png",
+      "bytes": 1222732,
+      "sha256": "39163849bd7de67c75b34ce5def4f71d03f83f0aea5dc6a460f7fb709e85526b"
+    },
+    {
+      "path": "development/v37-right80-study/source/right80-neutral.png",
+      "bytes": 1126175,
+      "sha256": "2a65543a1de035fb69f2471325e74eea7d2aad77ff0b6c77c592583e400223c4"
+    },
+    {
+      "path": "development/v37-right80-study/source/right80-parts/R80_BackHair.png",
+      "bytes": 610556,
+      "sha256": "216bb262253d108669975e071f598aefd4f5edb3a6269b100a211db7bfaf60e6"
+    },
+    {
+      "path": "development/v37-right80-study/source/right80-parts/R80_Brow_Normal.png",
+      "bytes": 1013619,
+      "sha256": "25515095e8e04833607c32ad86f60142232fde2aecfeb351da90a9d36608861d"
+    },
+    {
+      "path": "development/v37-right80-study/source/right80-parts/R80_Eye_Closed.png",
+      "bytes": 1080217,
+      "sha256": "b410d1640e5f6bfaa7d732c2a8b60a331456c8c6545aa1dc612b15093f50fda3"
+    },
+    {
+      "path": "development/v37-right80-study/source/right80-parts/R80_Eye_Open.png",
+      "bytes": 1015598,
+      "sha256": "61e6f7928357072caf1ca75f6357f5332885ba28c97d265b087237c189dea711"
+    },
+    {
+      "path": "development/v37-right80-study/source/right80-parts/R80_FaceEarNeck.png",
+      "bytes": 241860,
+      "sha256": "110d66ac80c671518b2b300c348853acb213d033c0877ad65cf4c6351cd7c007"
+    },
+    {
+      "path": "development/v37-right80-study/source/right80-parts/R80_FrontHairClip.png",
+      "bytes": 287453,
+      "sha256": "852ed410338c03f086c53a851e991c637b8bb9631f06984618ca924e553b6431"
+    },
+    {
+      "path": "development/v37-right80-study/source/right80-parts/R80_Mouth_Closed.png",
+      "bytes": 1012270,
+      "sha256": "4d114c23f69fef5a082567c223dd50293e1bf6044426965a4fae75f4a30b0470"
+    },
+    {
+      "path": "development/v37-right80-study/source/right80-parts/R80_Mouth_Open.png",
+      "bytes": 1076353,
+      "sha256": "45ed032a19139b71c5f59c3730dc75d36cd1b9ac57677f6e2312524abcde7c04"
+    },
+    {
+      "path": "development/v37-right80-study/source/right80-underpaint.png",
+      "bytes": 1141229,
+      "sha256": "edf7427089cc5b56463f19d66cc70577483c2813e1dc46ab89d6df310d37236a"
+    },
+    {
+      "path": "development/v37-right80-study/source-verification.json",
+      "bytes": 1909,
+      "sha256": "ba04c2bab5e4fd6533aa7384821bab3c3e6f90716ea566360f744ccdefcbc45f"
+    },
+    {
+      "path": "development/v37-right80-study/viewer-states.jpg",
+      "bytes": 63660,
+      "sha256": "da9911c95ead1cfd149a5cfd4a1655c717018c08f0fe3197e232923ccd6f8ddb"
+    },
+    {
+      "path": "docs/credits.md",
+      "bytes": 4424,
+      "sha256": "ed97d39d7c003c79c724ae6f05902320f0a45bf53c5b6e06244522bac0ab0419"
+    },
+    {
+      "path": "docs/production.md",
+      "bytes": 23984,
+      "sha256": "cce33d96c99cd3a52e2a07d6849c7bf4c622bd6c18659a626a1a3c00ec9827b7"
+    },
+    {
+      "path": "docs/roadmap.md",
+      "bytes": 12843,
+      "sha256": "4720648362e47b3ed609de00130611adab03a170ec340685b9cc7ec7835cf530"
+    },
+    {
+      "path": "preview/blink-mouth-check.jpg",
+      "bytes": 176723,
+      "sha256": "aac52a189324d6bbd3dcb16b4ccc2d14896c33ec9a69a8583e02731d6debade1"
+    },
+    {
+      "path": "preview/brow-angle-check.mp4",
+      "bytes": 295532,
+      "sha256": "eb054f6d24245822f827b3751ddce11209b7839d007d9d46a0fe033d0f9f9ff8"
+    },
+    {
+      "path": "preview/brow-angle-comparison.jpg",
+      "bytes": 139485,
+      "sha256": "6c6f6cb3174ab645632ab46c79e833416f669118267b140468120e7e1a82b2b0"
+    },
+    {
+      "path": "preview/brow-check.mp4",
+      "bytes": 206775,
+      "sha256": "0441d4f4d65692a6e91b94554afd8e5f97d7aaa5c49e91a8b9887f51e48f68ad"
+    },
+    {
+      "path": "preview/brow-comparison.jpg",
+      "bytes": 106830,
+      "sha256": "c21ece381de9b915f262ab6cb93da65661932aafd6e7f00647af204a34ed2259"
+    },
+    {
+      "path": "preview/expression-comparison.jpg",
+      "bytes": 64389,
+      "sha256": "1acb7808428c986d449ab97e4f08dfe16a43136c24f18be28ca04ed127bef7de"
+    },
+    {
+      "path": "preview/expression-test.mp4",
+      "bytes": 91359,
+      "sha256": "a9a7bd9d4412700871d30555d81a48fb018029ed018e81653e8a2f8fede44b35"
+    },
+    {
+      "path": "preview/front.jpg",
+      "bytes": 200598,
+      "sha256": "d9b57efa213cf105ff31bc67967227adad7761c7346d01e75a7c3373039c9dee"
+    },
+    {
+      "path": "preview/gaze-check.mp4",
+      "bytes": 260354,
+      "sha256": "b783b7e20078bbdb269abea91b63c556ba5e82c0eecb85152b3dd95a94e3eea2"
+    },
+    {
+      "path": "preview/gaze-comparison.jpg",
+      "bytes": 190382,
+      "sha256": "3b9681c613e2c4ae0b202d3ee6094d364bc69f2e92d159095292f0fe1a510701"
+    },
+    {
+      "path": "preview/hair-comparison.jpg",
+      "bytes": 105618,
+      "sha256": "8bd61f87453e2a6dc87f02a33f9d70b2cc530f117af353c06b59ac3bf148d83e"
+    },
+    {
+      "path": "preview/hair-strands-check.mp4",
+      "bytes": 400091,
+      "sha256": "b4163f81191507702fca2fb9f5a436461dff9eff131457bfea3ccfa2c50ab2ad"
+    },
+    {
+      "path": "preview/hair-test.mp4",
+      "bytes": 379479,
+      "sha256": "d2ca35ac87eb788d4b5d9faff6d396ab9c7b061bb2f919dfe4b5abf16032c566"
+    },
+    {
+      "path": "preview/head-turn-check.mp4",
+      "bytes": 1826891,
+      "sha256": "0c6f87f9cf29687a137c645c1aedd12e1fe1f802bfa04c3860f8caa3235d41bf"
+    },
+    {
+      "path": "preview/head-turn-comparison.jpg",
+      "bytes": 206217,
+      "sha256": "395354e9d7e0f95dccd3fedec5eea73a3c5b67f831b96f24cbacd7ce8082e668"
+    },
+    {
+      "path": "preview/left-six-expressions.jpg",
+      "bytes": 131304,
+      "sha256": "54c03cc0006f985b55f0fd119e73389e0289c07a0bc9411d1e59ad14c3417775"
+    },
+    {
+      "path": "preview/motion-contact-sheet.jpg",
+      "bytes": 187790,
+      "sha256": "270c4816b7ce2229f303e3205e612961decc4711640d50fd339121f370bde113"
+    },
+    {
+      "path": "preview/mouth-check.mp4",
+      "bytes": 350616,
+      "sha256": "2ad584606cabddc5224dc4892ee249e87052f9bf58e1d273414ab4450abdc92b"
+    },
+    {
+      "path": "preview/mouth-comparison.jpg",
+      "bytes": 113784,
+      "sha256": "79a1d9a0af8a00d4d98d17e8ee48b6e9edf42d03e1f0ea0f501e160edb7ebc93"
+    },
+    {
+      "path": "preview/physics-comparison.jpg",
+      "bytes": 174594,
+      "sha256": "ef6c74ce5c04cc624989af0fe61fa575f935bfd9bf4f0db91e2a74158722fae9"
+    },
+    {
+      "path": "preview/physics-off.mp4",
+      "bytes": 812681,
+      "sha256": "b35106ef2bd38b898771788b715536a33147f27d5c03a89459fc254009ab35f6"
+    },
+    {
+      "path": "preview/physics-on.mp4",
+      "bytes": 821506,
+      "sha256": "b0a8bad171fdbefa60eb4f4f2d23a6326a5075542b05c825bbf9bfc7f8d6cbe4"
+    },
+    {
+      "path": "preview/self-introduction-silent.mp4",
+      "bytes": 1025913,
+      "sha256": "ab2e5bd63190a5245f7f2ee46e03309ef06cf98fad2e5c465d09cf2e7048cd58"
+    },
+    {
+      "path": "preview/self-introduction.mp4",
+      "bytes": 1179075,
+      "sha256": "ab613b439cc60eac3c59defe44ffe9240a54046fa6858cbad869c2dcb410c062"
+    },
+    {
+      "path": "preview/showcase-30s-silent.mp4",
+      "bytes": 2749255,
+      "sha256": "aaf20f4538e57985dad0660b2eee8732bf501ec99a13adeaa6a2a19448124159"
+    },
+    {
+      "path": "preview/showcase-30s.mp4",
+      "bytes": 2923151,
+      "sha256": "280033e94dac17e6af03c94b8693b182935fdaeef1aee4e8e67b5f461ad012ef"
+    },
+    {
+      "path": "preview/showcase-l45-30s-silent.mp4",
+      "bytes": 1635125,
+      "sha256": "52ee308166454040b4b1e7807745a4d93407ac71a5196a6974b8f4ee26bcd751"
+    },
+    {
+      "path": "preview/showcase-l45-30s.mp4",
+      "bytes": 1809136,
+      "sha256": "806ce9e1232c0b1780b9d1d378cdbefe4808f3958014c4801799935cdb727a4d"
+    },
+    {
+      "path": "preview/six-expressions.jpg",
+      "bytes": 129944,
+      "sha256": "6624fe49183fa6ad46b8a1686f1373cb8daf11a1fa38e00852c0c55089796a7f"
+    },
+    {
+      "path": "runtime/expressions/01_normal.exp3.json",
+      "bytes": 1066,
+      "sha256": "60df07353446c4f4fe2348e17f6ebfdac755366d22c2ade1013d9e4f8b2717ee"
+    },
+    {
+      "path": "runtime/expressions/02_happy.exp3.json",
+      "bytes": 1082,
+      "sha256": "5c2dc0d4a137376f01048eba7a3c2c02f26452768875af45831d22cf87d2461a"
+    },
+    {
+      "path": "runtime/expressions/03_surprised.exp3.json",
+      "bytes": 1076,
+      "sha256": "cd35fb24cd70ee978cf8dd063f1f274a2c04195c8b2da734301833f60981bb09"
+    },
+    {
+      "path": "runtime/expressions/04_idea.exp3.json",
+      "bytes": 1086,
+      "sha256": "4f7402d5becf909c6f754a771641f99507c7024a41aa5eed87a4b9eef9c5a281"
+    },
+    {
+      "path": "runtime/expressions/05_lets_try.exp3.json",
+      "bytes": 1088,
+      "sha256": "c499a7f1c61d6dd76cc56b4c20f5eafe9e86bf58974fae088a3ca198032afee5"
+    },
+    {
+      "path": "runtime/expressions/06_noticed.exp3.json",
+      "bytes": 1095,
+      "sha256": "f3069b2d68767c558a8ad78ab027f17a9fa3dda12a9dd40d881b0b60a357bd8e"
+    },
+    {
+      "path": "runtime/expressions/笑顔.exp3.json",
+      "bytes": 711,
+      "sha256": "e3bcc8cd6e36e92109487b9eedc99583307fed277e2ea8c593ef5fc6876e8571"
+    },
+    {
+      "path": "runtime/expressions/通常.exp3.json",
+      "bytes": 706,
+      "sha256": "3780bf5de50f37756977dc620439fe9c8da7762ec1233e9b97d40832f67088b4"
+    },
+    {
+      "path": "runtime/expressions/驚き.exp3.json",
+      "bytes": 710,
+      "sha256": "d6fc5d85b7b52c413b2f5891ec78794c03d355d0c170436a2eeeb9e61d059946"
+    },
+    {
+      "path": "runtime/koyomi.cdi3.json",
+      "bytes": 2300,
+      "sha256": "d9dacf003b8ae77d0f4b99d320762aae092f7858b0e38d6aee1d59c03f4e605c"
+    },
+    {
+      "path": "runtime/koyomi.moc3",
+      "bytes": 105536,
+      "sha256": "9157554ee946b60a2a4c56449352c5518a2fe9f9f4f3d183fa78e1d24bec6d2c"
+    },
+    {
+      "path": "runtime/koyomi.model3.json",
+      "bytes": 3423,
+      "sha256": "abb4d6c2af4bbc634f290e7548121bac015d7a633f5e37a7787bac3113ac2c0b"
+    },
+    {
+      "path": "runtime/koyomi.physics3.json",
+      "bytes": 8243,
+      "sha256": "845a8490d16d6ebabde515df8e22eb0ad3168a9fdf6e7cee4d372ffdbb887af0"
+    },
+    {
+      "path": "runtime/motions/brow-angle-check.motion3.json",
+      "bytes": 1484,
+      "sha256": "ba1c8758270af7f98739b12a64afb67a360200315ba71a09210b50dfa908e16d"
+    },
+    {
+      "path": "runtime/motions/brow-check.motion3.json",
+      "bytes": 1301,
+      "sha256": "e5e32dd1c70efe520dfff1cd3e77f92af1801c5d73cf0a3f2f88c071142b038e"
+    },
+    {
+      "path": "runtime/motions/expression-test.motion3.json",
+      "bytes": 1142,
+      "sha256": "d2c84b4f367a6ee49714db8d4ad274f092d817c35e8ba4d72d2796f880a65527"
+    },
+    {
+      "path": "runtime/motions/gaze-check.motion3.json",
+      "bytes": 2775,
+      "sha256": "63e1326959b50bd3edead07b3aee91622fad181ab020ec07e0129631e3c44cb5"
+    },
+    {
+      "path": "runtime/motions/hair-strands-check.motion3.json",
+      "bytes": 130594,
+      "sha256": "6879c296f288e4915e5077e211cfdeeaae0e4ffa2193d0f0b1601a984094ebec"
+    },
+    {
+      "path": "runtime/motions/hair-test.motion3.json",
+      "bytes": 577,
+      "sha256": "0aa54fa23e45d5a130412b3f55304d0b3883d9977de9596b346171f71222f287"
+    },
+    {
+      "path": "runtime/motions/head-turn-check.motion3.json",
+      "bytes": 4000,
+      "sha256": "a98ab5970429924944784540a3a6be1f9410cb0d6c4ae1b74246c243d5bb6d3d"
+    },
+    {
+      "path": "runtime/motions/mouth-check.motion3.json",
+      "bytes": 1374,
+      "sha256": "f1c910cf6f37aad459ec7813e7d5158429c4d1b82033d9f744328b00468241f5"
+    },
+    {
+      "path": "runtime/motions/physics-check.motion3.json",
+      "bytes": 1472,
+      "sha256": "633841e3bbd84fa4d9bd00d2f8e21a4d9d000396ed710fac03e087011fd0dd2a"
+    },
+    {
+      "path": "runtime/motions/self-introduction.motion3.json",
+      "bytes": 22463,
+      "sha256": "425265b540deb73281f2bab1c1166799fa73ffdfa28b599d70f241b7edc71992"
+    },
+    {
+      "path": "runtime/motions/showcase-30s.motion3.json",
+      "bytes": 30028,
+      "sha256": "c5164b80d0863e4859d8964206444108b730fe00db54f54c93463b4e20aff560"
+    },
+    {
+      "path": "runtime/motions/showcase-both.motion3.json",
+      "bytes": 31437,
+      "sha256": "6e6ed2e88cf4e918de9ea775f492fd52291ff3d2dc7126298dad13586befd5aa"
+    },
+    {
+      "path": "runtime/motions/showcase-front.motion3.json",
+      "bytes": 30184,
+      "sha256": "48ec6b27232d880b8fae6c17e6db186746133c9bb63dc2a406c0805eb9fa07a3"
+    },
+    {
+      "path": "runtime/motions/showcase-l45.motion3.json",
+      "bytes": 30186,
+      "sha256": "53cff57237c2d3f1f863701eda2c5a49f383e38b14dcbd93f905f932b1919b63"
+    },
+    {
+      "path": "runtime/motions/showcase-r45.motion3.json",
+      "bytes": 30184,
+      "sha256": "513913e3a6915f0d89b754853d1ac9075fbde2ad1bbc9c7c6b798ce8fb501cb4"
+    },
+    {
+      "path": "runtime/motions/showcase-turn.motion3.json",
+      "bytes": 30985,
+      "sha256": "f8f1c9447f4f4839583d5f712acc291b90f92757d2f56368eb4953e1213004cf"
+    },
+    {
+      "path": "runtime/motions/smooth-left-check.motion3.json",
+      "bytes": 3697,
+      "sha256": "c795716b113443d83f57ea70a1eaade315c4ffbffceb2ad359568efdc97938bb"
+    },
+    {
+      "path": "runtime/motions/smooth-turn-check.motion3.json",
+      "bytes": 3689,
+      "sha256": "801b9eeace0e3581172fe34de1b5f0e3d6ef3e6ced27576b7ae33a0a97a13f3b"
+    },
+    {
+      "path": "runtime/sounds/README.md",
+      "bytes": 193,
+      "sha256": "72d86b82c6b413b9b1369168b5f32c345b284a3946db50887c2d983f68840ef4"
+    },
+    {
+      "path": "runtime/textures/texture_00.png",
+      "bytes": 2185439,
+      "sha256": "f1321069d8c991c27eb635331d0568eb63650aa2d56e544a218b0766d59af0a6"
+    },
+    {
+      "path": "source/H36_LeftEarCover.png",
+      "bytes": 19141,
+      "sha256": "0c06e2850b9f0fe44db0797713276a5f0d4b13cb9da96306fe918a873e84fe3e"
+    },
+    {
+      "path": "source/H36_LeftEarCover.svg",
+      "bytes": 371234,
+      "sha256": "4fe892b5c2df91b9b69d991784b99a2b86efe65c9c07fbf521c02d0feae394ac"
+    },
+    {
+      "path": "source/N36_LeftBridge.png",
+      "bytes": 7846,
+      "sha256": "92863e9b48e620840ab8cb8e83948db7819cbc5ec19508e53b4c5720e76c905f"
+    },
+    {
+      "path": "source/N36_LeftBridge.svg",
+      "bytes": 408779,
+      "sha256": "7d9f8fbfb152cf603ddcb46cd9e60441926eb90cff9d28adc7c82097be31f603"
+    },
+    {
+      "path": "source/hair-strands-add.psd",
+      "bytes": 5645038,
+      "sha256": "2d1c16cc518f81999555269e8fc37a4ddee68c321c9446f480fee538e479c560"
+    },
+    {
+      "path": "source/happy-eyes.psd",
+      "bytes": 4201426,
+      "sha256": "630eca76a3fc70f8d14763aa3ff39e6c137ee4405cb51ad6891b88b3d5a8f206"
+    },
+    {
+      "path": "source/koyomi-v17.psd",
+      "bytes": 11825246,
+      "sha256": "5d2d0f73a9d254029fda6867915e8d10ab7f6329fb91d8902a6dfb69466f885b"
+    },
+    {
+      "path": "source/koyomi-v21.cmo3",
+      "bytes": 8015757,
+      "sha256": "02e04fab1c1fdab92235c6e7c58f0bc5fdb3347d0e9657edbf1323f66dcabd38"
+    },
+    {
+      "path": "source/koyomi-v25.cmo3",
+      "bytes": 8035763,
+      "sha256": "383b33a96d67dfa0fbadaf0122db9c3da595a38a891abc191f5a24ac83569666"
+    },
+    {
+      "path": "source/koyomi-v25.psd",
+      "bytes": 11832222,
+      "sha256": "6507fac7c4641babb38c0a6cfd29a33c6a11937160f7a7f55fa6cef672433ae9"
+    },
+    {
+      "path": "source/koyomi-v26.cmo3",
+      "bytes": 8157664,
+      "sha256": "5c8aa84fd10f2b315757e0087736d24abefc905e3278251bbc7ccc9c06659030"
+    },
+    {
+      "path": "source/koyomi-v26.psd",
+      "bytes": 13282810,
+      "sha256": "56036dad75278a2ad52d70723037732a4be112498fd0db2018cec6aa74365307"
+    },
+    {
+      "path": "source/koyomi-v27.cmo3",
+      "bytes": 8160330,
+      "sha256": "7d4436ee82aff5a409b7c6a1a026826bbc3fa056b400fca532b09b20c545856c"
+    },
+    {
+      "path": "source/koyomi-v27.psd",
+      "bytes": 13282810,
+      "sha256": "56036dad75278a2ad52d70723037732a4be112498fd0db2018cec6aa74365307"
+    },
+    {
+      "path": "source/koyomi-v28.cmo3",
+      "bytes": 8162620,
+      "sha256": "001e55ad13ef0dbc18caadd2e4f80bd4bd93318aa7c5930cc498d7585d3567d3"
+    },
+    {
+      "path": "source/koyomi-v29.cmo3",
+      "bytes": 8164140,
+      "sha256": "2d9161154ad7025b315efda97585e24cf694b30267e70f6e204a9ee6e4648153"
+    },
+    {
+      "path": "source/koyomi-v30.cmo3",
+      "bytes": 8166335,
+      "sha256": "ee9be968b055b732fcaf2e6c0e819da7e9fa04eb89534469e39a29ed94d57da9"
+    },
+    {
+      "path": "source/koyomi-v31.cmo3",
+      "bytes": 12914546,
+      "sha256": "4ff8ed362fbe9fc8d7b915f6766c423a5c7502b493e390012a8c8573f887ea76"
+    },
+    {
+      "path": "source/koyomi-v31.psd",
+      "bytes": 13276062,
+      "sha256": "df90c94cc08465ff26b0a939ad85e0a7e3c5e10b810ab688054d24ce30095ff9"
+    },
+    {
+      "path": "source/koyomi-v38.cmo3",
+      "bytes": 22512525,
+      "sha256": "4263c1ef4c6f4526810d204f9f97ce25641bfd32703a0a598b80701a3cc16fc2"
+    },
+    {
+      "path": "source/koyomi-v38.psd",
+      "bytes": 13331314,
+      "sha256": "752b277d21cf8f736772d89fca1591a9563b8792c877dedf12aa2429d7c5a890"
+    },
+    {
+      "path": "source/layers.json",
+      "bytes": 1054,
+      "sha256": "a60fc19b139598ac0a4d77592a939de564b7a3701674a210af41dad095c079f0"
+    },
+    {
+      "path": "source/left-overlap-add.psd",
+      "bytes": 4226602,
+      "sha256": "cb61590afec10fb2d7f8996a1635640027322c9aeeb156893b360897a8eb6202"
+    },
+    {
+      "path": "source/left-overlap-source.json",
+      "bytes": 484,
+      "sha256": "6be8e0ad534a5780a87a801fa059e56593bb3849c89ab9f3fa7e7ebdb51457f2"
+    },
+    {
+      "path": "source/parts/01_Hair_Back.png",
+      "bytes": 869993,
+      "sha256": "05016cfd00fcf54717bcda22df404930648119aac38f200ccebb32635dea2d93"
+    },
+    {
+      "path": "source/parts/01_Hair_Back.svg",
+      "bytes": 2434739,
+      "sha256": "f8765c2162f4dd8ec5f4e9b2e9e0b64c644a34990e51c9f4d5c7cead3b0b6ec3"
+    },
+    {
+      "path": "source/parts/02_Body_Neck.png",
+      "bytes": 107860,
+      "sha256": "54784a34a829f3dec40e0b86b5daf976e97f38d99627895fc4c09454419beea0"
+    },
+    {
+      "path": "source/parts/02_Body_Neck.svg",
+      "bytes": 1421758,
+      "sha256": "6e4b7d5542d920ed20da796d2c1fda3d8905930e1416c6c6acbcd2188564659b"
+    },
+    {
+      "path": "source/parts/03_Skin_Head.png",
+      "bytes": 307827,
+      "sha256": "2f46f1bf2bd1be9ab7d3b5371abe0583cbb0b29af99615d7680d0353a47ad2b6"
+    },
+    {
+      "path": "source/parts/03_Skin_Head.svg",
+      "bytes": 1753740,
+      "sha256": "1b6597e0adc6a7a94eae6e11bcd0c936bcc607fab50cb61eb774bce6b1f26635"
+    },
+    {
+      "path": "source/parts/04_Nose.png",
+      "bytes": 8198,
+      "sha256": "f5da5874fd5ffab6f838b7a7fba8bf38ebee003a04d662139c299d5f20280342"
+    },
+    {
+      "path": "source/parts/04_Nose.svg",
+      "bytes": 1248782,
+      "sha256": "1e5bfb6d4146d89956c6fb1949080cd5ae46834bf70fd7f06c7cceb630804757"
+    },
+    {
+      "path": "source/parts/10_Brow_R.png",
+      "bytes": 7369,
+      "sha256": "c8fd7e1f4533e4e47790cf51f905c5e0c118130d20d36a8c9c7e5a540e74b736"
+    },
+    {
+      "path": "source/parts/11_Brow_L.png",
+      "bytes": 7358,
+      "sha256": "3e80cec21bde900f92226512bdca828136851869f2694394bd2bb6d7e3881729"
+    },
+    {
+      "path": "source/parts/20_Eye_R_Sclera.png",
+      "bytes": 8652,
+      "sha256": "ba4e1a269897335f5cb190de596d859b6c89b9c015e78dd8e737999351f16b87"
+    },
+    {
+      "path": "source/parts/21_Eye_R_Iris.png",
+      "bytes": 18084,
+      "sha256": "6cb73c9dde31c70af10d23b126e608be90f70c0d6b57768e8847d768acb5829a"
+    },
+    {
+      "path": "source/parts/22_Eye_R_Pupil.png",
+      "bytes": 10860,
+      "sha256": "1611e6493414b661a28408e23dccb83b9337a61d1abe5b1494622454c04ee49f"
+    },
+    {
+      "path": "source/parts/23_Eye_R_Highlight.png",
+      "bytes": 8852,
+      "sha256": "cef6416c9a3d1c74f2ee52e492f9bcf3d0f3e79f46fad8ffb1a08245c822f244"
+    },
+    {
+      "path": "source/parts/24_Eye_R_UpperLid.png",
+      "bytes": 8341,
+      "sha256": "b6d0147eaf5de128083b207732f41084f00ed89ab8b9b79f749e297ce71e104d"
+    },
+    {
+      "path": "source/parts/25_Eye_R_LowerLid.png",
+      "bytes": 7422,
+      "sha256": "b8e9c574feb20f6bac3e35bf116cf10990c1af08c78072618e77326940884f08"
+    },
+    {
+      "path": "source/parts/30_Eye_L_Sclera.png",
+      "bytes": 8610,
+      "sha256": "535ba9f5ee259711fce998a9069bbbc6e2517558210986b56e467f377ae2486d"
+    },
+    {
+      "path": "source/parts/31_Eye_L_Iris.png",
+      "bytes": 18118,
+      "sha256": "9d82f7db862594a18244607f2229f10839c0d0e090b96f05ecf573e608696fe5"
+    },
+    {
+      "path": "source/parts/32_Eye_L_Pupil.png",
+      "bytes": 10682,
+      "sha256": "ddc1dc918b074f42032d7d3ece5c7af54625cc871d8bcdeef8fe6c7dad2ac0e6"
+    },
+    {
+      "path": "source/parts/33_Eye_L_Highlight.png",
+      "bytes": 8824,
+      "sha256": "e6474db1c7b3b7d7bcb70938439d8a62f249f94eb10db535331e29e48099b0e6"
+    },
+    {
+      "path": "source/parts/34_Eye_L_UpperLid.png",
+      "bytes": 8367,
+      "sha256": "7e205ff750c5257a2be048bec3427a4128e92d5c8324303f36e79c3b986640ba"
+    },
+    {
+      "path": "source/parts/35_Eye_L_LowerLid.png",
+      "bytes": 7422,
+      "sha256": "9c25adaf8f0eb6ed3159f2250671c7070ade9a1fac4f47e35d8156499e55a7ee"
+    },
+    {
+      "path": "source/parts/40_Mouth_Closed.png",
+      "bytes": 7207,
+      "sha256": "fb5edd9ff0cd337cc5c4e24c0c99f05eb8aa741e898f77542d56dbb2a384d6d0"
+    },
+    {
+      "path": "source/parts/41_Mouth_Inside.png",
+      "bytes": 9065,
+      "sha256": "7db9a5dc5217ed621ea4b7c8cbbe65a388d58450ecc22d774b8cc5b2168d0c91"
+    },
+    {
+      "path": "source/parts/42_Mouth_Teeth.png",
+      "bytes": 7166,
+      "sha256": "7901e895305f8782e12f4a312bc62cd27a2c76ab2c17190efcdd02e26ad86ddb"
+    },
+    {
+      "path": "source/parts/43_Mouth_Tongue.png",
+      "bytes": 7159,
+      "sha256": "0bcba13814c287aec386b41608c7113eaed09f6686932858fb6edd02b7f95c4f"
+    },
+    {
+      "path": "source/parts/50_Eye_R_Closed.png",
+      "bytes": 7554,
+      "sha256": "a4c4e7b7377e4bde9681f88e39d1ba330d3826d323b02e701088b080df214d80"
+    },
+    {
+      "path": "source/parts/51_Eye_L_Closed.png",
+      "bytes": 7490,
+      "sha256": "427196e9241ebbb95f161acea4a489afd21c1c482369022c9ce2ca88de25a981"
+    },
+    {
+      "path": "source/parts/52_Eye_R_Happy.png",
+      "bytes": 5796,
+      "sha256": "bf2e0d34ffbba733dc0c7262d355cdad90077f8632ea7bd11d80625321da3520"
+    },
+    {
+      "path": "source/parts/52_Eye_R_Happy.svg",
+      "bytes": 263,
+      "sha256": "1a447ac5da6dc322b899c5d18cad1d0f734616f07b1f12f436a34cad0bfe1ec6"
+    },
+    {
+      "path": "source/parts/53_Eye_L_Happy.png",
+      "bytes": 5801,
+      "sha256": "46f9fb3e8f7586366780f3470337cba08e4ec640a820394bff7d889556bd6b70"
+    },
+    {
+      "path": "source/parts/53_Eye_L_Happy.svg",
+      "bytes": 312,
+      "sha256": "6836cdde8199ad2d0b8a1aab6e421821a96aded6fe2db7ccd2cd3da73d08d7ea"
+    },
+    {
+      "path": "source/parts/60_Hair_Front.png",
+      "bytes": 646640,
+      "sha256": "44526aa84441bf0a78b74d1942a43a91eedee61d1208d326c162d9dfd94ccc79"
+    },
+    {
+      "path": "source/parts/60_Hair_Front.svg",
+      "bytes": 1249612,
+      "sha256": "8ef97822f05586467501c867e925b35cf5bf5c568b6463d26bae8efade198fe7"
+    },
+    {
+      "path": "source/rig-notes-v36.json",
+      "bytes": 2387,
+      "sha256": "e6ee203e74039a1347580ffe96aa6b3e017ebbf88777c682fd25954e5c29c8c2"
+    },
+    {
+      "path": "source/strands/60_Hair_Crown_Fixed.png",
+      "bytes": 134290,
+      "sha256": "007b182489bca0b2b0f692584ed40555231c52c641444509ebfe62485e8c44a8"
+    },
+    {
+      "path": "source/strands/61_Hair_Outer_R.png",
+      "bytes": 102367,
+      "sha256": "25e7971ab5b8f444c2c9bf97bbea8d2287fa1be37ccc6dc1480d7a49a2a09455"
+    },
+    {
+      "path": "source/strands/62_Hair_Side_R.png",
+      "bytes": 160640,
+      "sha256": "a15fe3aeb384a27d20d50f3902af028f413d429ac98fd27810ccd3ca80365ac6"
+    },
+    {
+      "path": "source/strands/63_Hair_Bang_R.png",
+      "bytes": 81864,
+      "sha256": "4d7d50b19a236248e654c999803acc801b85158c0d20434727a7c7b8b35f3069"
+    },
+    {
+      "path": "source/strands/64_Hair_Bang_C.png",
+      "bytes": 95521,
+      "sha256": "5da2d100f3754a58788d7c037295ad966d8bc709f214680bb84c09265ba60823"
+    },
+    {
+      "path": "source/strands/65_Hair_Side_L.png",
+      "bytes": 132664,
+      "sha256": "73d8f7f9dd289ef4b5003c03b22a0cc323f61cb37dcce38977f05a07b778c4bf"
+    },
+    {
+      "path": "source/strands/66_Hair_Outer_L.png",
+      "bytes": 118551,
+      "sha256": "304ed9e7474dd720a8d9be23b5c0fe5c0b332bc80b0adbf48d4a6a76eea5fbfb"
+    },
+    {
+      "path": "source/strands-check.json",
+      "bytes": 1169,
+      "sha256": "1d22e727229faf889efba092572ab71519ddca1d7ae9a86b147366b7b50d5d44"
+    },
+    {
+      "path": "source/v36-preservation.json",
+      "bytes": 526,
+      "sha256": "03dd58a1976401ef96300de9c052964f02b62f36df6fa3a7d02c30376091cd8c"
+    },
+    {
+      "path": "verification/audio-capture-both.json",
+      "bytes": 112,
+      "sha256": "b1732a1227272b6c7926a47c95528ee65c7c2461dd7c3653459d5e396fc86770"
+    },
+    {
+      "path": "verification/audio-capture-l45.json",
+      "bytes": 113,
+      "sha256": "46e0913d243e0f60ec2062d5dd198ae0223e927eec6201f9c261a46873b9dc8c"
+    },
+    {
+      "path": "verification/both-video-verification.json",
+      "bytes": 1068,
+      "sha256": "9fb60b70ef5d7fffd7c1722cf769fc407161e529b7026da8fb6f7ab91e589d35"
+    },
+    {
+      "path": "verification/editor-roundtrip.json",
+      "bytes": 448,
+      "sha256": "f1d117c37e2119f330ff9637737f294967ad1207cf19502f7593e085a652b70c"
+    },
+    {
+      "path": "verification/expression-check.json",
+      "bytes": 457,
+      "sha256": "960566f7047756e72337cb57b99e8f8dcf36399790ba4cad61cf34ebcd193646"
+    },
+    {
+      "path": "verification/hair-isolation-check.json",
+      "bytes": 360,
+      "sha256": "dbad8962c92c84451d2598630e149315a0bdedddbbbcd9e2520d3208046d3cf9"
+    },
+    {
+      "path": "verification/history/v19/sync-diagnosis.json",
+      "bytes": 1133,
+      "sha256": "e2b962577ed30b90753e32110c9ed68857e0116db38f7b5addffe87c4d829815"
+    },
+    {
+      "path": "verification/history/v19/sync-trial-1.json",
+      "bytes": 1198,
+      "sha256": "f3852da947d1296450e9fc12df2b78dd8154e599b5ff7acb060517927bd961ff"
+    },
+    {
+      "path": "verification/l45-video-verification.json",
+      "bytes": 1068,
+      "sha256": "002d333c44b457de29ba165ab4c2fa57c85f6fbaaa46932403791a1b8c08d996"
+    },
+    {
+      "path": "verification/runtime-check.json",
+      "bytes": 1199,
+      "sha256": "f3c6c67170d50a13102c08542b7f0c7af3e608bca3f445134b25331d3fda2280"
+    },
+    {
+      "path": "verification/v25-runtime.json",
+      "bytes": 6617,
+      "sha256": "c821b8ccfa801aa10cf98939ffe3f0d9e69998da6fd14ae8875a5c1bfa6783a4"
+    },
+    {
+      "path": "verification/v26-runtime.json",
+      "bytes": 9161,
+      "sha256": "81e0633970bd164e42198753cecf2e0eb9d0ccde1ec651e13371799243ba7056"
+    },
+    {
+      "path": "verification/v27-runtime.json",
+      "bytes": 5641,
+      "sha256": "33493ad14ed9caa08ddd79e24166da34086e114fdc36ddad54376f1dff0a529b"
+    },
+    {
+      "path": "verification/v28-runtime.json",
+      "bytes": 5963,
+      "sha256": "732edaff6dae11171ef00fa74db93281431189ec344deef6545490436a1742e7"
+    },
+    {
+      "path": "verification/v29-runtime.json",
+      "bytes": 8722,
+      "sha256": "7913ce8c8802e0395b43d8b5ba2212a8ffd0d91b448e5bec586ebc958e665cf2"
+    },
+    {
+      "path": "verification/v30-runtime.json",
+      "bytes": 6939,
+      "sha256": "3969672571934ea483fc7cbeb15a1c692e98209df9df88402629dad8989f2a39"
+    },
+    {
+      "path": "verification/v31-runtime.json",
+      "bytes": 4532,
+      "sha256": "4e9141fd5fa76a0d7b655a57feb89814a2819d931ee255ddf4a393739694f883"
+    },
+    {
+      "path": "verification/v31-source-change.json",
+      "bytes": 227,
+      "sha256": "0ba4b62e312241f771dc1f0a2d5c218127937faaf18aba55afcae972b86d1cd6"
+    },
+    {
+      "path": "verification/v38-adoption.json",
+      "bytes": 5432,
+      "sha256": "7eb034e3796059f7d5cd707915a522d89597addee52c1688d4687aeb7cb21308"
+    }
+  ]
+}

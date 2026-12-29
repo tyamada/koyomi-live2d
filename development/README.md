@@ -1,0 +1,50 @@
+現在の配布は[v38](../README.md)です。以下は各試作時点の履歴です。
+
+# こよみLive2D 開発中の資料
+
+v31は当時の安定配布版です。以下は初期計画の残作業を進めるための試作・資料で、完成版の機能とは区別します。
+
+- [全体計画・完了条件](../guides/roadmap.md)
+- [v22：毛束・大きな横顔の素材と作業CMO3](v22-hair-profile/README.md)
+- [v23：6表情・30秒シーンの実機試作](v23-expression-study/README.md)
+- [v32：45〜80度の横顔専用原画候補（未分割・未リグ）](v32-profile-art/README.md)
+- [v32：右45度のCubism組込み試作・音声付き確認動画](v32-profile-rig/README.md)
+- [全身・手3ポーズの作画資料](full-body-hands/README.md)
+
+単体WAV・個人パスが映る全画面録画は含めません。[CC BY 4.0の範囲と音声の例外](../LICENSE.md)を維持します。
+
+
+- [v33：v31の顔立ちを保つ連続右向き・確認動画・編集データ](v33-smooth-turn/README.md)
+
+
+- [v34：鼻筋・遠い目・耳の重なりと口線の表示切替](v34-depth-study/README.md)
+
+- [v35：左斜め向きの土台と左右連続確認](v35-left-turn-study/README.md)
+
+- [v36：左向きの目・鼻・耳と閉眼の仕上げ](v36-left-depth-study/README.md)
+
+- [v37：右80度の専用原画・開閉終点の独立試作](v37-right80-study/README.md)
+
+- [v39：右80度の連続まばたき・口リグ（移行は未完成）](v39-right80-continuous/README.md)
+
+- [v40：閉眼中の排他的な表示切り替えで二重輪郭を解消した確認モデル](v40-right80-switching/README.md)（連続モーフではありません）
+
+- [v41：連続モーフ用の中間原画候補と仮分割PSD](v41-intermediate-art/README.md)（Cubism未組み込み、動作確認未完了）
+
+- [v42：固定中間向きのまばたき・口・採用音声Iの確認モデル](v42-mid60-rig/README.md)（連続モーフ・6表情は未統合）
+
+- [v43：v38の顔を使った連続変形の検証試作](v43-face-turn-study/README.md)（80度未合格・v42リグ未統合）
+
+- [v44：奥側の目と肌の下塗りの修正試作](v44-eye-skin-study/README.md)（80度未合格・v42リグ未統合）
+
+- [v45 横向きの鼻先側の輪郭調整](v45-nose-contour-study/README.md)（右80度とv42統合は制作中）
+
+- [v46 横髪と頬の重なり調整](v46-side-hair-study/README.md)（右80度とv42統合は制作中）
+
+- [v47 中間輪郭と顎の調整](v47-intermediate-contour-study/README.md)
+
+- [v48 v42中間リグの移植](v48-v42-rig-transfer-study/README.md)
+
+- [v49 中間リグの眉調整](v49-mid-rig-expression-study/README.md)
+
+- [v50 中間向きの襟元調整](v50-collar-clip-study/README.md)
