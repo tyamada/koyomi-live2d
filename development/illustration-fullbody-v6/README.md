@@ -1,6 +1,12 @@
 # 小坂こよみ 全身原画版 v6
 
-編集用CMO3（初回移行版には未同梱） · VTube Studio用 SDK 5.0 ZIP（初回移行版には未同梱） · [ランタイム入口](runtime/koyomi-illustration-v6/koyomi-illustration-v6.model3.json) · [導入手順](runtime/koyomi-illustration-v6/INSTALL.md)
+編集用CMO3（初回移行版には未同梱） · [VTube Studio用 SDK 5.0 改訂版ZIP](koyomi-illustration-v6-vts-sdk50-migration-r1.zip) · [SHA-256](koyomi-illustration-v6-vts-sdk50-migration-r1.zip.sha256) · [ランタイム入口](runtime/koyomi-illustration-v6/koyomi-illustration-v6.model3.json) · [導入手順](runtime/koyomi-illustration-v6/INSTALL.md)
+
+改訂版（migration-r1）で変更したのは[利用条件](runtime/koyomi-illustration-v6/LICENSE.md)だけです。ZIPと照合ファイルを同じフォルダーに保存すると、macOSではそのフォルダーで次のコマンドを実行して内容を確認できます。
+
+```sh
+shasum -a 256 -c koyomi-illustration-v6-vts-sdk50-migration-r1.zip.sha256
+```
 
 [v5の始点・中間点・終点の立ち絵40ポーズ](../illustration-fullbody-v5/intent-pose-sheets/README.md)を基準に、v5を残したまま次の開発版に反映しました。
 

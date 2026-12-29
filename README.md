@@ -8,6 +8,16 @@
 
 [開発版一覧](development/)には、通常版とは別に39件の実行モデルがあります。[自己紹介 v50](development/phase-2-5/point-intro-v50/) · [全身原画修正版 v24](development/art-revision-v24/) · [3Dボーン v2 r22](development/3d-bone-v2-r22/)
 
+## 全身原画版の配布ZIP
+
+VTube Studio用のSDK 5.0モデルです。改訂版（migration-r1）では、旧ZIP内の `LICENSE.md` を移行先の利用条件に更新しました。モデルとモーションは旧ZIPと同じです。
+
+| 全身原画版 | モデル | 照合ファイル |
+|---|---|---|
+| [v3](development/illustration-fullbody-v3/README.md) | [改訂版ZIP](development/illustration-fullbody-v3/koyomi-illustration-v3-vts-sdk50-migration-r1.zip) | [SHA-256](development/illustration-fullbody-v3/koyomi-illustration-v3-vts-sdk50-migration-r1.zip.sha256) |
+| [v6](development/illustration-fullbody-v6/README.md) | [改訂版ZIP](development/illustration-fullbody-v6/koyomi-illustration-v6-vts-sdk50-migration-r1.zip) | [SHA-256](development/illustration-fullbody-v6/koyomi-illustration-v6-vts-sdk50-migration-r1.zip.sha256) |
+| [v9](development/illustration-fullbody-v9/README.md) | [改訂版ZIP](development/illustration-fullbody-v9/koyomi-illustration-v9-vts-sdk50-migration-r1.zip) | [SHA-256](development/illustration-fullbody-v9/koyomi-illustration-v9-vts-sdk50-migration-r1.zip.sha256) |
+
 ## 紹介動画と動作比較
 
 6版の動画11本とWebVTT字幕4件を収録しています。字幕は同名のMP4と一緒に取得し、WebVTT対応プレーヤーで読み込めます。

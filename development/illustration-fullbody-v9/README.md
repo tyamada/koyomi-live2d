@@ -2,7 +2,13 @@
 
 開発版v8（`ce1a3c3be2dffbbeea9cdc668b0c0d91e93ae3d6`）を基に、説明で手のひらを返すときの指先の二重線を修正しました。二枚が同時に見えていた区間に途中形状を二枚描き足し、上を向いた手の線も整理しました。手は一枚ずつ表示し、腕の動きと袖口の位置、発話のカーブは引き継いでいます。
 
-編集用CMO3（初回移行版には未同梱） · VTube Studio用 SDK 5.0 ZIP（初回移行版には未同梱） · [ランタイム入口](runtime/koyomi-illustration-v9/koyomi-illustration-v9.model3.json) · [導入手順](runtime/koyomi-illustration-v9/INSTALL.md)
+編集用CMO3（初回移行版には未同梱） · [VTube Studio用 SDK 5.0 改訂版ZIP](koyomi-illustration-v9-vts-sdk50-migration-r1.zip) · [SHA-256](koyomi-illustration-v9-vts-sdk50-migration-r1.zip.sha256) · [ランタイム入口](runtime/koyomi-illustration-v9/koyomi-illustration-v9.model3.json) · [導入手順](runtime/koyomi-illustration-v9/INSTALL.md)
+
+改訂版（migration-r1）で変更したのは[利用条件](runtime/koyomi-illustration-v9/LICENSE.md)だけです。ZIPと照合ファイルを同じフォルダーに保存すると、macOSではそのフォルダーで次のコマンドを実行して内容を確認できます。
+
+```sh
+shasum -a 256 -c koyomi-illustration-v9-vts-sdk50-migration-r1.zip.sha256
+```
 
 ## Mac版VTube Studioでの確認
 

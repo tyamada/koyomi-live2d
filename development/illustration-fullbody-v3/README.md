@@ -1,6 +1,12 @@
 # 小坂こよみ 全身原画版 v3
 
-[分割PSD](source/koyomi-illustration-v3-parts.psd) · Cubism編集データ（初回移行版には未同梱） · VTube Studio用 SDK 5.0 ZIP（初回移行版には未同梱） · [model3.json](runtime/koyomi-illustration-v3/koyomi-illustration-v3.model3.json)
+[分割PSD](source/koyomi-illustration-v3-parts.psd) · Cubism編集データ（初回移行版には未同梱） · [VTube Studio用 SDK 5.0 改訂版ZIP](koyomi-illustration-v3-vts-sdk50-migration-r1.zip) · [SHA-256](koyomi-illustration-v3-vts-sdk50-migration-r1.zip.sha256) · [導入手順](runtime/koyomi-illustration-v3/INSTALL.md) · [model3.json](runtime/koyomi-illustration-v3/koyomi-illustration-v3.model3.json)
+
+改訂版（migration-r1）で変更したのは[利用条件](runtime/koyomi-illustration-v3/LICENSE.md)だけです。ZIPと照合ファイルを同じフォルダーに保存すると、macOSではそのフォルダーで次のコマンドを実行して内容を確認できます。
+
+```sh
+shasum -a 256 -c koyomi-illustration-v3-vts-sdk50-migration-r1.zip.sha256
+```
 
 比較基準のv2（実機確認時のコミット `e4a32be`）の左右の上腕袖を、[両腕を広げた新しい正面立ち絵](../full-body-hands/arms-open-upper-sleeve-reference/README.md)から切り出し直しました。肩とひじの軸の位置を合わせ、肩口の丸みと上腕の太さを保ちました。肩口の縫い目と前腕に隠れるひじ側の端は、v2の素材を短い範囲でなじませています。その他のパーツ、表情とモーションはv2と同じです。
 
