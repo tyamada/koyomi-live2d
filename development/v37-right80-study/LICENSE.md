@@ -14,4 +14,4 @@ SPDX-License-Identifier: CC-BY-4.0
 
 本フォルダーには音声を含みません。既存のVOICEVOX:春日部つむぎ合成音声の例外は継続し、音声への利用許諾を本ライセンスで追加するものではありません。Live2DのSDK・Core・Editor・Viewerの権利も対象外です。
 
-クレジット例：『ためし部』小坂こよみ Live2D 右80度原画試作 v37／©こまいろ日和（Komairo Hiyori）／校内くらし試作部／出典 https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/koyomi ／CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ ／改変内容（改変した場合）。
+クレジット例：『ためし部』小坂こよみ Live2D 右80度原画試作 v37／©こまいろ日和（Komairo Hiyori）／校内くらし試作部／出典 https://github.com/tyamada/koyomi-live2d/tree/e526b3da3492f903f4ceac4ec48ce14a1b8094e3/development/v37-right80-study ／CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ ／改変内容（改変した場合）。

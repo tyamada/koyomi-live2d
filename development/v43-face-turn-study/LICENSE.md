@@ -14,4 +14,4 @@ SPDX-License-Identifier: CC-BY-4.0
 
 `preview/study-voice-30s.mp4` と `preview/study-turn-30s.mp4` の合成音声はCC BY 4.0対象外で、VOICEVOXおよび春日部つむぎの規約に従います。音声を含めた動画全体をCC BY 4.0のみで利用できると解釈しないでください。各動画の無音版も同梱しています。この公開用配布物には単体WAVを含みません。[クレジット](CREDITS.md)を確認してください。
 
-クレジット例：『ためし部』小坂こよみ Live2D v43検証試作・採用音声I／©こまいろ日和／校内くらし試作部／出典 https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/koyomi ／CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ ／改変内容（改変した場合）。
+クレジット例：『ためし部』小坂こよみ Live2D v43検証試作・採用音声I／©こまいろ日和／校内くらし試作部／出典 https://github.com/tyamada/koyomi-live2d/tree/e526b3da3492f903f4ceac4ec48ce14a1b8094e3/development/v43-face-turn-study ／CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ ／改変内容（改変した場合）。

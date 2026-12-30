@@ -4,7 +4,7 @@
 
 こまいろ日和（Komairo Hiyori）／校内くらし試作部が制作する、小坂こよみのLive2Dモデルと動作検証の記録です。
 
-モデルの配布と[開発版の案内](development/README.md)はこのリポジトリで更新します。[旧公開元の制作資料](https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/koyomi)には、過去の配布物や検証用ツールが残っています。
+モデルの配布と[開発版の案内](development/README.md)はこのリポジトリで更新します。[旧版の制作記録と復元手順](https://github.com/tyamada/manga-prompt-kit/blob/main/live2d/koyomi-legacy.md)から、過去の配布物や検証用ツールの取得方法を確認できます。
 
 通常版は **v38** です。[実行モデル一式](runtime/)を取得し、フォルダー構成を保ったまま Cubism Viewer で `runtime/koyomi.model3.json` を開いてください。[表情の一覧](preview/six-expressions.jpg)と[音声設定](audio/README.md)も参照できます。
 
