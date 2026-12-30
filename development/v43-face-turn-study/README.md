@@ -7,7 +7,8 @@
 - [顔向きの連続変形試作・採用音声I・開閉・6表情（30秒）](preview/study-turn-30s.mp4)／[無音版](preview/study-turn-30s-silent.mp4)
 - [中間形状の音声同期確認・後半の6表情（30秒）](preview/study-voice-30s.mp4)／[無音版](preview/study-voice-30s-silent.mp4)
 - [向きの途中フレーム](preview/turn-states.jpg)／[6表情の比較](preview/study-turn-six-expressions.jpg)
-- Cubism編集原本：`source/koyomi-v43.cmo3`
+- v43のCMO3はこのリポジトリに同梱していません。旧公開元から[編集原本 `koyomi-v43.cmo3`](https://github.com/tyamada/manga-prompt-kit/blob/bee7dd197edb40d625dd654450d966a3deffc21a/live2d/koyomi/development/v43-face-turn-study/source/koyomi-v43.cmo3)を取得し、このREADMEと同じフォルダーを基準に `source/koyomi-v43.cmo3` へ復元してください。
+  取得したファイルのSHA-256が `039bb73b418d961f596f606c3db77b256f7abc8291c9e0db237fada41d49d7ef` と一致することを確認し、作業用コピーをCubism Editorで開きます。
 - [実行用フォルダー](runtime/)の全13件を、サブフォルダーの構成を保ったまま取得します。Cubism Viewerで [`runtime/koyomi.model3.json`](runtime/koyomi.model3.json) を開きます。
 - [編集箇所・未合格理由](source/editing-notes.json)
 

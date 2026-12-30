@@ -5,7 +5,8 @@ v46を基に、既存の肌パーツにv42の中間向きの輪郭を参照し�
 - [採用音声I付きのViewer確認動画](preview/study-turn-speaker-30s.mp4)
 - [顔向き・まばたき・口・6表情のViewer確認動画（無音）](preview/study-turn-30s-silent.mp4)
 - [6表情の比較](preview/study-turn-six-expressions.jpg)
-- Cubism編集データ（初回移行版には未同梱）
+- v47のCMO3はこのリポジトリに同梱していません。旧公開元から[編集原本 `koyomi-v47.cmo3`](https://github.com/tyamada/manga-prompt-kit/blob/bee7dd197edb40d625dd654450d966a3deffc21a/live2d/koyomi/development/v47-intermediate-contour-study/source/koyomi-v47.cmo3)を取得し、このREADMEと同じフォルダーを基準に `source/koyomi-v47.cmo3` へ復元してください。
+  取得したファイルのSHA-256が `4f491f4d97b8e9ba509e14f1a7f5c95ca2e56fff1d4e1696a0fc109878aefc6d` と一致することを確認し、作業用コピーをCubism Editorで開きます。
 - [実行用フォルダー](runtime/)の全13件を、サブフォルダーの構成を保ったまま取得します。Cubism Viewerで [`runtime/koyomi.model3.json`](runtime/koyomi.model3.json) を開きます。
 - [検証記録](verification/)
 

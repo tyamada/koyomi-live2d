@@ -29,7 +29,11 @@ v34を基に左斜め向きの頭部・髪の追従を追加した開発版で�
 
 ## 編集原本と確認範囲
 
-CMO3編集原本（初回移行版には未同梱）と[37層PSD](source/koyomi-v35.psd)を同梱。PSD・テクスチャ・6表情・物理演算設定はv34と同一です。[保持の照合](source/v35-preservation.json)・[制作設定](source/rig-notes-v35.json)。
+v35のCMO3はこのリポジトリに同梱していません。旧公開元から[編集原本 `koyomi-v35.cmo3`](https://github.com/tyamada/manga-prompt-kit/blob/bee7dd197edb40d625dd654450d966a3deffc21a/live2d/koyomi/development/v35-left-turn-study/source/koyomi-v35.cmo3)を取得し、このREADMEと同じフォルダーを基準に `source/koyomi-v35.cmo3` へ復元してください。
+
+取得したファイルのSHA-256が `1155013d9daf05e64b17b50f446739ecd8449e8afb0669b18b3624de2ae2ca73` と一致することを確認し、作業用コピーをCubism Editorで開きます。
+
+[37層PSD](source/koyomi-v35.psd)はこのリポジトリに同梱しています。PSD・テクスチャ・6表情・物理演算設定はv34と同一です。[保持の照合](source/v35-preservation.json)・[制作設定](source/rig-notes-v35.json)。
 
 正面・右向き2,160条件ではv34との形状差が最大約0.019原画px、表示率差0です。完全な形状一致とは扱いません。左向き2,160条件で表示中の三角形の反転0。非表示状態の三角形には符号変化12件があり、表示中の形状とは区別して記録しています。[実行モデル検査](verification/core.json)。視線・表情・髪・口線の追加検査と、保存したCMO3からの再出力照合も同梱しています。
 

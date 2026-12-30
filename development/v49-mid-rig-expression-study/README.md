@@ -4,7 +4,8 @@ v48に移植したv42のリグを基に、手前の眉を既存の表情パラ�
 
 - [中間向き固定の採用音声I付きViewer動画](preview/study-voice-30s.mp4)
 - [中間向きの表情比較](preview/study-voice-six-expressions.jpg)
-- Cubism編集原本（初回移行版には未同梱）
+- v49のCMO3はこのリポジトリに同梱していません。旧公開元から[編集原本 `koyomi-v49.cmo3`](https://github.com/tyamada/manga-prompt-kit/blob/bee7dd197edb40d625dd654450d966a3deffc21a/live2d/koyomi/development/v49-mid-rig-expression-study/source/koyomi-v49.cmo3)を取得し、このREADMEと同じフォルダーを基準に `source/koyomi-v49.cmo3` へ復元してください。
+  取得したファイルのSHA-256が `b5c80c652aaae544a1bee52e342ab1a415f0acd5f0bfcf21f9dec577a3e8d819` と一致することを確認し、作業用コピーをCubism Editorで開きます。
 - [実行用フォルダー](runtime/)の全13件を、サブフォルダーの構成を保ったまま取得します。Cubism Viewerで [`runtime/koyomi.model3.json`](runtime/koyomi.model3.json) を開きます。
 - [眉の動きの照合](verification/rig-transfer-verification.json)・[同期測定](verification/video-sync.json)
 
