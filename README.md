@@ -16,7 +16,7 @@ v31・v45〜v49・v53・v66・v67のCMO3編集原本9件は、保管用のコピ
 
 各版の固定リンクから原本を取得し、SHA-256が一致することを確認してから、指定の場所に作業用コピーを置いてください。
 
-**版別の復元手順**　[v31](#v27〜v31のcmo3編集原本の復元) · [v45](development/v45-nose-contour-study/README.md) · [v46](development/v46-side-hair-study/README.md) · [v47](development/v47-intermediate-contour-study/README.md) · [v48](development/v48-v42-rig-transfer-study/README.md) · [v49](development/v49-mid-rig-expression-study/README.md) · [v53](development/v53-far-eye-study/README.md) · [v66](development/v66-profile-runtime/README.md) · [v67](development/v67-breathing/README.md)
+**版別の復元手順**　[v31](#v27v31のcmo3編集原本の復元) · [v45](development/v45-nose-contour-study/README.md) · [v46](development/v46-side-hair-study/README.md) · [v47](development/v47-intermediate-contour-study/README.md) · [v48](development/v48-v42-rig-transfer-study/README.md) · [v49](development/v49-mid-rig-expression-study/README.md) · [v53](development/v53-far-eye-study/README.md) · [v66](development/v66-profile-runtime/README.md) · [v67](development/v67-breathing/README.md)
 
 ## 通常版 v38 の編集原本を復元する
 
