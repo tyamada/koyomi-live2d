@@ -10,6 +10,7 @@
 
 - [中間原画候補C](source/right60-candidate-C.png)
 - [目・眉・口を外した下塗り](source/right60-underpaint.png)
+- [仮分割したPNG 9枚](source/right60-parts-draft/)（表示用8枚と非表示の下塗り1枚）
 - [仮分割PSD](source/right60-parts-draft.psd)：**8表示パーツ＋非表示の下塗り1層**。後ろ髪、顔・耳・首、前髪・髪留め、近い目、遠い目、近い眉、遠い眉、閉じ口を仮分割しています。
 - [パーツと確認結果](source/parts.json)・[仮分割マスク](source/extraction-masks.json)・[目鼻口等の仮対応点](source/landmarks-draft.json)
 - [生成条件とプロンプト](source/generation-prompts.json)

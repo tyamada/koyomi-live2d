@@ -43,6 +43,17 @@ v33の同じ原画と連続変形を基に、遠い目の幅、鼻の位置・�
 
 途中値を含む1,800条件で新たな三角形反転0、1,000段階の連続性、6表情と口の24条件、髪揺れ56条件を確認。口の切替は2,000条件で確認しました。[検証記録](verification/runtime.json)。
 
+## PSDの再インポート
+
+旧公開元の編集原本を複製し、この版のREADMEを基準に下表の位置にPSDを保存します。Cubism Editorでは用途に合わせて既存の原画を1件ずつ選び、差し替えてください。
+
+| 旧公開元の編集原本 | 取得するPSDと保存先 | Editorで選ぶ既存の原画名 |
+| --- | --- | --- |
+| [`source/koyomi-v34.cmo3`](https://github.com/tyamada/manga-prompt-kit/blob/b83cc52fc0656a5d9e95ed630fb8f969228c7ae8/live2d/koyomi/development/v34-depth-study/source/koyomi-v34.cmo3) | [`source/depth-overlap-add.psd`](source/depth-overlap-add.psd) | `depth-overlap-add.psd` |
+| [`source/koyomi-v34.cmo3`](https://github.com/tyamada/manga-prompt-kit/blob/b83cc52fc0656a5d9e95ed630fb8f969228c7ae8/live2d/koyomi/development/v34-depth-study/source/koyomi-v34.cmo3) | [`source/neck-update-original-layers.psd`](source/neck-update-original-layers.psd) | `neck-update-original-layers.psd` |
+
+[再インポートの注意点と過去の確認範囲](../../README.md#旧編集原本にpsdを再インポートする)
+
 ## 範囲と利用条件
 
 この版は正面原画を使った右斜めの遠近調整です。鼻の描線は元のこよみの小さな表現を保ち、鼻筋側の覆いで遠い目の鼻側を隠します。左向き・80度、VTube Studio追従、全身・手の演技も別の残作業です。v31安定版、v32試作、v33は保持します。

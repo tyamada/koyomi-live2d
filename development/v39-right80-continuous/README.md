@@ -21,6 +21,12 @@ v38のモデルへ、v37の右80度素材から分割した13パーツを追加�
 
 `ParamProfileR45=1` を保持し、`ParamProfileR80` を0→1へ動かすと、45度→右80度の試行を確認できます。まばたきは `ParamEyeROpen`、口開閉は `ParamMouthOpenY`。`Right80States` は開閉の低速確認、`Right80Voice` は80度を保持した音声想定、`Right80Turn` は未完成の移行確認です。配布データにWAVとSound参照は含みません。音声再生成と再生設定は[採用音声Iの案内](../../audio/README.md)を参照してください。
 
+## PSDの再インポート
+
+旧公開元から[編集原本 `source/koyomi-v39.cmo3`](https://github.com/tyamada/manga-prompt-kit/blob/b83cc52fc0656a5d9e95ed630fb8f969228c7ae8/live2d/koyomi/development/v39-right80-continuous/source/koyomi-v39.cmo3)を取得し、作業用コピーを開きます。この版のREADMEを基準に [`source/right80/right80-continuous-add.psd`](source/right80/right80-continuous-add.psd) を同じ相対位置に保存し、Cubism Editorで既存の原画 `right80-continuous-add.psd` を選んで差し替えてください。
+
+[再インポートの注意点と過去の確認範囲](../../README.md#旧編集原本にpsdを再インポートする)
+
 ## 残る問題
 
 45度と80度は顔・髪の投影が異なり、中間角度で輪郭や目・口が二重に見えます。表示率の調整だけでは自然な接続にならず、55〜70度の形状・隠れ方を作り直す必要があります。右80度専用の6表情は未完成です。既存6表情は正面〜45度側で保持しています。正面〜45度の既存37描画パーツは検証条件下でv38と頂点差1e-6未満。既存の補完4パーツはアトラスの格納密度が65%になっており、完全な画素同一ではありません。

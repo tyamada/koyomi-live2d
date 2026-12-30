@@ -19,6 +19,6 @@
 ## 制作情報
 
 - v38はv36のモデル・原画・動作を引き継ぎ、採用音声Iを反映しています。制作・書き出し・動作確認にはLive2D Cubism Editor / Viewer 5.3.05を使用しました。旧版の制作環境は版ごとの記録に従ってください。
-- 基礎素材にはAI生成・補完部分があります。v32の横顔やv37の右横顔など、版により作画方法が異なります。[版別の制作記録](https://github.com/tyamada/manga-prompt-kit/blob/220460c7511347004205a7cd1567af320cfdbe17/live2d/koyomi/docs/credits.md)と[移行前のクレジット](https://github.com/tyamada/manga-prompt-kit/blob/220460c7511347004205a7cd1567af320cfdbe17/live2d/koyomi/CREDITS.md)を参照してください。
+- 基礎素材にはAI生成・補完部分があります。v32の横顔やv37の右横顔など、版により作画方法が異なります。v37では画像生成ツールで右横顔の素材3枚を作成し、8層に分割しました。[v37の生成方針とクレジット](development/v37-right80-study/generation-notes.md)を参照してください。[版別の制作記録](https://github.com/tyamada/manga-prompt-kit/blob/220460c7511347004205a7cd1567af320cfdbe17/live2d/koyomi/docs/credits.md)と[移行前のクレジット](https://github.com/tyamada/manga-prompt-kit/blob/220460c7511347004205a7cd1567af320cfdbe17/live2d/koyomi/CREDITS.md)を参照してください。
 - 小坂こよみの外見は春日部つむぎの公式キャラクター画像ではありません。音声の表記とキャラクターの作者表記は別です。
 - モデルの利用条件と、使用するソフトウェアの契約は別です。[Cubism Editor使用許諾契約](https://www.live2d.com/eula/live2D-editor-software-license-agreement_jp.html)と[Cubism Core使用許諾契約](https://www.live2d.com/eula/live2d-proprietary-software-license-agreement_jp.html)を参照してください。

@@ -11,3 +11,11 @@
 `reference/profile-drawing-draft.png` は左右45度・80度を想定した**作画候補**です。顔立ちと途中角度・肩と首の接続を追加調整する資料で、既存モデルへの実装はまだありません。髪留めは本人の右側1個を基準にし、単純な左右反転で流用しません。
 
 このPSDは頭部の髪だけの追加用で、全身PSDではありません。全体の[制作計画](../../guides/roadmap.md)を参照してください。独自部分は[CC BY 4.0](../../LICENSE.md)。
+
+## PSDの再インポート
+
+旧公開元から[編集原本 `source/koyomi-v22-work.cmo3`](https://github.com/tyamada/manga-prompt-kit/blob/b83cc52fc0656a5d9e95ed630fb8f969228c7ae8/live2d/koyomi/development/v22-hair-profile/source/koyomi-v22-work.cmo3)を取得し、作業用コピーを開きます。この版のREADMEを基準に [`source/hair-seven-layers.psd`](source/hair-seven-layers.psd) を同じ相対位置に保存し、Cubism Editorで既存の原画 `こよみ_毛束7枚_v22_追加用.psd` を選んで差し替えてください。
+
+PSDのファイル名は英語のままにし、差し替え先には上記の日本語名を選びます。
+
+[再インポートの注意点と過去の確認範囲](../../README.md#旧編集原本にpsdを再インポートする)

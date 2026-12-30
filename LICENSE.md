@@ -18,6 +18,8 @@
 
 ## 第三者の権利
 
+[第三者のクレジットと利用規約](guides/credits.md)に、制作に使用したソフトウェアと音声の表記、各規約へのリンクをまとめています。
+
 Live2D Cubism、VTube Studio、VOICEVOX等のソフトウェア、SDK、ライブラリ、商標、画面内の第三者素材には、この許諾を適用しません。外部リンク先の作品や別途提供されるプログラムの利用権も付与しません。
 
 [原出典](https://github.com/tyamada/manga-prompt-kit/tree/220460c7511347004205a7cd1567af320cfdbe17/live2d/koyomi) · [移行前の利用条件](https://github.com/tyamada/manga-prompt-kit/blob/220460c7511347004205a7cd1567af320cfdbe17/live2d/koyomi/LICENSE.md) · [制作情報](CREDITS.md)

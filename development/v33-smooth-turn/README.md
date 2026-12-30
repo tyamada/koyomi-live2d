@@ -35,6 +35,12 @@ v31の顔立ちを保ちながら、v32で二重輪郭が出ていた途中の�
 
 `neck-update-original-layers.psd` は首・肌の補完を含む**元の26層PSDへの差し替え専用**です。35層の統合PSDを元の26層PSDへ差し替えると、別PSDで追加した毛束や笑顔目を重複させる可能性があるため、用途を区別してください。
 
+## PSDの再インポート
+
+旧公開元から[編集原本 `source/koyomi-v33.cmo3`](https://github.com/tyamada/manga-prompt-kit/blob/b83cc52fc0656a5d9e95ed630fb8f969228c7ae8/live2d/koyomi/development/v33-smooth-turn/source/koyomi-v33.cmo3)を取得し、作業用コピーを開きます。この版のREADMEを基準に [`source/neck-update-original-layers.psd`](source/neck-update-original-layers.psd) を同じ相対位置に保存し、Cubism Editorで既存の原画 `neck-update-original-layers.psd` を選んで差し替えてください。
+
+[再インポートの注意点と過去の確認範囲](../../README.md#旧編集原本にpsdを再インポートする)
+
 ## 実行確認と残る範囲
 
 途中値を含む1,800条件で表示中パーツの新たな三角形反転は0。0〜1を1,000段階に分けた検査でも形状は連続し、表示率は変わりません。口開閉0.1以上では閉眼中も閉じ口線は非表示です。6表情と口の24条件、髪揺れ56条件も確認しています。

@@ -21,6 +21,12 @@
 
 元の50パーツのUVとテクスチャ参照は完全一致、既存の参照画像領域の変更は0画素です。[画像参照の照合](verification/atlas-verification.json)。通常状態・正面〜45度・閉眼・開口・6表情の頂点位置はv38との差1e-6未満、101段階×3通りの開閉で新たな表示面の反転は0でした。[Core検証](verification/core-verification.json)。[肌と奥側の目の切り替え](verification/visibility-verification.json)。これらは右80度の作画・自然さの合格を意味しません。
 
+## PSDの再インポート
+
+旧公開元から[編集原本 `source/koyomi-v44.cmo3`](https://github.com/tyamada/manga-prompt-kit/blob/b83cc52fc0656a5d9e95ed630fb8f969228c7ae8/live2d/koyomi/development/v44-eye-skin-study/source/koyomi-v44.cmo3)を取得し、作業用コピーを開きます。この版のREADMEを基準に [`source/skin-clean-add.psd`](source/skin-clean-add.psd) を同じ相対位置に保存し、Cubism Editorで既存の原画 `skin-clean-add.psd` を選んで差し替えてください。
+
+[再インポートの注意点と過去の確認範囲](../../README.md#旧編集原本にpsdを再インポートする)
+
 ## 再生と音声
 
 Viewerの `StudyTurn` は最初の約10秒で往復し、後半で中間形状の6表情を表示します。`StudyVoice` は中間形状を保持します。`ParamProfileR45=1`、`ParamProfileR80Visible=0` を保ち、`ParamProfileR80` を0〜1へ動かす試作です。値1を右80度の完成形として扱わないでください。

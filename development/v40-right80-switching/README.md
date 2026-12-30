@@ -23,6 +23,12 @@ Viewerでは `Right80Turn` の `showcase-r80.motion3.json` を再生すると移
 
 配布物にWAVとSound参照は含みません。音声を再生成して自分の環境で組み合わせる場合は、[採用音声Iの案内](../../audio/README.md)を参照し、対象モーションへSoundを設定してください。
 
+### PSDの再インポート
+
+旧公開元から[編集原本 `source/koyomi-v40.cmo3`](https://github.com/tyamada/manga-prompt-kit/blob/b83cc52fc0656a5d9e95ed630fb8f969228c7ae8/live2d/koyomi/development/v40-right80-switching/source/koyomi-v40.cmo3)を取得し、作業用コピーを開きます。この版のREADMEを基準に [`source/right80/right80-continuous-add.psd`](source/right80/right80-continuous-add.psd) を同じ相対位置に保存し、Cubism Editorで既存の原画 `right80-continuous-add.psd` を選んで差し替えてください。
+
+[再インポートの注意点と過去の確認範囲](../../README.md#旧編集原本にpsdを再インポートする)
+
 ### 表示切り替えの条件
 
 - `ParamProfileR45=1` と `ParamProfileR80` で右向きの形状を操作します。

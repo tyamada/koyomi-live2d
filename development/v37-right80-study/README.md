@@ -15,6 +15,14 @@
 
 Cubism Editorで取り込み、2048×2048の1枚へ100%で配置してMOC3を書き出しました。Viewerの`StateCheck`は通常→閉眼→発話口→閉眼＋発話口を各3秒表示します。これは0/1の終点だけを切り替える検査で、滑らかなまばたきの実演とは扱いません。
 
+## PSDの再インポート
+
+旧公開元から[編集原本 `source/koyomi-v37-right80-study.cmo3`](https://github.com/tyamada/manga-prompt-kit/blob/b83cc52fc0656a5d9e95ed630fb8f969228c7ae8/live2d/koyomi/development/v37-right80-study/source/koyomi-v37-right80-study.cmo3)を取得し、作業用コピーを開きます。この版のREADMEを基準に [`source/koyomi-v37-right80-study.psd`](source/koyomi-v37-right80-study.psd) を同じ相対位置に保存し、Cubism Editorで既存の原画 `koyomi-v37-right80-study.psd` を選んで差し替えてください。
+
+[分割原画8枚](source/right80-parts/)のうち、眉1枚、目2枚、口2枚では、PSDと元PNGで完全に透明な画素のRGB値が異なります。透明度が0以外の画素に差はありませんでした。透明部分のRGB値まで維持する場合は元PNGを使ってください。
+
+[再インポートの注意点と過去の確認範囲](../../README.md#旧編集原本にpsdを再インポートする)
+
 ## 確認範囲と残作業
 
 目は`ParamEyeROpen`、口は`ParamMouthOpenY`へ設定。終点では閉眼時に開眼画像が消え、最大開口時に閉じ口画像が消えることを実行データで確認しました。**中間値は表示率による重なりが残るため未合格**です。細い切替範囲への調整試行は最終データに採用していません。次は、まぶたの形状変形と唇の輪郭変形を作ります。

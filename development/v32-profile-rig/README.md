@@ -26,6 +26,12 @@ v31の目・眉・口・閉眼線・笑顔目・視線・6表情を横顔へ配�
 
 `ParamProfileR45` は0が通常、1が右45度です。**途中の値は頭部が重なって見えるため、滑らかな顔向きの完成形として使えません。** 右45度用モーションでは1に固定しています。左向き・80度・途中角度の原画とリグは未完成です。
 
+## PSDの再インポート
+
+旧公開元から[編集原本 `source/koyomi-v32.cmo3`](https://github.com/tyamada/manga-prompt-kit/blob/b83cc52fc0656a5d9e95ed630fb8f969228c7ae8/live2d/koyomi/development/v32-profile-rig/source/koyomi-v32.cmo3)を取得し、作業用コピーを開きます。この版のREADMEを基準に [`source/profile-r45-add.psd`](source/profile-r45-add.psd) を同じ相対位置に保存し、Cubism Editorで既存の原画 `profile-r45-add.psd` を選んで差し替えてください。
+
+[再インポートの注意点と過去の確認範囲](../../README.md#旧編集原本にpsdを再インポートする)
+
 ## 保持と検証の範囲
 
 元の音声、30秒モーション、6表情の設定ファイル、物理演算設定、35層PSDの元レイヤーは保持しています。既存テクスチャのUVと元から表示されていた画素は同一です。追加3パーツだけを空き領域へ50%で配置しました。

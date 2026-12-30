@@ -46,6 +46,12 @@ CMO3（初回移行版には未同梱）と[39層PSD](source/koyomi-v36.psd)を�
 
 左右80度の専用横顔、全身・手の演技、VTube Studio追従は残作業です。安定版とReleasesはv31を維持し、この版は開発版として追加しています。
 
+## PSDの再インポート
+
+旧公開元から[編集原本 `source/koyomi-v36.cmo3`](https://github.com/tyamada/manga-prompt-kit/blob/b83cc52fc0656a5d9e95ed630fb8f969228c7ae8/live2d/koyomi/development/v36-left-depth-study/source/koyomi-v36.cmo3)を取得し、作業用コピーを開きます。この版のREADMEを基準に [`source/left-overlap-add.psd`](source/left-overlap-add.psd) を同じ相対位置に保存し、Cubism Editorで既存の原画 `left-overlap-add.psd` を選んで差し替えてください。
+
+[再インポートの注意点と過去の確認範囲](../../README.md#旧編集原本にpsdを再インポートする)
+
 ## 利用条件
 
 独自のモデル・原画・文書・映像部分は **CC BY 4.0**、合成音声は例外です。[利用条件](LICENSE.md)・[クレジット](CREDITS.md)。単体WAV、個人パスが映る全画面録画、SDK・アプリ本体は配布しません。

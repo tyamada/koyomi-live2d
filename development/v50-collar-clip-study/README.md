@@ -7,6 +7,14 @@ v49のv42中間向きリグに、首の下側を徐々に透過させる反転�
 - Cubism編集原本（初回移行版には未同梱）・[実行用モデル](runtime/koyomi.model3.json)
 - [マスク素材](source/collar-clip.psd)・[検証記録](verification/)
 
+## PSDの再インポート
+
+旧公開元から[編集原本 `source/koyomi-v50.cmo3`](https://github.com/tyamada/manga-prompt-kit/blob/b83cc52fc0656a5d9e95ed630fb8f969228c7ae8/live2d/koyomi/development/v50-collar-clip-study/source/koyomi-v50.cmo3)を取得し、作業用コピーを開きます。この版のREADMEを基準に [`source/collar-clip.psd`](source/collar-clip.psd) を同じ相対位置に保存し、Cubism Editorで既存の原画 `collar-clip.psd` を選んで差し替えてください。
+
+[再インポートの注意点と過去の確認範囲](../../README.md#旧編集原本にpsdを再インポートする)
+
+## 動作の検証
+
 101段階の向きと3通りの開閉で、既存パーツの形状と設定上の透明度はv49と一致しました。左右の目のマスク、前版の眉、モーションと6表情の設定を保持しています。動画後半の6表情は45度側で確認できます。二重輪郭、右80度の鼻先と顎・首、移植側の6表情の仕上げは制作中です。
 
 音声は **VOICEVOX:春日部つむぎ**（採用音声I）です。Viewerを内蔵スピーカー経由で再生し、映像と音声を同じ時刻で切り出しました。動画側で音声の同期は補正していません。[採用音声Iの利用案内](../../audio/README.md)

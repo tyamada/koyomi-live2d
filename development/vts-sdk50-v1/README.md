@@ -13,7 +13,9 @@
 
 [比較動画](preview/koyomi-v38-vts-comparison.mp4)は左がv38、右がv1です。Cubism Coreで顔と口の動きに同じ入力を使い、採用音声Iに合わせて描画しました。
 
-VTube Studioでの確認にはAPI入力を使いました。実カメラ・マイクでの追従は未検証です。
+[Cubism Coreでの比較記録](verification.json)では、顔の角度、目の開閉、視線、発話口を組み合わせた864通りで、v1の頂点と不透明度がv38と一致しました。
+
+Steam版VTube Studio 1.35.10では、公式APIから追従入力を送り、67条件で1,026サンプルを記録しました。定常状態の判定には各条件の最後の4点の中央値を使いました。6表情と顔の向き3通り（正面・左右8度）を組み合わせた18条件でも、閉眼・視線・開口の入力に応答しました。実カメラ・マイクでの追従は未検証です。
 
 - [画面での確認結果](verification/vts-window-qa.md)・[測定値](verification/vts-window-qa.json)
 - [APIの結果](verification/vts-api-results.json)・[追従の記録](verification/vts-tracking.csv)・[自己紹介の記録](verification/vts-introduction-motion.csv)

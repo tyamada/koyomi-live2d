@@ -29,11 +29,26 @@
 
 | 確認したい箇所 | 統合PSD・設定 | 追加素材と照合記録 |
 | --- | --- | --- |
-| 初期の原画分割 | [v17の原画PSD](source/koyomi-v17.psd) | v21の編集原本から参照するときのファイル名は `こよみ_元絵境界分割_v17.psd` |
+| 初期の原画分割 | [v17の原画PSD](source/koyomi-v17.psd) | v21の編集原本で選ぶ原画名は `こよみ_元絵境界分割_v17.psd` |
 | 笑顔の目 | [v25](source/koyomi-v25.psd) | [笑顔の目の追加PSD](source/happy-eyes.psd) |
 | 毛束の分割と揺れ | [v26](source/koyomi-v26.psd)・[v27](source/koyomi-v27.psd) | [毛束の追加PSD](source/hair-strands-add.psd)・[毛束の照合結果](source/strands-check.json) |
 | 正面の顔立ち | [v31の35層PSD](source/koyomi-v31.psd) | 首と肌、毛束、笑顔の目を個別に編集する際は、35層を一括で差し替えないでください。 |
 | 左向きの重なり | [v36の設定](source/rig-notes-v36.json) | [左向きの原画記録](source/left-overlap-source.json)・[重なりの追加PSD](source/left-overlap-add.psd) |
+
+### 旧編集原本にPSDを再インポートする
+
+旧公開元のCMO3を再編集するときは、原本を残して作業用コピーを開きます。下表のパスはこのリポジトリのルートからの相対位置です。PSDはファイル名を変えずに保存し、Cubism Editorの再インポートで右端の原画名を選んで差し替えます。アートメッシュを新規追加すると、絵が二重に表示される場合があります。
+
+| 旧公開元の編集原本 | 取得するPSDと保存先 | Editorで選ぶ既存の原画名 |
+| --- | --- | --- |
+| [`source/koyomi-v21.cmo3`](https://github.com/tyamada/manga-prompt-kit/blob/b83cc52fc0656a5d9e95ed630fb8f969228c7ae8/live2d/koyomi/source/koyomi-v21.cmo3) | [`source/koyomi-v17.psd`](source/koyomi-v17.psd) | `こよみ_元絵境界分割_v17.psd` |
+| [`source/koyomi-v25.cmo3`](https://github.com/tyamada/manga-prompt-kit/blob/b83cc52fc0656a5d9e95ed630fb8f969228c7ae8/live2d/koyomi/source/koyomi-v25.cmo3) | [`source/happy-eyes.psd`](source/happy-eyes.psd) | `happy-eyes.psd` |
+| [`source/koyomi-v26.cmo3`](https://github.com/tyamada/manga-prompt-kit/blob/b83cc52fc0656a5d9e95ed630fb8f969228c7ae8/live2d/koyomi/source/koyomi-v26.cmo3) | [`source/hair-strands-add.psd`](source/hair-strands-add.psd) | `hair-strands-add.psd` |
+| [`source/koyomi-v38.cmo3`](https://github.com/tyamada/manga-prompt-kit/blob/b83cc52fc0656a5d9e95ed630fb8f969228c7ae8/live2d/koyomi/source/koyomi-v38.cmo3) | [`source/left-overlap-add.psd`](source/left-overlap-add.psd) | `left-overlap-add.psd` |
+
+v21ではファイル名とEditorの表示名が異なります。[v22の毛束](development/v22-hair-profile/README.md)にも同じ違いがあります。開発版の手順は各版のREADMEに記載しています。
+
+**過去の確認範囲**　通常版と開発版を合わせてPSD 16件を1件ずつ試し、延べ156層のIDと名前の一致、保存、再読み込みを確認しました。11件では未変更のコピーと比べて表示に差が出ました。この11件は旧PSDと新PSDで再インポートした結果を比較し、確認した画面領域で差は0画素でした。未変更時との差の原因は未特定です。全モーション、非表示部分の全画素、実行モデルの再出力はこの試験に含みません。
 
 ## 全身原画版の配布ZIPと編集原本
 
@@ -65,7 +80,11 @@ CMO3はZIPとは別に配布しています。3版ともMac版Cubism Editor 5.3.
 
 音声は **VOICEVOX:春日部つむぎ** です。[合成音声の利用条件](VOICE.md)が適用されます。30秒版では冒頭の約9秒に自己紹介が入り、その後は無音で表情が変わります。
 
-v38の測定結果は[左右の連続シーン](verification/both-video-verification.json)と[左斜めのシーン](verification/l45-video-verification.json)に分けて記録しています。中間向きの輪郭と顎の調整は、[v47の採用音声I付き確認動画](development/v47-intermediate-contour-study/preview/study-turn-speaker-30s.mp4)で確認できます。
+v38の測定結果は[左右の連続シーン](verification/both-video-verification.json)と[左斜めのシーン](verification/l45-video-verification.json)に分けて記録しています。どちらも音声に対する口の遅れは約12ミリ秒で、30fpsの1フレーム（約33ミリ秒）未満です。肩の4領域で測った最大移動量は0ピクセルでした。
+
+![v38のまばたきと口の開閉](preview/blink-mouth-check.jpg)
+
+中間向きの輪郭と顎の調整は、[v47の採用音声I付き確認動画](development/v47-intermediate-contour-study/preview/study-turn-speaker-30s.mp4)で確認できます。
 
 | 内容 | 音声付き | 無音 |
 |---|---|---|
