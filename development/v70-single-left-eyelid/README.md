@@ -4,7 +4,7 @@
 
 [v69](../v69-smile-blink/README.md) をCubism Viewer 5.3.05で再生し、閉眼直前の左目に通常線と笑い目の線が重なることを確認しました。v70は閉眼線のメッシュを細分化し、同じ一本の線を `ParamEyeLSmile` に応じて曲げます。左目は右の専用笑い目より細い線に見えます。既存のパラメータID、既定値、範囲は維持しました。
 
-[実行用モデル](runtime/koyomi-v70.model3.json) · Cubism編集データ（初回移行版には未同梱） · [Viewerでの閉眼直前の比較](preview/viewer-closure.jpg) · [音声付きの比較試写](preview/koyomi-v69-v70-comparison.mp4)
+[実行用モデル](runtime/koyomi-v70.model3.json) · [編集原本の復元](#cmo3編集原本の復元) · [Viewerでの閉眼直前の比較](preview/viewer-closure.jpg) · [音声付きの比較試写](preview/koyomi-v69-v70-comparison.mp4)
 
 [実行用フォルダー](runtime/)の全7件を、テクスチャのサブフォルダーも含めて同じ構成で取得します。Cubism Viewerで `runtime/koyomi-v70.model3.json` を開きます。呼吸だけを確認するには `Breathing`、左目の動きとまばたきを確認するには `SmileBlinkCheck` を再生します。この手順はモデル単体の起動用です。音声同期の試験で使ったViewerの起動補正は含みません。
 
@@ -63,3 +63,12 @@ PY
 ```
 
 最初に照合表自体を検証します。続いて各ファイルに `OK` が表示され、合計2件になれば一致です。
+
+## CMO3編集原本の復元
+
+v70の編集原本は別途取得します。旧公開元の固定版から [`koyomi-v70.cmo3`](https://github.com/tyamada/manga-prompt-kit/blob/d6999fdacf27b9a398b18c4b18f5556c2ebe804e/live2d/koyomi/development/v70-single-left-eyelid/koyomi-v70.cmo3) をダウンロードし、このREADMEと同じフォルダーに保存してください。
+
+- 復元先（リポジトリ直下からの相対パス）　`development/v70-single-left-eyelid/koyomi-v70.cmo3`
+- SHA-256　`43b7ab26b8881a39e4064b991cfd2346a8b668e590e87d880155c716fcbb9757`
+
+取得したファイルのSHA-256が一致することを確認し、作業用コピーをCubism Editorで開きます。

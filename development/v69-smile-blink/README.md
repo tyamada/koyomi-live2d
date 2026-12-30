@@ -2,7 +2,7 @@
 
 v68を基に、左笑い目の専用線を閉眼付近だけで表示するよう調整しました。左目の開きが0.22以上では専用線を隠し、半目へ戻る途中で通常のまぶたの線と重なって見える時間を短くしました。閉眼かつ左笑い目1では専用線だけが表示されます。閉眼付近で左笑い目が中間値のときは、既存の閉眼線と専用線を短い範囲で補間します。
 
-[実行用モデル](runtime/koyomi-v69.model3.json) · 編集用CMO3（初回移行版には未同梱） · [同じ画角・音声の比較試写](preview/koyomi-v68-v69-comparison.mp4) · [正面と左右の比較画像](preview/combination-check.jpg) · [Coreの確認結果](verification.json)
+[実行用モデル](runtime/koyomi-v69.model3.json) · [編集原本の復元](#cmo3編集原本の復元) · [同じ画角・音声の比較試写](preview/koyomi-v68-v69-comparison.mp4) · [正面と左右の比較画像](preview/combination-check.jpg) · [Coreの確認結果](verification.json)
 
 [実行用フォルダー](runtime/)の全6件を、テクスチャのサブフォルダーも含めて同じ構成で取得します。Cubism Viewerで `runtime/koyomi-v69.model3.json` を開きます。呼吸を確認するには `Breathing` を再生します。
 
@@ -13,3 +13,12 @@ Cubism Coreで顔X 0・±8度と両目の開閉、笑顔、視線、発話口、
 独自素材と試写の映像は権利の存在と保有の範囲で [CC BY 4.0](../../LICENSE.md) を適用します。試写の音声は **VOICEVOX:春日部つむぎ**（ノーマル）で、CC BY 4.0の対象外です。[VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/)・[春日部つむぎ公式規約](https://tsumugi-official.studio.site/rule)
 
 [音声付き動画の出典と利用条件](../../VOICE.md)
+
+## CMO3編集原本の復元
+
+v69の編集原本は別途取得します。旧公開元の固定版から [`koyomi-v69.cmo3`](https://github.com/tyamada/manga-prompt-kit/blob/d6999fdacf27b9a398b18c4b18f5556c2ebe804e/live2d/koyomi/development/v69-smile-blink/koyomi-v69.cmo3) をダウンロードし、このREADMEと同じフォルダーに保存してください。
+
+- 復元先（リポジトリ直下からの相対パス）　`development/v69-smile-blink/koyomi-v69.cmo3`
+- SHA-256　`2754326241ae6699105c36b760f0b7c23d92825e92ea3c208edf6dfbf37f6e6c`
+
+取得したファイルのSHA-256が一致することを確認し、作業用コピーをCubism Editorで開きます。

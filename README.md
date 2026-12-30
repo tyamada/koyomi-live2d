@@ -50,6 +50,20 @@ v21ではファイル名とEditorの表示名が異なります。[v22の毛束]
 
 **過去の確認範囲**　通常版と開発版を合わせてPSD 16件を1件ずつ試し、延べ156層のIDと名前の一致、保存、再読み込みを確認しました。11件では未変更のコピーと比べて表示に差が出ました。この11件は旧PSDと新PSDで再インポートした結果を比較し、確認した画面領域で差は0画素でした。未変更時との差の原因は未特定です。全モーション、非表示部分の全画素、実行モデルの再出力はこの試験に含みません。
 
+## v27〜v31のCMO3編集原本の復元
+
+各版の編集原本は旧公開元の固定版から取得します。下表のリンクから必要な版をダウンロードし、このリポジトリの作業用コピーの `source/` に保存してください。SHA-256が表の値と一致することを確認してから、Cubism Editorで開きます。
+
+| 旧公開元の編集原本 | 復元先（リポジトリ直下からの相対パス） | SHA-256 |
+|---|---|---|
+| [v27 のCMO3](https://github.com/tyamada/manga-prompt-kit/blob/d6999fdacf27b9a398b18c4b18f5556c2ebe804e/live2d/koyomi/source/koyomi-v27.cmo3) | `source/koyomi-v27.cmo3` | `7d4436ee82aff5a409b7c6a1a026826bbc3fa056b400fca532b09b20c545856c` |
+| [v28 のCMO3](https://github.com/tyamada/manga-prompt-kit/blob/d6999fdacf27b9a398b18c4b18f5556c2ebe804e/live2d/koyomi/source/koyomi-v28.cmo3) | `source/koyomi-v28.cmo3` | `001e55ad13ef0dbc18caadd2e4f80bd4bd93318aa7c5930cc498d7585d3567d3` |
+| [v29 のCMO3](https://github.com/tyamada/manga-prompt-kit/blob/d6999fdacf27b9a398b18c4b18f5556c2ebe804e/live2d/koyomi/source/koyomi-v29.cmo3) | `source/koyomi-v29.cmo3` | `2d9161154ad7025b315efda97585e24cf694b30267e70f6e204a9ee6e4648153` |
+| [v30 のCMO3](https://github.com/tyamada/manga-prompt-kit/blob/d6999fdacf27b9a398b18c4b18f5556c2ebe804e/live2d/koyomi/source/koyomi-v30.cmo3) | `source/koyomi-v30.cmo3` | `ee9be968b055b732fcaf2e6c0e819da7e9fa04eb89534469e39a29ed94d57da9` |
+| [v31 のCMO3](https://github.com/tyamada/manga-prompt-kit/blob/d6999fdacf27b9a398b18c4b18f5556c2ebe804e/live2d/koyomi/source/koyomi-v31.cmo3) | `source/koyomi-v31.cmo3` | `4ff8ed362fbe9fc8d7b915f6766c423a5c7502b493e390012a8c8573f887ea76` |
+
+v31の[35層の統合PSD](source/koyomi-v31.psd)は原画の比較用です。編集原本と同じ `source/` に置き、35層を一括で差し替えないでください。
+
 ## 全身原画版の配布ZIPと編集原本
 
 VTube Studio用のSDK 5.0モデルです。改訂版（migration-r1）では、旧ZIP内の `LICENSE.md` を移行先の利用条件に更新しました。モデルとモーションは旧ZIPと同じです。
