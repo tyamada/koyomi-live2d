@@ -13,7 +13,7 @@
 
 16秒台で発話中の驚きの丸口と口内色を確認した。18.572秒の閉眼では白目と虹彩が隠れている。採用音声Iは再調整版の実機録画の音声を使った。AAC 1,145パケットの時刻と内容を照合し、動画側で同期補正は行っていない。音声開始とモーション開始のAPI記録との差は、照合した3区間で約33 msだった。実カメラとマイクの追従は未検証。
 
-- [採用音声I付き実機比較動画（旧公開元）](https://github.com/tyamada/manga-prompt-kit/blob/3a568d0c6125bb6c2cb1d380d53bfb11c752becd/live2d/koyomi/development/phase-2-5/expression-bridge-middle-refined/verification/koyomi-surprise-idea-middle-retake-vts-comparison.mp4)
+- [採用音声I付き実機比較動画](verification/koyomi-surprise-idea-middle-retake-vts-comparison.mp4)
 - [口幅のコマ送り比較](verification/native-transition-frames.jpg) · [各コマの口幅と高さ](verification/native-mouth-transition.csv)
 - [驚きの丸口・発話・閉眼の比較](verification/native-round-mouth-frames.jpg) · [録画と音声の検証](verification/native-verification.json)
 - [SDK 5.0ランタイム](runtime/koyomi-phase-2-5-expression-bridge-middle-refined/koyomi-phase-2-5-expression-bridge-middle-refined.model3.json) · [編集用CMO3の分割ZIP（旧公開元）](https://github.com/tyamada/manga-prompt-kit/tree/3a568d0c6125bb6c2cb1d380d53bfb11c752becd/live2d/koyomi/development/phase-2-5/expression-bridge-middle-refined/editable) · [Cubism Coreの検証結果](verification/core-short-fade-verification.json)

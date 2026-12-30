@@ -18,7 +18,7 @@
 
 比較動画の20.73秒から修正後。最深部は約35.29秒。おじぎの最深部と起き上がりで、影の境目と肩・袖の見え方を同画角でコマ送り確認した。修正後の口の動きは採用音声Iより冒頭1 ms、中盤7 ms、終盤1 ms先行した。切り抜き前後で全映像フレームと音声パケットの時刻が一致し、音声パケットの内容も一致した。連結の丸めは最大0.375 msで、動画側の同期補正は加えていない。
 
-[採用音声I付きの実機比較動画（旧公開元）](https://github.com/tyamada/manga-prompt-kit/blob/3a568d0c6125bb6c2cb1d380d53bfb11c752becd/live2d/koyomi/development/phase-2-5/showcase-shadow-density/shadow-density-vts-comparison-voice-i.mp4) · [実機のコマ送り](shadow-density-native-frames.jpg) · [実機測定](native-verification.json)
+[採用音声I付きの実機比較動画](shadow-density-vts-comparison-voice-i.mp4) · [実機のコマ送り](shadow-density-native-frames.jpg) · [実機測定](native-verification.json)
 
 ## VTube Studio用モデル（SDK 5.0）
 
@@ -30,6 +30,6 @@
 
 ## 旧版の制作処理
 
-実機録画の比較には上記の旧版動画を使用してください。 [復元手順と必要な素材](https://github.com/tyamada/manga-prompt-kit/blob/3a568d0c6125bb6c2cb1d380d53bfb11c752becd/live2d/koyomi-legacy.md#restore-koyomi-688)を確認し、以下の固定版を作業用コピーで使用してください。
+実機録画の比較には上記の比較動画を使用してください。 [復元手順と必要な素材](https://github.com/tyamada/manga-prompt-kit/blob/3a568d0c6125bb6c2cb1d380d53bfb11c752becd/live2d/koyomi-legacy.md#restore-koyomi-688)を確認し、以下の固定版を作業用コピーで使用してください。
 
 [source/check_shadow_density.py](https://github.com/tyamada/manga-prompt-kit/blob/3630f56434eb6263dd4e3f4d7d0e61261a67d394/live2d/koyomi/development/phase-2-5/showcase-shadow-density/source/check_shadow_density.py) · [source/refine_shadow_density.py](https://github.com/tyamada/manga-prompt-kit/blob/3630f56434eb6263dd4e3f4d7d0e61261a67d394/live2d/koyomi/development/phase-2-5/showcase-shadow-density/source/refine_shadow_density.py)

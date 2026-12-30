@@ -147,7 +147,7 @@ v69〜v72とVTS版v5・v27では、ユーザーフォルダーを指す11件と�
 
 [v68の表情と体の傾き](development/v68-introduction-rig/)・[v70のViewer音声同期](development/v70-single-left-eyelid/)・[VTube Studio用v1](development/vts-sdk50-v1/)・[短いまばたきに対応したv2](development/vts-sdk50-v2-short-blink/)
 
-収録動画は全94本です。通常版と過去の確認動画16本、[開発版](development/)の確認動画65本、下表の全身モデルなどの紹介・比較動画13本があります。
+収録動画は全100本です。通常版と過去の確認動画16本、[開発版](development/)の確認動画71本、下表の全身モデルなどの紹介・比較動画13本があります。
 
 音声は **VOICEVOX:春日部つむぎ** です。[合成音声の利用条件](VOICE.md)が適用されます。30秒版では冒頭の約9秒に自己紹介が入り、その後は無音で表情が変わります。
 
@@ -167,6 +167,19 @@ v38の測定結果は[左右の連続シーン](verification/both-video-verifica
 
 - 顔と表情　[顔向き](preview/head-turn-check.mp4) · [視線](preview/gaze-check.mp4) · [眉](preview/brow-check.mp4) · [眉の角度](preview/brow-angle-check.mp4) · [口](preview/mouth-check.mp4) · [表情](preview/expression-test.mp4)
 - 髪と物理演算　[髪の動き](preview/hair-test.mp4) · [毛束](preview/hair-strands-check.mp4) · [物理演算あり](preview/physics-on.mp4) · [物理演算なし](preview/physics-off.mp4)
+
+### 開発版の比較動画
+
+3Dボーン版の低速比較は無音です。フェーズ2.5の5本は採用音声I（**VOICEVOX:春日部つむぎ**）を使用しています。
+
+| 比較内容 | 動画 | 制作・検証記録 |
+|---|---|---|
+| r21・r22の手の低速比較 | [再生](development/3d-bone-v2-r22/r22-comparison.mp4) | [詳細](development/3d-bone-v2-r22/README.md) |
+| 表情の中間原画 | [再生](development/phase-2-5/expression-bridge-middle-refined/verification/koyomi-surprise-idea-middle-retake-vts-comparison.mp4) | [詳細](development/phase-2-5/expression-bridge-middle-refined/README.md) |
+| 手のひら返し v5 | [再生](development/phase-2-5/palm-return-v5/koyomi-palm-return-v5-vts-comparison-voice-i.mp4) | [詳細](development/phase-2-5/palm-return-v5/README.md) |
+| 自己紹介 v23 | [再生](development/phase-2-5/point-intro-v23/koyomi-point-intro-v23-vts-comparison-voice-i.mp4) | [詳細](development/phase-2-5/point-intro-v23/README.md) |
+| 自己紹介 v50 | [再生](development/phase-2-5/point-intro-v50/koyomi-point-intro-v50-vts-comparison-voice-i.mp4) | [詳細](development/phase-2-5/point-intro-v50/README.md) |
+| おじぎの影 | [再生](development/phase-2-5/showcase-shadow-density/shadow-density-vts-comparison-voice-i.mp4) | [詳細](development/phase-2-5/showcase-shadow-density/README.md) |
 
 ## 紹介動画と動作比較
 
@@ -188,7 +201,7 @@ v38の測定結果は[左右の連続シーン](verification/both-video-verifica
 
 - [利用条件](LICENSE.md)　独自のモデル、原画、モーション、映像などには、権利を保有する範囲で CC BY 4.0 を適用します。
 - [クレジットと表記例](CREDITS.md)　使用した素材の作者・出典・ライセンスを示し、変更した場合はその旨を明記してください。
-- [音声付き動画の索引](VOICE.md)　合成音声 **VOICEVOX:春日部つむぎ** は CC BY 4.0 の対象外です。音声付き49本の出典と旧公開元の記録を掲載しています。単体音声は同梱しません。
+- [音声付き動画の索引](VOICE.md)　合成音声 **VOICEVOX:春日部つむぎ** は CC BY 4.0 の対象外です。音声付き54本の出典と旧公開元の記録を掲載しています。単体音声は同梱しません。
 
 ## ファイルの構成
 

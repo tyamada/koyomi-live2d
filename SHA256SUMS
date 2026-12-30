@@ -1,8 +1,8 @@
 1c7147a812089f60b1527f02a150853761d50adc9e0de9b0968df6eb290af960  .gitignore
-674ac8968e39461f364c32ed60aa0eeeb415de566315785cbd773dfefaaaa368  CREDITS.md
+78c6868fc6c97aaf43a0be5a2ff1d0c8e9e3c635526ddecdf23a098d1b33330d  CREDITS.md
 5a8387735469efd583957beccaa7264e95be87f3b8b1bba107992f18b37b9a9e  LICENSE.md
-e019766ca9ad1528729f95c83680cfbd1f34f022434a5471995ac0a90002cbdc  README.md
-6208ed15f10268fa13961bbf7e8097c551a756eda780fef0e72d52cd7798a631  VOICE.md
+ddf9c0046a73a57b6cff7961eaad799b7993ce5adad8c97f98b45ff230fe440c  README.md
+e2d1778e53c400beb05c6f5ac05ebbf1792fb9e36a10ef9670e5a9265146bd1e  VOICE.md
 1039c245d977fbc6789e68271edfcf3fbf27d057bb51d9fc1d4c5e1701455206  audio/README.md
 fac7510a8be06db1be56216b3a0574602bb49c3fee69818409e6cd04e9ba5979  audio/script.txt
 7b294450812b3d1b15b131bcc2365aefd1784cd9e216a3731a029e71d6df5e69  audio/self-introduction.audio-query.json
@@ -40,7 +40,7 @@ aa7b6088e6c3d121ca32974f8ebd490dd10195ea8b7adc5cd79452d0862463b8  development/3d
 49fd20dac8e9f2ba8e38946440fa7876d2739ec92263ced3b1af36bb7d638ee6  development/3d-bone-v2-r13/native-r13/gesture-thanks.motion3.json
 090aeff034b7594e3bb74cc7c9c9558fa77b135e7f9f4bbd003fa598101affc9  development/3d-bone-v2-r13/native-r13/native.json
 25235707eb0a035d3089d6d5fbfa96c46cff7ff89746729a7983899e79d68d7d  development/3d-bone-v2-r13/tree.csv
-77f39824d8a32d49b59ebd24118bf46aee6681d7c4d9a99130541217e988307f  development/3d-bone-v2-r22/README.md
+efbf750cdc002fc3a2159ee8f2a91231c1089bfd3d1a38213b2058b444429873  development/3d-bone-v2-r22/README.md
 f3810edba3e8cbc3cc85732654aea85bb6296d380d1668c624bd8cd876ac3442  development/3d-bone-v2-r22/introduction/README.md
 0e83b02a4f03cc686b9c25b8237bceb87450c919bf7a681321d1701d720a0166  development/3d-bone-v2-r22/introduction/frames.csv
 cae28b9a480ab2bbe352bc1ef077cc7ae7219539a59463551d0a88be1a86b2c8  development/3d-bone-v2-r22/introduction/hands.csv
@@ -320,7 +320,7 @@ ba76e27ce4b6eb732ff56e58d6d719d4bc821935ed4a7355ce784a78c9bb7a92  development/il
 ac18456aa923cd2b96edf58bde0096d54a8d796c71cd9002f9997e949e51c517  development/illustration-fullbody-v9/verification/verification-introduction.json
 39e3d8229f282b4581bc493dc50538f34718616421fbaa3bb8b4ede155a77a84  development/illustration-fullbody-v9/verification/verification-v9-core.json
 13870ae4c8a55addc9ae0f2653846ebfe1c20d64e07d88c1f0bd6398b6ff2a4f  development/illustration-fullbody-v9/verification/verification-v9-native.json
-bb0440ada43ae02f1b99f62f62626cd38dd5731ad4002a66b6addf615a87a94a  development/phase-2-5/expression-bridge-middle-refined/README.md
+a86973041326fbef69f48df6a472ece60dbb6a7167045c2804b5ae6a57002727  development/phase-2-5/expression-bridge-middle-refined/README.md
 6d43577c29a9ab714cd9318b2115c3e4f60a737fdbf9568c367bda7e8584122f  development/phase-2-5/expression-bridge-middle-refined/runtime/koyomi-phase-2-5-expression-bridge-middle-refined/LICENSE.md
 f33440ceb0a840c5ea72ff27034aac488d205d9b6f86f1658e20f7d676151664  development/phase-2-5/expression-bridge-middle-refined/runtime/koyomi-phase-2-5-expression-bridge-middle-refined/expressions/01_normal.exp3.json
 9e71fa1d89f9b2cd3fbcfcaf8648c33031acdc0aa44d3a5f4165f2627018ac58  development/phase-2-5/expression-bridge-middle-refined/runtime/koyomi-phase-2-5-expression-bridge-middle-refined/expressions/02_happy.exp3.json
@@ -379,7 +379,7 @@ b0dbffdd8c74321ee2496cdf82f9c31f24888839ec1bef8cf88e0d2114cd681f  development/ph
 133a3d34d7afc803fced4c87f89e5e22bcf4f42cf1e4b955981145609fd2e8fd  development/phase-2-5/expression-bridge-middle-refined/verification/native-round-mouth-frames.json
 8ad3d17d330bdb6f46c10651751dbd9d7ed754d630bcfdb3b9be937e91d83a3d  development/phase-2-5/expression-bridge-middle-refined/verification/native-transition-frames.jpg
 380db3f67d0199e88e3f3286f2746a5b99864df17b5863d8ee3373e7f89faf77  development/phase-2-5/expression-bridge-middle-refined/verification/native-verification.json
-5117c2f141c8ad18c37808bd492896300b5b21bbbcdebfa12ec30834caecba67  development/phase-2-5/palm-return-v5/README.md
+e7dc69bfcdad876e1fa35b6694f3dcc73bceec952a4a1628ecaee5671cb84cb2  development/phase-2-5/palm-return-v5/README.md
 29b74d62fccdc7a5338baee76434b2a7a7e60ba8fdcbe68f9611d06bf7634f7c  development/phase-2-5/palm-return-v5/core-verification.json
 c328b458b0cb21ca3734d9c5f69358c8bf7c49b31bd78d4ef5d2a8997806e276  development/phase-2-5/palm-return-v5/frame-by-frame/return-frames-01.jpg
 bc99b1e7533538d2725b353e3cc3f601e0e3579f07b26838a74650379297a1c1  development/phase-2-5/palm-return-v5/frame-by-frame/return-frames-02.jpg
@@ -447,7 +447,7 @@ eba48ba2aef81090808033a0fa6a432220580a81dc97c8b42da98d764c2c0acd  development/ph
 8b926f49c1fccf9f43d7b8b389b678dc228d410a6618d9b58db76b48f85f06fc  development/phase-2-5/palm-return-v5/runtime/koyomi-animated-refs-v5/textures/texture_7.png
 b0dbffdd8c74321ee2496cdf82f9c31f24888839ec1bef8cf88e0d2114cd681f  development/phase-2-5/palm-return-v5/runtime/koyomi-animated-refs-v5/textures/texture_8.png
 415616cede0f5f4fcc1c45ccd2b587112819a0cfaea267ea9bcfce9fc0c1771b  development/phase-2-5/palm-return-v5/runtime/koyomi-animated-refs-v5/textures/texture_9.png
-f3b5f839e42bcd9a8d22e008d39208b1818aed65febc91ae44b6ff36606d3092  development/phase-2-5/point-intro-v23/README.md
+1610e11a090d08709f2e292fe969e86114aba67568a91540c01d05bba1593d35  development/phase-2-5/point-intro-v23/README.md
 73067c04161a75b446eb502e375e28101bc94bc74b9aaad9b96151930aa5363c  development/phase-2-5/point-intro-v23/art/finger-retouch.json
 81b5905f57384dbdbf362527b62f2e4ffda530e82f8d148989082fccf60f63e9  development/phase-2-5/point-intro-v23/art/layers/PointArmArt253.png
 590ac82df444f9fe49bdd2a8c7370e9488712cd07662cd3005b41e2b6cf91140  development/phase-2-5/point-intro-v23/art/layers/PointArmArt254.png
@@ -528,7 +528,7 @@ eba48ba2aef81090808033a0fa6a432220580a81dc97c8b42da98d764c2c0acd  development/ph
 8b926f49c1fccf9f43d7b8b389b678dc228d410a6618d9b58db76b48f85f06fc  development/phase-2-5/point-intro-v23/runtime/koyomi-point-intro-v23/textures/texture_7.png
 b0dbffdd8c74321ee2496cdf82f9c31f24888839ec1bef8cf88e0d2114cd681f  development/phase-2-5/point-intro-v23/runtime/koyomi-point-intro-v23/textures/texture_8.png
 415616cede0f5f4fcc1c45ccd2b587112819a0cfaea267ea9bcfce9fc0c1771b  development/phase-2-5/point-intro-v23/runtime/koyomi-point-intro-v23/textures/texture_9.png
-1ddbb4e99d1f9734633ddf9f20521eecec94d09d2a513b816035b3d26f31cd5c  development/phase-2-5/point-intro-v50/README.md
+16319fe18a7d7e7a35379ca08d41a15ddc509b691e997e347e1281d739b87e0a  development/phase-2-5/point-intro-v50/README.md
 f3d6f27e9840bfb5ab6840b2fd7178d8a062c087776824a04c9c571b52601169  development/phase-2-5/point-intro-v50/art/FistArmArt42-v49.png
 b36112ee77928fb3cf99c5df6916d9210ab05c60edb9972839f6814386f6f8bc  development/phase-2-5/point-intro-v50/art/FistArmArt42-v50.png
 5baff42a9b92333ee9d4426144159b0f0c803a893d63a708dce99bf876fce600  development/phase-2-5/point-intro-v50/art/FistArmArt43-v49.png
@@ -607,7 +607,7 @@ eba48ba2aef81090808033a0fa6a432220580a81dc97c8b42da98d764c2c0acd  development/ph
 b0dbffdd8c74321ee2496cdf82f9c31f24888839ec1bef8cf88e0d2114cd681f  development/phase-2-5/point-intro-v50/runtime/koyomi-point-intro-v50/textures/texture_8.png
 415616cede0f5f4fcc1c45ccd2b587112819a0cfaea267ea9bcfce9fc0c1771b  development/phase-2-5/point-intro-v50/runtime/koyomi-point-intro-v50/textures/texture_9.png
 c5143a6d1030f6722d89903529534671e97bab7e8121d65e4847a5e500c0c6ee  development/phase-2-5/point-intro-v50/skirt-tail-results.json
-2cb90e52a97c1a7eed830564bdd460b3601881a0214dfaf116fa5e82593ad44c  development/phase-2-5/showcase-shadow-density/README.md
+6e6313e4cb951840fe10ea090bf7ac7b0cbda86266c094cbcb22eb61766c7abb  development/phase-2-5/showcase-shadow-density/README.md
 c9b8e4c8659bf1d4191c4ccec52e3316d89df9bcf02eadc8adf283b9215c1fcf  development/phase-2-5/showcase-shadow-density/chest-tone-verification.json
 4c30e790e2ebf0d2069df980501477489f57d2ab5ec261d2e97510750be63752  development/phase-2-5/showcase-shadow-density/native-verification.json
 e0503acd310b3c764b29fef9304e00673dffdc63a7c17b0cd8158aaf6dbfeabd  development/phase-2-5/showcase-shadow-density/runtime/koyomi-phase25-shadow-density/LICENSE.md
@@ -1852,3 +1852,9 @@ eb7ed1c04846ef26e5a66c5c817d0e4f45c120b757d286374b4878764189d5f0  development/vt
 636c1eb71633a0c267e6aa5bab4d1ad715c23a5da8203a5a0513a45fe83b8eec  development/vts-sdk50-v3-tracking/koyomi-vts-v3-sdk50-migration-r1.zip.sha256
 bc8f985e1effa1f07df3a9c76af41008cd098882e641ce4813a681eeef27ced7  development/vts-sdk50-v5-full-body-gestures/koyomi-vts-v5-full-body-gestures-sdk50-migration-r1.zip
 19249fd453cbd62db630197ef840fd407a6c94922b71d130ec7274715a3c2aa7  development/vts-sdk50-v5-full-body-gestures/koyomi-vts-v5-full-body-gestures-sdk50-migration-r1.zip.sha256
+1e163ccfc95e5b098a74ab428f36135ada7c115fcbb49c0196f23e855008ba76  development/3d-bone-v2-r22/r22-comparison.mp4
+9f23e381154aa5a1846d2cdf932cf717da27a7a07c6dbfd5169766f1d4d6bad9  development/phase-2-5/expression-bridge-middle-refined/verification/koyomi-surprise-idea-middle-retake-vts-comparison.mp4
+c3eb822d0686c147d7dcce402ea3d1d8a3c0144587ba7ce3e31c86227588c5ef  development/phase-2-5/palm-return-v5/koyomi-palm-return-v5-vts-comparison-voice-i.mp4
+10e527b8f04b4ff1888b53c39fc206fda886f9736c9956f5de28da6e1f9db1b7  development/phase-2-5/point-intro-v23/koyomi-point-intro-v23-vts-comparison-voice-i.mp4
+21ff581460dbc66a9a3e90a1aa41e4fb36eb0e81077a4818f82bc85591d6257e  development/phase-2-5/point-intro-v50/koyomi-point-intro-v50-vts-comparison-voice-i.mp4
+4e13668f0d6e5ce1ce6e0d0eb112ada26cff3a37f55b6630192efbf1b323e69e  development/phase-2-5/showcase-shadow-density/shadow-density-vts-comparison-voice-i.mp4

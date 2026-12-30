@@ -4,7 +4,7 @@
 
 [実行モデル](koyomi-bone-v2-rebuilt-r22/koyomi-bone-v2-rebuilt-r22.model3.json) ／ [編集用CMO3（旧公開元）](https://github.com/tyamada/manga-prompt-kit/blob/3a568d0c6125bb6c2cb1d380d53bfb11c752becd/live2d/koyomi/development/3d-bone-v2-r22/koyomi-bone-v2-rebuilt-r22.cmo3) ／ [PSD](koyomi-bone-v2-rebuilt-r22.psd) ／ [モデル構成](r22-tree.csv)
 
-[原画と片手の比較](r22-art.png) ／ [お礼・説明・動作集など](r22-art-both.png) ／ [r21とr22の5分の1倍速比較（旧公開元）](https://github.com/tyamada/manga-prompt-kit/blob/3a568d0c6125bb6c2cb1d380d53bfb11c752becd/live2d/koyomi/development/3d-bone-v2-r22/r22-comparison.mp4) ／ [抜粋](r22-preview.png) ／ [代表姿勢](r22-poses.png)
+[原画と片手の比較](r22-art.png) ／ [お礼・説明・動作集など](r22-art-both.png) ／ [r21とr22の5分の1倍速比較（無音）](r22-comparison.mp4) ／ [抜粋](r22-preview.png) ／ [代表姿勢](r22-poses.png)
 
 ## 手の形の切り替え
 

@@ -2,7 +2,7 @@
 
 **音声　VOICEVOX:春日部つむぎ**。合成音声には[VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/)と[春日部つむぎ公式規約](https://tsumugi-official.studio.site/rule)が適用され、[独自映像のCC BY 4.0](LICENSE.md)には含まれません。[表記例](CREDITS.md)も参照してください。
 
-音声付き動画は計49本です。追加収録の3本と、旧公開版の索引にある46本を収録しています。
+音声付き動画は計54本です。追加収録の3本と、旧公開版の索引にある51本を収録しています。
 
 ## 追加収録した開発版の3本
 
@@ -18,9 +18,13 @@
 
 [全身紹介](development/3d-bone-v2-r22/introduction/koyomi-3d-bone-v2-r22-introduction.mp4)と[構造比較](development/3d-bone-v2-r22/introduction/koyomi-3d-bone-v2-r22-structure.mp4)は、全身原画修正版v24と同じ採用音声I（**VOICEVOX:春日部つむぎ**）を使用しています。両方とも下の索引の収録本数に含まれます。[制作記録・字幕と音声の照合](development/3d-bone-v2-r22/introduction/README.md)
 
+## フェーズ2.5の実機比較動画
+
+表情の中間原画、手のひら返しv5、自己紹介v23・v50、おじぎの影の5本は、採用音声I（**VOICEVOX:春日部つむぎ**）を使用しています。合成音声はCC BY 4.0の対象外です。[比較動画と検証記録](README.md#開発版の比較動画)から確認できます。5本は以下の51本に含まれます。
+
 ## 旧公開版の索引
 
-[移行元の公開版](https://github.com/tyamada/manga-prompt-kit/tree/220460c7511347004205a7cd1567af320cfdbe17/live2d/koyomi)で音声トラックを確認した51本の索引です。パスは移行元の `live2d/koyomi/` からの相対表記です。このうち同梱した46本はファイル名から開けます。残る5本は旧公開元の記録です。版ごとの表記は右欄の原資料にリンクしています。
+[移行元の公開版](https://github.com/tyamada/manga-prompt-kit/tree/220460c7511347004205a7cd1567af320cfdbe17/live2d/koyomi)で音声トラックを確認した51本の索引です。パスは移行元の `live2d/koyomi/` からの相対表記です。51本すべてを収録しています。ファイル名から動画を開けます。版ごとの表記は右欄の原資料にリンクしています。
 
 ## 通常版と過去の自己紹介
 
@@ -43,11 +47,11 @@
 |[koyomi-illustration-v6-native-voice-i.mp4](development/illustration-fullbody-v6/preview/koyomi-illustration-v6-native-voice-i.mp4) · [同梱版の解説](development/illustration-fullbody-v6/README.md)|[README.md](https://github.com/tyamada/manga-prompt-kit/blob/220460c7511347004205a7cd1567af320cfdbe17/live2d/koyomi/development/illustration-fullbody-v6/README.md)|
 |[koyomi-v9-introduction-tsumugi.mp4](development/illustration-fullbody-v9/introduction/koyomi-v9-introduction-tsumugi.mp4) · [同梱版の解説](development/illustration-fullbody-v9/README.md)|[README.md](https://github.com/tyamada/manga-prompt-kit/blob/220460c7511347004205a7cd1567af320cfdbe17/live2d/koyomi/development/illustration-fullbody-v9/README.md)|
 |[koyomi-v9-vts-native-voice-i.mp4](development/illustration-fullbody-v9/preview/koyomi-v9-vts-native-voice-i.mp4) · [同梱版の解説](development/illustration-fullbody-v9/README.md)|[README.md](https://github.com/tyamada/manga-prompt-kit/blob/220460c7511347004205a7cd1567af320cfdbe17/live2d/koyomi/development/illustration-fullbody-v9/README.md)|
-|`development/phase-2-5/expression-bridge-middle-refined/verification/koyomi-surprise-idea-middle-retake-vts-comparison.mp4`|[README.md](https://github.com/tyamada/manga-prompt-kit/blob/220460c7511347004205a7cd1567af320cfdbe17/live2d/koyomi/development/phase-2-5/expression-bridge-middle-refined/README.md)|
-|`development/phase-2-5/palm-return-v5/koyomi-palm-return-v5-vts-comparison-voice-i.mp4`|[README.md](https://github.com/tyamada/manga-prompt-kit/blob/220460c7511347004205a7cd1567af320cfdbe17/live2d/koyomi/development/phase-2-5/palm-return-v5/README.md)|
-|`development/phase-2-5/point-intro-v23/koyomi-point-intro-v23-vts-comparison-voice-i.mp4`|[README.md](https://github.com/tyamada/manga-prompt-kit/blob/220460c7511347004205a7cd1567af320cfdbe17/live2d/koyomi/development/phase-2-5/point-intro-v23/README.md)|
-|`development/phase-2-5/point-intro-v50/koyomi-point-intro-v50-vts-comparison-voice-i.mp4`|[README.md](https://github.com/tyamada/manga-prompt-kit/blob/220460c7511347004205a7cd1567af320cfdbe17/live2d/koyomi/development/phase-2-5/point-intro-v50/README.md)|
-|`development/phase-2-5/showcase-shadow-density/shadow-density-vts-comparison-voice-i.mp4`|[README.md](https://github.com/tyamada/manga-prompt-kit/blob/220460c7511347004205a7cd1567af320cfdbe17/live2d/koyomi/development/phase-2-5/showcase-shadow-density/README.md)|
+|[koyomi-surprise-idea-middle-retake-vts-comparison.mp4](development/phase-2-5/expression-bridge-middle-refined/verification/koyomi-surprise-idea-middle-retake-vts-comparison.mp4)|[README.md](https://github.com/tyamada/manga-prompt-kit/blob/220460c7511347004205a7cd1567af320cfdbe17/live2d/koyomi/development/phase-2-5/expression-bridge-middle-refined/README.md)|
+|[koyomi-palm-return-v5-vts-comparison-voice-i.mp4](development/phase-2-5/palm-return-v5/koyomi-palm-return-v5-vts-comparison-voice-i.mp4)|[README.md](https://github.com/tyamada/manga-prompt-kit/blob/220460c7511347004205a7cd1567af320cfdbe17/live2d/koyomi/development/phase-2-5/palm-return-v5/README.md)|
+|[koyomi-point-intro-v23-vts-comparison-voice-i.mp4](development/phase-2-5/point-intro-v23/koyomi-point-intro-v23-vts-comparison-voice-i.mp4)|[README.md](https://github.com/tyamada/manga-prompt-kit/blob/220460c7511347004205a7cd1567af320cfdbe17/live2d/koyomi/development/phase-2-5/point-intro-v23/README.md)|
+|[koyomi-point-intro-v50-vts-comparison-voice-i.mp4](development/phase-2-5/point-intro-v50/koyomi-point-intro-v50-vts-comparison-voice-i.mp4)|[README.md](https://github.com/tyamada/manga-prompt-kit/blob/220460c7511347004205a7cd1567af320cfdbe17/live2d/koyomi/development/phase-2-5/point-intro-v50/README.md)|
+|[shadow-density-vts-comparison-voice-i.mp4](development/phase-2-5/showcase-shadow-density/shadow-density-vts-comparison-voice-i.mp4)|[README.md](https://github.com/tyamada/manga-prompt-kit/blob/220460c7511347004205a7cd1567af320cfdbe17/live2d/koyomi/development/phase-2-5/showcase-shadow-density/README.md)|
 |[showcase-30s.mp4](development/v23-expression-study/preview/showcase-30s.mp4) · [同梱版の解説](development/v23-expression-study/README.md)|[README.md](https://github.com/tyamada/manga-prompt-kit/blob/220460c7511347004205a7cd1567af320cfdbe17/live2d/koyomi/development/v23-expression-study/README.md)|
 |[showcase-30s.mp4](development/v32-profile-rig/preview/showcase-30s.mp4) · [同梱版の解説](development/v32-profile-rig/README.md)|[README.md](https://github.com/tyamada/manga-prompt-kit/blob/220460c7511347004205a7cd1567af320cfdbe17/live2d/koyomi/development/v32-profile-rig/README.md)|
 |[showcase-r45-30s.mp4](development/v32-profile-rig/preview/showcase-r45-30s.mp4) · [同梱版の解説](development/v32-profile-rig/README.md)|[README.md](https://github.com/tyamada/manga-prompt-kit/blob/220460c7511347004205a7cd1567af320cfdbe17/live2d/koyomi/development/v32-profile-rig/README.md)|

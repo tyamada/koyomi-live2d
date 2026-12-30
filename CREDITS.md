@@ -12,7 +12,7 @@
 
 > 音声　VOICEVOX:春日部つむぎ
 
-[音声付き動画49本](VOICE.md)に上記の表記が適用されます。通常版と過去の確認動画3本、開発版の確認動画37本、[紹介・比較動画](README.md#紹介動画と動作比較)の音声付き9本が対象です。紹介・比較動画9本のうち、全身原画版v9は専用ナレーション、[3Dボーンv2 r22の2本](development/3d-bone-v2-r22/introduction/README.md)を含む残り8本は採用音声Iです。合成音声はCC BY 4.0の対象外です。実機映像内のVTube Studioの画面や第三者の素材も独自素材の許諾には含みません。
+[音声付き動画54本](VOICE.md)に上記の表記が適用されます。通常版と過去の確認動画3本、開発版の確認動画42本、[紹介・比較動画](README.md#紹介動画と動作比較)の音声付き9本が対象です。紹介・比較動画9本のうち、全身原画版v9は専用ナレーション、[3Dボーンv2 r22の2本](development/3d-bone-v2-r22/introduction/README.md)を含む残り8本は採用音声Iです。合成音声はCC BY 4.0の対象外です。実機映像内のVTube Studioの画面や第三者の素材も独自素材の許諾には含みません。
 
 [利用条件](LICENSE.md) · [音声付き動画の一覧](VOICE.md) · [VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/)と[春日部つむぎ公式規約](https://tsumugi-official.studio.site/rule)
 

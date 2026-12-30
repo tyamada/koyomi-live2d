@@ -10,7 +10,7 @@
 
 ## Mac版VTube Studioによる確認
 
-[採用音声I付きのv22・v23比較動画（旧公開元）](https://github.com/tyamada/manga-prompt-kit/blob/3a568d0c6125bb6c2cb1d380d53bfb11c752becd/live2d/koyomi/development/phase-2-5/point-intro-v23/koyomi-point-intro-v23-vts-comparison-voice-i.mp4) · [実機のコマ送り](koyomi-point-intro-v23-native-closeup.jpg) · [録画と同期の測定](native-verification.json)
+[採用音声I付きのv22・v23比較動画](koyomi-point-intro-v23-vts-comparison-voice-i.mp4) · [実機のコマ送り](koyomi-point-intro-v23-native-closeup.jpg) · [録画と同期の測定](native-verification.json)
 
 同じ固定画角とAPI入力で再撮影した。修正後のテイクは約10.87秒から。主な確認箇所は比較動画の約16.0秒。実機のコマ送りでは手首と袖口の接続を確認し、指の細い線は上記の拡大比較で照合した。4.483秒付近の指先の輪郭にはv22由来の薄いにじみが残る。測定した3区間の口パクと音声の差は最大9 msで、動画側で同期補正は行っていない。実カメラ・マイクは使用していない。
 
