@@ -1,0 +1,114 @@
+{
+  "basis": "5577dae6bc6a0cc2b23035e8aa1618eac20c95e6",
+  "main_reviewed": "f7889fe71637c38be2bb60c936b1781bf2b2f6a6",
+  "moc3_version_byte": 5,
+  "export_format": "Cubism Editor SDK 5.0",
+  "matching_core_poses": 864,
+  "expression_names": [
+    "ノーマル",
+    "嬉しい",
+    "びっくり",
+    "ひらめき",
+    "やってみよう！",
+    "気づいた"
+  ],
+  "per_expression_input_checks": 72,
+  "unchanged_introduction_texture_and_physics": true,
+  "steam_model_loading": "Original and configured v1 displayed/loaded in VTube Studio for Steam 1.35.10; Auto-Setup created 11 mappings on the original",
+  "vts_api_output": {
+    "csv": "verification/vts-tracking.csv",
+    "introduction_csv": "verification/vts-introduction-motion.csv",
+    "summary": "verification/vts-api-results.json",
+    "rows": 1026,
+    "cases": 67,
+    "steady_state_value_checks_passed": 30,
+    "expression_angle_overlap_checks_passed": 18,
+    "adjusted_config": "configured/koyomi-vts-v1.vtube.json"
+  },
+  "camera_and_microphone": "not tested",
+  "model_references_resolved": [
+    "koyomi-vts-v1.moc3",
+    "koyomi-vts-v1.cdi3.json",
+    "koyomi.physics3.json",
+    "textures/texture_00.png",
+    "expressions/01_normal.exp3.json",
+    "expressions/02_happy.exp3.json",
+    "expressions/03_surprised.exp3.json",
+    "expressions/04_idea.exp3.json",
+    "expressions/05_lets_try.exp3.json",
+    "expressions/06_noticed.exp3.json",
+    "motions/showcase-front.motion3.json",
+    "motions/gaze-check.motion3.json",
+    "motions/mouth-check.motion3.json",
+    "motions/physics-check.motion3.json",
+    "motions/self-introduction.motion3.json"
+  ],
+  "voice_sha256": "588970d8b6e6ee412efc47dfa1be587ad77b9708a2ac4bcb7235497e2fb03178",
+  "comparison_method": "Same v38 source audio, same timeline, and same camera rendered with Cubism Core. Not a VTube Studio capture.",
+  "sdk50_exported_by": "Cubism Editor 5.3.05 GUI",
+  "artifact_sha256": {
+    "koyomi-vts-v1.moc3": "980bf8edca99d56785409dfbc3b9a3e348d1a928ca5e285e7402c88a89d76e51",
+    "koyomi-vts-v1.cdi3.json": "d9dacf003b8ae77d0f4b99d320762aae092f7858b0e38d6aee1d59c03f4e605c",
+    "koyomi.physics3.json": "845a8490d16d6ebabde515df8e22eb0ad3168a9fdf6e7cee4d372ffdbb887af0",
+    "textures/texture_00.png": "f1321069d8c991c27eb635331d0568eb63650aa2d56e544a218b0766d59af0a6",
+    "expressions/01_normal.exp3.json": "370bd32f25c4d2bd1cc4f24b7a482863c20c4117345f5ff69f425942193267ef",
+    "expressions/02_happy.exp3.json": "f32fb3457a358dd42a9e9e9572a1f0840dbb1c152bfd4082bb209af049ce6bbb",
+    "expressions/03_surprised.exp3.json": "300b1b3f83d6ef58cfcb020552a54a14575dc5721afe7c34dd253794d6ade6c1",
+    "expressions/04_idea.exp3.json": "d2de348ffc68adf10a30b6fb362331322e392671cdb1a55e7a7e7a1e8570462d",
+    "expressions/05_lets_try.exp3.json": "f54ec8231865f2f7f850184def8c59597670a831a4a018e1d8aebc28d2a38b8f",
+    "expressions/06_noticed.exp3.json": "66ad670f532922cb53e7aaf068d62d4a2ed9c64760e8aae1e0be13a219024423",
+    "motions/showcase-front.motion3.json": "48ec6b27232d880b8fae6c17e6db186746133c9bb63dc2a406c0805eb9fa07a3",
+    "motions/gaze-check.motion3.json": "63e1326959b50bd3edead07b3aee91622fad181ab020ec07e0129631e3c44cb5",
+    "motions/mouth-check.motion3.json": "f1c910cf6f37aad459ec7813e7d5158429c4d1b82033d9f744328b00468241f5",
+    "motions/physics-check.motion3.json": "633841e3bbd84fa4d9bd00d2f8e21a4d9d000396ed710fac03e087011fd0dd2a",
+    "motions/self-introduction.motion3.json": "425265b540deb73281f2bab1c1166799fa73ffdfa28b599d70f241b7edc71992"
+  },
+  "closed_mouth_form_delta_px": 32.6849,
+  "hair_parameter_responses": {
+    "ParamHairFront": [
+      "ArtMesh26",
+      "ArtMesh27",
+      "ArtMesh28",
+      "ArtMesh29",
+      "ArtMesh30",
+      "ArtMesh31",
+      "ArtMesh32",
+      "H34_FarEarCover",
+      "H36_LeftEarCover"
+    ],
+    "ParamHairOuterL": [
+      "ArtMesh26"
+    ],
+    "ParamHairSideL": [
+      "ArtMesh27",
+      "H34_FarEarCover"
+    ],
+    "ParamHairBangC": [
+      "ArtMesh28"
+    ],
+    "ParamHairBangR": [
+      "ArtMesh29"
+    ],
+    "ParamHairSideR": [
+      "ArtMesh30",
+      "H36_LeftEarCover"
+    ],
+    "ParamHairOuterR": [
+      "ArtMesh31"
+    ]
+  },
+  "core_expression_switch_reset": {
+    "ノーマル": true,
+    "嬉しい": true,
+    "びっくり": true,
+    "ひらめき": true,
+    "やってみよう！": true,
+    "気づいた": true
+  },
+  "vts_configured_zip_sha256": "6c4461bf882eb025e1372adc27f4436d8b99867a1e2098e6ba9531fd36a8d16d",
+  "vts_configured_expression_changes": [
+    "04_idea.exp3.json",
+    "05_lets_try.exp3.json",
+    "06_noticed.exp3.json"
+  ]
+}

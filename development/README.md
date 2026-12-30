@@ -49,7 +49,13 @@ v31は当時の安定配布版です。以下は初期計画の残作業を進�
 
 - [v50 中間向きの襟元調整](v50-collar-clip-study/README.md)
 - [v53 奥側の目と口の開閉](v53-far-eye-study/README.md)
+- [v68 紹介用の表情と体の傾き](v68-introduction-rig/README.md)
 - [v69 左笑い目とまばたき](v69-smile-blink/README.md)
 - [v70 左目の閉眼線とViewerの音声同期](v70-single-left-eyelid/README.md)
 - [v71 左の閉眼線の太さとカーブ](v71-left-eyelid-curve/README.md)
 - [v72 半目から閉眼までの左笑い目](v72-half-open-smile/README.md)
+
+## VTube Studio用のSDK 5.0モデル
+
+- [v1 通常版と追従設定付き版](vts-sdk50-v1/README.md)・[導入手順](vts-sdk50-v1/VTube-Studio.md)
+- [v2 短いまばたきに対応した設定付き版](vts-sdk50-v2-short-blink/README.md)

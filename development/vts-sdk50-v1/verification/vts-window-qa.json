@@ -1,0 +1,211 @@
+{
+  "model": "koyomi-vts-v1-configured",
+  "model_commit": "4ee4b66",
+  "app": "VTube Studio for Steam 1.35.10",
+  "capture": {
+    "width": 1470,
+    "height": 922,
+    "target_fps": 60,
+    "capture_scope": "VTube Studio window only",
+    "tracking_input": "VTube Studio local public API",
+    "camera_used": false,
+    "microphone_used": false,
+    "video_or_audio_retimed": false
+  },
+  "blink": {
+    "eye_open_smoothing": 10,
+    "recorded_frames": [
+      {
+        "case": "both_0_130",
+        "frame": 126,
+        "time_s": 2.23333,
+        "min_eye_left": 0.06540806591510773,
+        "min_eye_right": 0.06540806591510773
+      },
+      {
+        "case": "both_0_250",
+        "frame": 161,
+        "time_s": 2.84,
+        "min_eye_left": 0.02156861498951912,
+        "min_eye_right": 0.02156861498951912
+      },
+      {
+        "case": "left_0_130",
+        "frame": 191,
+        "time_s": 3.35667,
+        "min_eye_left": 0.06534841656684875,
+        "min_eye_right": 0.9907463192939758
+      },
+      {
+        "case": "left_0_250",
+        "frame": 225,
+        "time_s": 3.94667,
+        "min_eye_left": 0.02156861498951912,
+        "min_eye_right": 0.9993799924850464
+      },
+      {
+        "case": "right_0_130",
+        "frame": 256,
+        "time_s": 4.48167,
+        "min_eye_left": 0.9907463192939758,
+        "min_eye_right": 0.06540791690349579
+      },
+      {
+        "case": "right_0_250",
+        "frame": 289,
+        "time_s": 5.05,
+        "min_eye_left": 0.9993799924850464,
+        "min_eye_right": 0.02156861498951912
+      },
+      {
+        "case": "both_-8_130",
+        "frame": 365,
+        "time_s": 6.36333,
+        "min_eye_left": 0.06540806591510773,
+        "min_eye_right": 0.06540708243846893
+      },
+      {
+        "case": "both_-8_250",
+        "frame": 400,
+        "time_s": 6.965,
+        "min_eye_left": 0.02156861498951912,
+        "min_eye_right": 0.02156861498951912
+      },
+      {
+        "case": "left_-8_130",
+        "frame": 431,
+        "time_s": 7.49833,
+        "min_eye_left": 0.06534841656684875,
+        "min_eye_right": 0.9907463192939758
+      },
+      {
+        "case": "left_-8_250",
+        "frame": 466,
+        "time_s": 8.105,
+        "min_eye_left": 0.02156861498951912,
+        "min_eye_right": 0.9993799924850464
+      },
+      {
+        "case": "right_-8_130",
+        "frame": 496,
+        "time_s": 8.62333,
+        "min_eye_left": 0.9907463192939758,
+        "min_eye_right": 0.06540791690349579
+      },
+      {
+        "case": "right_-8_250",
+        "frame": 525,
+        "time_s": 9.16667,
+        "min_eye_left": 0.9991956353187561,
+        "min_eye_right": 0.02156393975019455
+      },
+      {
+        "case": "both_8_130",
+        "frame": 606,
+        "time_s": 10.57,
+        "min_eye_left": 0.06540806591510773,
+        "min_eye_right": 0.06540708243846893
+      },
+      {
+        "case": "both_8_250",
+        "frame": 641,
+        "time_s": 11.17167,
+        "min_eye_left": 0.02156861498951912,
+        "min_eye_right": 0.02156861498951912
+      },
+      {
+        "case": "left_8_130",
+        "frame": 671,
+        "time_s": 11.695,
+        "min_eye_left": 0.06534841656684875,
+        "min_eye_right": 0.9907463192939758
+      },
+      {
+        "case": "left_8_250",
+        "frame": 706,
+        "time_s": 12.29833,
+        "min_eye_left": 0.02156861498951912,
+        "min_eye_right": 0.9993799924850464
+      },
+      {
+        "case": "right_8_130",
+        "frame": 738,
+        "time_s": 12.865,
+        "min_eye_left": 0.9907463192939758,
+        "min_eye_right": 0.06540791690349579
+      },
+      {
+        "case": "right_8_250",
+        "frame": 770,
+        "time_s": 13.41667,
+        "min_eye_left": 0.9993799924850464,
+        "min_eye_right": 0.02156861498951912
+      }
+    ],
+    "model_core_opacity_at_eye_open": {
+      "0": 0.0,
+      "0.022": 0.44,
+      "0.065": 1.0
+    },
+    "observations": {
+      "130_ms": "A thin band of sclera and iris remained at maximum closure in each tested pose.",
+      "250_ms": "The inspected frames reached the closed-eye artwork without the band."
+    }
+  },
+  "introduction": {
+    "actual_playback_source": "VOICEVOX:春日部つむぎ（採用音声I）",
+    "zero_delay_hotkey": true,
+    "waveform_reference_matches": [
+      {
+        "reference_window_s": [
+          0.42,
+          1.62
+        ],
+        "recorded_reference_start_s": 1.27096,
+        "waveform_correlation": 0.9922,
+        "video_window_s": [
+          1.22,
+          3.12
+        ],
+        "video_mouth_motion_start_s": 1.28,
+        "video_mouth_correlation": 0.8747,
+        "video_mouth_minus_audio_ms": 9
+      },
+      {
+        "reference_window_s": [
+          3.4,
+          4.55
+        ],
+        "recorded_reference_start_s": 1.27096,
+        "waveform_correlation": 0.9995,
+        "video_window_s": [
+          4.2,
+          6.35
+        ],
+        "video_mouth_motion_start_s": 1.276,
+        "video_mouth_correlation": 0.9789,
+        "video_mouth_minus_audio_ms": 5
+      },
+      {
+        "reference_window_s": [
+          7.3,
+          8.55
+        ],
+        "recorded_reference_start_s": 1.27096,
+        "waveform_correlation": 0.9956,
+        "video_window_s": [
+          8.2,
+          10.12
+        ],
+        "video_mouth_motion_start_s": 1.276,
+        "video_mouth_correlation": 0.9335,
+        "video_mouth_minus_audio_ms": 5
+      }
+    ],
+    "interpretation": "Relative to the supplied motion timeline, the three estimates are below one video frame and show no measurable increase from beginning to end in this recording."
+  },
+  "recording_sha256": {
+    "blink": "c95eb9e093b756dac034c1f456ba35354272cb9be55fb82d9ed1ad8dd2bddbb3",
+    "intro": "3e1704587539d291c75d7b087e87bd1923f1ef0d0b265630c16cb07ff5307254"
+  }
+}

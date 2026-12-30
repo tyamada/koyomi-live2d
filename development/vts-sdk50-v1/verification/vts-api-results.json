@@ -1,0 +1,618 @@
+{
+  "model": "koyomi-vts-v1-configured",
+  "expressions": [
+    {
+      "name": "ノーマル",
+      "activated": true,
+      "deactivated": true
+    },
+    {
+      "name": "嬉しい",
+      "activated": true,
+      "deactivated": true
+    },
+    {
+      "name": "びっくり",
+      "activated": true,
+      "deactivated": true
+    },
+    {
+      "name": "ひらめき",
+      "activated": true,
+      "deactivated": true
+    },
+    {
+      "name": "やってみよう！",
+      "activated": true,
+      "deactivated": true
+    },
+    {
+      "name": "気づいた",
+      "activated": true,
+      "deactivated": true
+    }
+  ],
+  "version": "1.35.10",
+  "meshes": 37,
+  "hasPhysicsFile": true,
+  "hotkeys": [
+    {
+      "name": "ノーマル",
+      "type": "ToggleExpression",
+      "file": "01_normal.exp3.json",
+      "onScreenButtonID": 1
+    },
+    {
+      "name": "嬉しい",
+      "type": "ToggleExpression",
+      "file": "02_happy.exp3.json",
+      "onScreenButtonID": 2
+    },
+    {
+      "name": "びっくり",
+      "type": "ToggleExpression",
+      "file": "03_surprised.exp3.json",
+      "onScreenButtonID": 3
+    },
+    {
+      "name": "ひらめき",
+      "type": "ToggleExpression",
+      "file": "04_idea.exp3.json",
+      "onScreenButtonID": 4
+    },
+    {
+      "name": "やってみよう！",
+      "type": "ToggleExpression",
+      "file": "05_lets_try.exp3.json",
+      "onScreenButtonID": 5
+    },
+    {
+      "name": "気づいた",
+      "type": "ToggleExpression",
+      "file": "06_noticed.exp3.json",
+      "onScreenButtonID": 6
+    },
+    {
+      "name": "表情を解除",
+      "type": "RemoveAllExpressions",
+      "file": "",
+      "onScreenButtonID": 7
+    },
+    {
+      "name": "自己紹介",
+      "type": "TriggerAnimation",
+      "file": "self-introduction.motion3.json",
+      "onScreenButtonID": 8
+    }
+  ],
+  "completed": true,
+  "csv_rows": 1026,
+  "cases": 67,
+  "checks": {
+    "face_X_left": {
+      "measured": -7.987,
+      "expected": -8,
+      "within_tolerance": true
+    },
+    "face_X_right": {
+      "measured": 7.9833,
+      "expected": 8,
+      "within_tolerance": true
+    },
+    "face_Y_left": {
+      "measured": -11.9855,
+      "expected": -12,
+      "within_tolerance": true
+    },
+    "face_Y_right": {
+      "measured": 11.9836,
+      "expected": 12,
+      "within_tolerance": true
+    },
+    "face_Z_left": {
+      "measured": -7.9694,
+      "expected": -8,
+      "within_tolerance": true
+    },
+    "face_Z_right": {
+      "measured": 7.9637,
+      "expected": 8,
+      "within_tolerance": true
+    },
+    "half_eyes_left": {
+      "measured": 0.4502,
+      "expected": 0.45,
+      "within_tolerance": true
+    },
+    "half_eyes_right": {
+      "measured": 0.4502,
+      "expected": 0.45,
+      "within_tolerance": true
+    },
+    "blink_both_left": {
+      "measured": 0.0002,
+      "expected": 0,
+      "within_tolerance": true
+    },
+    "blink_both_right": {
+      "measured": 0.0002,
+      "expected": 0,
+      "within_tolerance": true
+    },
+    "blink_left_left": {
+      "measured": 0.0,
+      "expected": 0,
+      "within_tolerance": true
+    },
+    "blink_left_right": {
+      "measured": 0.9998,
+      "expected": 1,
+      "within_tolerance": true
+    },
+    "blink_right_left": {
+      "measured": 0.9998,
+      "expected": 1,
+      "within_tolerance": true
+    },
+    "blink_right_right": {
+      "measured": 0.0002,
+      "expected": 0,
+      "within_tolerance": true
+    },
+    "gaze_X_negative": {
+      "measured": 0.6996,
+      "expected": 0.7,
+      "within_tolerance": true
+    },
+    "gaze_X_positive": {
+      "measured": -0.6996,
+      "expected": -0.7,
+      "within_tolerance": true
+    },
+    "gaze_Y_negative": {
+      "measured": -0.6996,
+      "expected": -0.7,
+      "within_tolerance": true
+    },
+    "gaze_Y_positive": {
+      "measured": 0.6996,
+      "expected": 0.7,
+      "within_tolerance": true
+    },
+    "mouth_0_0_form": {
+      "measured": 0.0,
+      "expected": 0,
+      "within_tolerance": true
+    },
+    "mouth_0_0_open": {
+      "measured": 0.0,
+      "expected": 0,
+      "within_tolerance": true
+    },
+    "mouth_0_0.3_form": {
+      "measured": 0.0,
+      "expected": 0,
+      "within_tolerance": true
+    },
+    "mouth_0_0.3_open": {
+      "measured": 0.3,
+      "expected": 0.3,
+      "within_tolerance": true
+    },
+    "mouth_0_0.8_form": {
+      "measured": 0.0,
+      "expected": 0,
+      "within_tolerance": true
+    },
+    "mouth_0_0.8_open": {
+      "measured": 0.8,
+      "expected": 0.8,
+      "within_tolerance": true
+    },
+    "mouth_0.7_0_form": {
+      "measured": 0.7,
+      "expected": 0.7,
+      "within_tolerance": true
+    },
+    "mouth_0.7_0_open": {
+      "measured": 0.0,
+      "expected": 0,
+      "within_tolerance": true
+    },
+    "mouth_0.7_0.3_form": {
+      "measured": 0.7,
+      "expected": 0.7,
+      "within_tolerance": true
+    },
+    "mouth_0.7_0.3_open": {
+      "measured": 0.3,
+      "expected": 0.3,
+      "within_tolerance": true
+    },
+    "mouth_0.7_0.8_form": {
+      "measured": 0.7,
+      "expected": 0.7,
+      "within_tolerance": true
+    },
+    "mouth_0.7_0.8_open": {
+      "measured": 0.8,
+      "expected": 0.8,
+      "within_tolerance": true
+    }
+  },
+  "angle_transition_hair": {
+    "ParamHairOuterL": {
+      "min": -0.23725,
+      "max": 0.245,
+      "span": 0.48225
+    },
+    "ParamHairSideL": {
+      "min": -0.25304,
+      "max": 0.26134,
+      "span": 0.51438
+    },
+    "ParamHairBangC": {
+      "min": -0.21689,
+      "max": 0.28741,
+      "span": 0.5043
+    },
+    "ParamHairBangR": {
+      "min": -0.20429,
+      "max": 0.27579,
+      "span": 0.48007
+    },
+    "ParamHairSideR": {
+      "min": -0.24077,
+      "max": 0.24865,
+      "span": 0.48942
+    },
+    "ParamHairOuterR": {
+      "min": -0.22435,
+      "max": 0.23167,
+      "span": 0.45603
+    }
+  },
+  "expression_overlap_columns": [
+    "ParamEyeLOpen",
+    "ParamEyeROpen",
+    "ParamEyeBallX",
+    "ParamEyeBallY",
+    "ParamMouthOpenY"
+  ],
+  "expression_overlap": [
+    {
+      "expression": "ノーマル",
+      "angle_x": -8,
+      "open_pose": [
+        1.0,
+        1.0,
+        0.4971,
+        0.4971,
+        0.6
+      ],
+      "blink_pose": [
+        0.0018,
+        0.0018,
+        -0.4968,
+        -0.4968,
+        0.25
+      ]
+    },
+    {
+      "expression": "ノーマル",
+      "angle_x": 0,
+      "open_pose": [
+        0.9982,
+        0.9982,
+        0.4968,
+        0.4968,
+        0.6
+      ],
+      "blink_pose": [
+        0.0013,
+        0.0013,
+        -0.4978,
+        -0.4978,
+        0.25
+      ]
+    },
+    {
+      "expression": "ノーマル",
+      "angle_x": 8,
+      "open_pose": [
+        0.9984,
+        0.9984,
+        0.4971,
+        0.4971,
+        0.6
+      ],
+      "blink_pose": [
+        0.0018,
+        0.0018,
+        -0.4968,
+        -0.4968,
+        0.25
+      ]
+    },
+    {
+      "expression": "嬉しい",
+      "angle_x": -8,
+      "open_pose": [
+        0.72,
+        0.72,
+        0.4971,
+        0.4971,
+        0.6
+      ],
+      "blink_pose": [
+        0.0013,
+        0.0013,
+        -0.4968,
+        -0.4968,
+        0.25
+      ]
+    },
+    {
+      "expression": "嬉しい",
+      "angle_x": 0,
+      "open_pose": [
+        0.7187,
+        0.7187,
+        0.4968,
+        0.4968,
+        0.6
+      ],
+      "blink_pose": [
+        0.0013,
+        0.0013,
+        -0.4968,
+        -0.4968,
+        0.25
+      ]
+    },
+    {
+      "expression": "嬉しい",
+      "angle_x": 8,
+      "open_pose": [
+        0.7187,
+        0.7187,
+        0.4968,
+        0.4968,
+        0.6
+      ],
+      "blink_pose": [
+        0.0012,
+        0.0012,
+        -0.4971,
+        -0.4971,
+        0.25
+      ]
+    },
+    {
+      "expression": "びっくり",
+      "angle_x": -8,
+      "open_pose": [
+        1.0,
+        1.0,
+        0.4978,
+        0.4978,
+        0.6
+      ],
+      "blink_pose": [
+        0.0011,
+        0.0011,
+        -0.4981,
+        -0.4981,
+        0.25
+      ]
+    },
+    {
+      "expression": "びっくり",
+      "angle_x": 0,
+      "open_pose": [
+        0.9982,
+        0.9982,
+        0.4968,
+        0.4968,
+        0.6
+      ],
+      "blink_pose": [
+        0.0015,
+        0.0015,
+        -0.4974,
+        -0.4974,
+        0.25
+      ]
+    },
+    {
+      "expression": "びっくり",
+      "angle_x": 8,
+      "open_pose": [
+        0.9982,
+        0.9982,
+        0.4968,
+        0.4968,
+        0.6
+      ],
+      "blink_pose": [
+        0.0018,
+        0.0018,
+        -0.4968,
+        -0.4968,
+        0.25
+      ]
+    },
+    {
+      "expression": "ひらめき",
+      "angle_x": -8,
+      "open_pose": [
+        1.0,
+        1.0,
+        0.4973,
+        0.4973,
+        0.6
+      ],
+      "blink_pose": [
+        0.0018,
+        0.0018,
+        -0.4968,
+        -0.4968,
+        0.25
+      ]
+    },
+    {
+      "expression": "ひらめき",
+      "angle_x": 0,
+      "open_pose": [
+        0.9982,
+        0.9982,
+        0.4968,
+        0.4968,
+        0.6
+      ],
+      "blink_pose": [
+        0.0018,
+        0.0018,
+        -0.4968,
+        -0.4968,
+        0.25
+      ]
+    },
+    {
+      "expression": "ひらめき",
+      "angle_x": 8,
+      "open_pose": [
+        0.9984,
+        0.9984,
+        0.4971,
+        0.4971,
+        0.6
+      ],
+      "blink_pose": [
+        0.0018,
+        0.0018,
+        -0.4968,
+        -0.4968,
+        0.25
+      ]
+    },
+    {
+      "expression": "やってみよう！",
+      "angle_x": -8,
+      "open_pose": [
+        0.9,
+        0.9,
+        0.4971,
+        0.4971,
+        0.6
+      ],
+      "blink_pose": [
+        0.0016,
+        0.0016,
+        -0.4968,
+        -0.4968,
+        0.25
+      ]
+    },
+    {
+      "expression": "やってみよう！",
+      "angle_x": 0,
+      "open_pose": [
+        0.8984,
+        0.8984,
+        0.4968,
+        0.4968,
+        0.6
+      ],
+      "blink_pose": [
+        0.0016,
+        0.0016,
+        -0.4968,
+        -0.4968,
+        0.25
+      ]
+    },
+    {
+      "expression": "やってみよう！",
+      "angle_x": 8,
+      "open_pose": [
+        0.8984,
+        0.8984,
+        0.4968,
+        0.4968,
+        0.6
+      ],
+      "blink_pose": [
+        0.0015,
+        0.0015,
+        -0.4971,
+        -0.4971,
+        0.25
+      ]
+    },
+    {
+      "expression": "気づいた",
+      "angle_x": -8,
+      "open_pose": [
+        0.95,
+        0.95,
+        0.4971,
+        0.4971,
+        0.6
+      ],
+      "blink_pose": [
+        0.0016,
+        0.0016,
+        -0.4971,
+        -0.4971,
+        0.25
+      ]
+    },
+    {
+      "expression": "気づいた",
+      "angle_x": 0,
+      "open_pose": [
+        0.9483,
+        0.9483,
+        0.4968,
+        0.4968,
+        0.6
+      ],
+      "blink_pose": [
+        0.0017,
+        0.0017,
+        -0.4968,
+        -0.4968,
+        0.25
+      ]
+    },
+    {
+      "expression": "気づいた",
+      "angle_x": 8,
+      "open_pose": [
+        0.9486,
+        0.9486,
+        0.4974,
+        0.4974,
+        0.6
+      ],
+      "blink_pose": [
+        0.0017,
+        0.0017,
+        -0.4968,
+        -0.4968,
+        0.25
+      ]
+    }
+  ],
+  "expression_overlap_passed": 18,
+  "introduction_animation": {
+    "samples": 108,
+    "mouth_open_max": 0.88,
+    "mouth_open_final": 0.0,
+    "left_eye_open_min": 0.0,
+    "right_eye_open_min": 0.0,
+    "loop": false,
+    "audio_played": false
+  }
+}

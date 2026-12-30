@@ -6,7 +6,7 @@
 
 通常版は **v38** です。[実行モデル一式](runtime/)を取得し、フォルダー構成を保ったまま Cubism Viewer で `runtime/koyomi.model3.json` を開いてください。[表情の一覧](preview/six-expressions.jpg)と[音声設定](audio/README.md)も参照できます。
 
-[開発版一覧](development/)には、通常版とは別に39件の実行モデルがあります。[自己紹介 v50](development/phase-2-5/point-intro-v50/) · [全身原画修正版 v24](development/art-revision-v24/) · [3Dボーン v2 r22](development/3d-bone-v2-r22/)
+[開発版一覧](development/)には、通常版とは別に40件の実行モデルがあります。[自己紹介 v50](development/phase-2-5/point-intro-v50/) · [全身原画修正版 v24](development/art-revision-v24/) · [3Dボーン v2 r22](development/3d-bone-v2-r22/)
 
 ## 通常版 v38 の編集原本を復元する
 
@@ -47,7 +47,9 @@ CMO3はZIPとは別に配布しています。3版ともMac版Cubism Editor 5.3.
 
 ## 通常版と過去の動作確認
 
-収録動画は全89本です。通常版と過去の確認動画16本、[開発版](development/)の確認動画62本、下表の全身モデルなどの紹介・比較動画11本があります。
+[v68の表情と体の傾き](development/v68-introduction-rig/)・[v70のViewer音声同期](development/v70-single-left-eyelid/)・[VTube Studio用v1](development/vts-sdk50-v1/)・[短いまばたきに対応したv2](development/vts-sdk50-v2-short-blink/)
+
+収録動画は全92本です。通常版と過去の確認動画16本、[開発版](development/)の確認動画65本、下表の全身モデルなどの紹介・比較動画11本があります。
 
 音声は **VOICEVOX:春日部つむぎ** です。[合成音声の利用条件](VOICE.md)が適用されます。30秒版では冒頭の約9秒に自己紹介が入り、その後は無音で表情が変わります。
 
@@ -81,7 +83,7 @@ CMO3はZIPとは別に配布しています。3版ともMac版Cubism Editor 5.3.
 
 - [利用条件](LICENSE.md)　独自のモデル、原画、モーション、映像などには、権利を保有する範囲で CC BY 4.0 を適用します。
 - [クレジットと表記例](CREDITS.md)　使用した素材の作者・出典・ライセンスを示し、変更した場合はその旨を明記してください。
-- [音声付き動画の索引](VOICE.md)　合成音声 **VOICEVOX:春日部つむぎ** は CC BY 4.0 の対象外です。音声付き44本の出典と旧公開元の記録を掲載しています。単体音声は同梱しません。
+- [音声付き動画の索引](VOICE.md)　合成音声 **VOICEVOX:春日部つむぎ** は CC BY 4.0 の対象外です。音声付き47本の出典と旧公開元の記録を掲載しています。単体音声は同梱しません。
 
 ## ファイルの構成
 

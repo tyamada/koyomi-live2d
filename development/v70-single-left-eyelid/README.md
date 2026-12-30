@@ -8,11 +8,13 @@
 
 Viewerで両版に同じ姿勢を適用しました。左目の開き0.008、左笑い目0.65、呼吸1、体Z＋2、開口0.45です。v70では左目が一本の線で表示されました。実行用モデルの `SmileBlinkCheck` には、呼吸、体の傾き、開口とまばたきを重ねた12秒の確認モーションを登録しています。
 
-比較試写はCubism Coreで同じ画角・モーションと音源を使って描画したもので、左がv69、右がv70です。音声から求めた開口値と音声トラックは同じ時間軸を使います。Viewerの音声同期は未検証です。Cubism Coreで1,080通りを検査し、左閉眼線と左笑い目素材以外の頂点・不透明度は一致しました。[検証記録](verification.json)
+比較試写はCubism Coreで同じ画角・モーションと音源を使って描画したもので、左がv69、右がv70です。音声から求めた開口値と音声トラックは同じ時間軸を使います。Viewerでの同期は下記の実録画で検証しました。Cubism Coreで1,080通りを検査し、左閉眼線と左笑い目素材以外の頂点・不透明度は一致しました。[検証記録](verification.json)
 
 独自素材と映像は権利の存在と保有の範囲で [CC BY 4.0](../../LICENSE.md) を適用します。試写の音声は **VOICEVOX:春日部つむぎ**（ノーマル）で、CC BY 4.0の対象外です。[VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/)・[春日部つむぎ公式規約](https://tsumugi-official.studio.site/rule)
 
 ## Viewerでの音声同期
+
+**修正前の同期不具合**を確認するための[標準Viewerの録画](preview/viewer-v70-audio-check.mp4)と[測定記録](viewer-sync-check.json)です。音声より口が冒頭で約0.928秒、後半で約1.258秒先に動きます。同期を修正した結果は次の録画で確認できます。両録画の音声は **VOICEVOX:春日部つむぎ**（ノーマル）で、CC BY 4.0の対象外です。
 
 [起動順を修正したViewerでの実録画](preview/viewer-v70-synchronized.mp4) · 再現手順（初回移行版には未同梱） · [修正後の測定結果](viewer-sync-fixed.json)
 
