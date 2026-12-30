@@ -16,9 +16,15 @@ Cubism Coreで1,080通りを比較しました。変更は左閉眼線の形状�
 
 ## CMO3編集原本の復元
 
-v71の編集原本は別途取得します。旧公開元の固定版から [`koyomi-v71.cmo3`](https://github.com/tyamada/manga-prompt-kit/blob/d6999fdacf27b9a398b18c4b18f5556c2ebe804e/live2d/koyomi/development/v71-left-eyelid-curve/koyomi-v71.cmo3) をダウンロードし、このREADMEと同じフォルダーに保存してください。
+旧公開元の [`koyomi-v71.cmo3`](https://github.com/tyamada/manga-prompt-kit/blob/main/live2d/koyomi/development/v71-left-eyelid-curve/koyomi-v71.cmo3) を取得してください。下記のSHA-256が異なる場合は使用を控えてください。
 
 - 復元先（リポジトリ直下からの相対パス）　`development/v71-left-eyelid-curve/koyomi-v71.cmo3`
-- SHA-256　`cb39862cd6360ce85de91a43df9df8bbd98216ba20532bdb04426c376115f5a6`
+- SHA-256　`6e47dec9a3b64579fdfa9f9e7b35b08f82a42b178a1c1e16059819614e4fcf16`
 
 取得したファイルのSHA-256が一致することを確認し、作業用コピーをCubism Editorで開きます。
+
+個人パスと一時フォルダーへの参照を相対パスに変更しました。埋め込みPNG 638枚はすべて変更前と同一です。[外部PSDの対応表](../../README.md#psd-references)を参照してください。
+
+**2026年12月30日の確認**　Mac版 Cubism Editor 5.3.05 FREEで、修正前、修正版、修正版を閉じて開き直した後の初期表示を比較しました。キャンバスの同じ領域（1650 × 1210画素）で差は0画素でした。原画参照の自動復旧は修正前後とも0件でした。全モーションや外部PSDの再インポートは試していません。
+
+**保存と再出力**　ワープデフォーマの変換の分割数が9×9の上限を超えるため、FREE版が保存とMOC3書き出しをキャンセルしました。Editorで保存したファイルの再読み込みと再出力結果の照合は未検証です。モデルの構造は維持しています。

@@ -28,7 +28,7 @@ Viewerで両版に同じ姿勢を適用しました。左目の開き0.008、左
 2. 実行用7件のSHA-256を照合し、一時フォルダーにコピーしたモデルに音声を関連付けます。Viewer付属のBasicPlayerも検証時のハッシュと一致する場合に限り、起動したプロセスのメモリ上で補正します。Viewer本体、設定、元のモデルは変更しません。
 3. 補正の適用を一時フォルダーの `agent.log` で確認し、Viewerの `motions → SmileBlinkCheck → smile-blink-check.motion3.json` を再生します。
 
-この試験で使った起動スクリプト、補正用のJavaコード、単体音声はこのリポジトリに含まれません。起動スクリプトと補正用コードの使い方は[旧公開元の音声付きの起動手順](https://github.com/tyamada/manga-prompt-kit/blob/d6999fdacf27b9a398b18c4b18f5556c2ebe804e/live2d/koyomi/development/v70-single-left-eyelid/README.md#音声付きの起動手順)を参照してください。
+この試験で使った起動スクリプト、補正用のJavaコード、単体音声はこのリポジトリに含まれません。起動スクリプトと補正用コードの使い方は[旧公開元の音声付きの起動手順](https://github.com/tyamada/manga-prompt-kit/blob/main/live2d/koyomi/development/v70-single-left-eyelid/README.md#音声付きの起動手順)を参照してください。
 
 ### 起動順と測定結果
 
@@ -66,9 +66,15 @@ PY
 
 ## CMO3編集原本の復元
 
-v70の編集原本は別途取得します。旧公開元の固定版から [`koyomi-v70.cmo3`](https://github.com/tyamada/manga-prompt-kit/blob/d6999fdacf27b9a398b18c4b18f5556c2ebe804e/live2d/koyomi/development/v70-single-left-eyelid/koyomi-v70.cmo3) をダウンロードし、このREADMEと同じフォルダーに保存してください。
+旧公開元の [`koyomi-v70.cmo3`](https://github.com/tyamada/manga-prompt-kit/blob/main/live2d/koyomi/development/v70-single-left-eyelid/koyomi-v70.cmo3) を取得してください。下記のSHA-256が異なる場合は使用を控えてください。
 
 - 復元先（リポジトリ直下からの相対パス）　`development/v70-single-left-eyelid/koyomi-v70.cmo3`
-- SHA-256　`43b7ab26b8881a39e4064b991cfd2346a8b668e590e87d880155c716fcbb9757`
+- SHA-256　`292f5bd61be674372b72a5810c7959b790c9733a1e3a3f7d0b5ccd8f71abb978`
 
 取得したファイルのSHA-256が一致することを確認し、作業用コピーをCubism Editorで開きます。
+
+個人パスと一時フォルダーへの参照を相対パスに変更しました。埋め込みPNG 638枚はすべて変更前と同一です。[外部PSDの対応表](../../README.md#psd-references)を参照してください。
+
+**2026年12月30日の確認**　Mac版 Cubism Editor 5.3.05 FREEで、修正前、修正版、修正版を閉じて開き直した後の初期表示を比較しました。キャンバスの同じ領域（1650 × 1210画素）で差は0画素でした。原画参照の自動復旧は修正前後とも0件でした。全モーションや外部PSDの再インポートは試していません。
+
+**保存と再出力**　ワープデフォーマの変換の分割数が9×9の上限を超えるため、FREE版が保存とMOC3書き出しをキャンセルしました。Editorで保存したファイルの再読み込みと再出力結果の照合は未検証です。モデルの構造は維持しています。

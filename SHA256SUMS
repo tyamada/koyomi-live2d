@@ -1,7 +1,7 @@
 1c7147a812089f60b1527f02a150853761d50adc9e0de9b0968df6eb290af960  .gitignore
 380e2a0d494a9d12bf14a5d68b507f323f8a533cd5765713a260c50268c3226c  CREDITS.md
 5a8387735469efd583957beccaa7264e95be87f3b8b1bba107992f18b37b9a9e  LICENSE.md
-ee24c581125a2c91facaac3a7fa81dac842ff9ec39e4855fde165f1bf36de9ad  README.md
+d50f7e74052462c97428fc5ae1f1dbcd92e8c7f86b26ca364fd682463ed0343c  README.md
 9a0357304d937161151d4a57d0222437c82d99a7c8fbf07c0a77c077a32350db  VOICE.md
 1039c245d977fbc6789e68271edfcf3fbf27d057bb51d9fc1d4c5e1701455206  audio/README.md
 fac7510a8be06db1be56216b3a0574602bb49c3fee69818409e6cd04e9ba5979  audio/script.txt
@@ -1418,7 +1418,7 @@ b85ed46950e6dbc181ba6bca7e490b2123be12fc6037e1c6700a2367297fbc52  development/v6
 798afcc3bea80b09fb5140307a86aa52d37ce1d9e499c2a5e86e7892ec12537e  development/v67-breathing/runtime/koyomi-v67.model3.json
 845a8490d16d6ebabde515df8e22eb0ad3168a9fdf6e7cee4d372ffdbb887af0  development/v67-breathing/runtime/koyomi-v67.physics3.json
 70a122eae908565d3505ce28c4e9e9b6f8b1f08e16163314a80650e42de9df51  development/v67-breathing/verification.json
-d4918f6ce56f6b3f391f218db5c7655c91beaefe3b7a6ce0f721a24e89d2069e  development/v69-smile-blink/README.md
+bdcc1286139c67b7cdd6024eb58658160035223d72bd681a4585b9d4447ff87a  development/v69-smile-blink/README.md
 430f4b0571bdc639e1da0aa607582ce21362fdaf3de878b75b8ba7cc31625576  development/v69-smile-blink/preview/combination-check.jpg
 0e582b182d58993a5a3670982340985827a0465b774dc953b212a25a873e09a1  development/v69-smile-blink/runtime/breathing.motion3.json
 2b3e6c9b89ca49937519b37e64e84c47bb7fc6662dae251abd88fc5c1367a1d3  development/v69-smile-blink/runtime/koyomi-v69.2048/texture_00.png
@@ -1427,7 +1427,7 @@ d2baf3c2ddcf2f230d070598b0724bfc5361ea752f2e5db034745ffe5e96a317  development/v6
 dd8f7257db0d0469a4049c7409a5e4e545c8afd0873242280e1e3554749fb1d0  development/v69-smile-blink/runtime/koyomi-v69.model3.json
 845a8490d16d6ebabde515df8e22eb0ad3168a9fdf6e7cee4d372ffdbb887af0  development/v69-smile-blink/runtime/koyomi-v69.physics3.json
 182f76dcad0cc2f2425231cbf1e481adc72b92e22cc5016986b96a87fc2b8cd4  development/v69-smile-blink/verification.json
-4c9c7d1213bcfa4b38b4031933ebcffc933e02f944a8629953de39d8d13b143e  development/v70-single-left-eyelid/README.md
+ba2d0a5b7b77d3f572ee9d0426a873b3f37f3ddadc1f8339a1cb3bb8b6f3880b  development/v70-single-left-eyelid/README.md
 132de026d78a5f8d5330a76afc844a490837ffa2efbfd63f9da1ab4085d9a615  development/v70-single-left-eyelid/preview/viewer-closure.jpg
 0e582b182d58993a5a3670982340985827a0465b774dc953b212a25a873e09a1  development/v70-single-left-eyelid/runtime/breathing.motion3.json
 2b3e6c9b89ca49937519b37e64e84c47bb7fc6662dae251abd88fc5c1367a1d3  development/v70-single-left-eyelid/runtime/koyomi-v70.2048/texture_00.png
@@ -1438,7 +1438,7 @@ d2baf3c2ddcf2f230d070598b0724bfc5361ea752f2e5db034745ffe5e96a317  development/v7
 575be03e163cb2c1f5417cfba5bffa8cf5f0a9f9819f8bd99a3d66aa63bbb2ff  development/v70-single-left-eyelid/runtime/smile-blink-check.motion3.json
 815e8eba3a52d5c76e8fe2c42224f52157092d7e7d1bb810f1b3e75b8799a2a5  development/v70-single-left-eyelid/verification.json
 29c9443fbc0397ccbe19ba69e9074e6d4ba5f74a4e6f1297d77d50afe238b878  development/v70-single-left-eyelid/viewer-sync-fixed.json
-113c36121d84272c0f3859bd0fa37c39ce0bea3e298e313dd6d0608db66b6377  development/v71-left-eyelid-curve/README.md
+4ef29a036081701f687b8ba68bdbe13c153b08fc4ac565ab607d7cc1aa4e6dbb  development/v71-left-eyelid-curve/README.md
 bd808a243c7ea44cf63d41700c79b70a06e3232033e68b284b3271fe42b148c9  development/v71-left-eyelid-curve/preview/viewer-blink-comparison.jpg
 0e582b182d58993a5a3670982340985827a0465b774dc953b212a25a873e09a1  development/v71-left-eyelid-curve/runtime/breathing.motion3.json
 2b3e6c9b89ca49937519b37e64e84c47bb7fc6662dae251abd88fc5c1367a1d3  development/v71-left-eyelid-curve/runtime/koyomi-v71.2048/texture_00.png
@@ -1449,7 +1449,7 @@ d2baf3c2ddcf2f230d070598b0724bfc5361ea752f2e5db034745ffe5e96a317  development/v7
 575be03e163cb2c1f5417cfba5bffa8cf5f0a9f9819f8bd99a3d66aa63bbb2ff  development/v71-left-eyelid-curve/runtime/smile-blink-check.motion3.json
 a0fd9aa6a94b6f65b50a509ebfbf5f82e54fc2f616478ab9501678b2a9411cb2  development/v71-left-eyelid-curve/verification.json
 6316e59de795a4e4583745358fd2af823ab5fc372400cbf8f6f344b3f7ba7ca0  development/v71-left-eyelid-curve/viewer-comparison.json
-8348913d03d262ae722cb1d17ebe0f82ef910842d7981752f9ea4c716867553e  development/v72-half-open-smile/README.md
+a3610d1d552993799675c8999cf27f38333ad6d1504fd4adb7e3e2491f9ea914  development/v72-half-open-smile/README.md
 5fea8b026f1215c0a39ddeb7a106da20a028e6b69c735cbab8c00bcad1361719  development/v72-half-open-smile/preview/comparison.jpg
 0e582b182d58993a5a3670982340985827a0465b774dc953b212a25a873e09a1  development/v72-half-open-smile/runtime/breathing.motion3.json
 2b3e6c9b89ca49937519b37e64e84c47bb7fc6662dae251abd88fc5c1367a1d3  development/v72-half-open-smile/runtime/koyomi-v72.2048/texture_00.png
@@ -1463,7 +1463,7 @@ f8681f198cb0684b53d2d02f624ab81364760ea666d3ac14d380b23071b137a5  development/v7
 4278509aef6dee7c27da44db70dae5edb42997a80a426101d78b3ddd9babe0b0  development/vts-sdk50-v2-short-blink/README.md
 d8ec7e24624b19433318891eae77ae0e9bd3a2065275e06412ff710ac0c8969b  development/vts-sdk50-v2-short-blink/blink-api-comparison.csv
 36e2727e7e04463757ee8990d890025c6c041e4464ddea9711cf6e4f55a90d70  development/vts-sdk50-v2-short-blink/verification.json
-3db6f041eb5e368a777d98a78dc7e31d415c161fd689ebc75e087c798610a8af  development/vts-sdk50-v27-sleeve-elbow-continuity/README.md
+516c94878132dda7805a262bc47f48b05534e3368895d0144d2c34afdcdb7019  development/vts-sdk50-v27-sleeve-elbow-continuity/README.md
 7423afab37da3a4d2b0c608f8dd2e2bc70c25e141c479588ff16973e61909cc9  development/vts-sdk50-v27-sleeve-elbow-continuity/cutouts.json
 327a9810830bf9d324f3a835be2ea4641cca6648f3b38d973fd93839efab9ff6  development/vts-sdk50-v27-sleeve-elbow-continuity/koyomi-vts-v27-sleeve-elbow-continuity/LICENSE.md
 370bd32f25c4d2bd1cc4f24b7a482863c20c4117345f5ff69f425942193267ef  development/vts-sdk50-v27-sleeve-elbow-continuity/koyomi-vts-v27-sleeve-elbow-continuity/expressions/01_normal.exp3.json
@@ -1495,7 +1495,7 @@ c1228167f3a50a072eaddec3f5884bb340cb9dde6c076ac01e2abba2879e5adb  development/vt
 f8a21b871a622a049e82957b7c6818a6571e1cc8f4960f598faea8bf74b9e2b7  development/vts-sdk50-v27-sleeve-elbow-continuity/koyomi-vts-v27-sleeve-elbow-continuity/textures/texture_6.png
 e45ea371a0eae6214a6a0be31ebbb4b5b8d1369ef0d3aa102d832be84528689f  development/vts-sdk50-v27-sleeve-elbow-continuity/koyomi-vts-v27-sleeve-elbow-continuity/textures/texture_7.png
 0606bce3d2cacfceff2d4831c2a993d2123fae0ac05d1cef8a4bc6e3fb26addf  development/vts-sdk50-v27-sleeve-elbow-continuity/koyomi-vts-v27-sleeve-elbow-continuity/textures/texture_8.png
-b6c66c3c5684638d175a6a415b136391581f89723f367e255ca48187837ca548  development/vts-sdk50-v27-sleeve-elbow-continuity/koyomi-vts-v27.cmo3
+ad864f3661eb09d6ffec0c2576178fd6260a477690c48e4cb16f38de9ca4f10d  development/vts-sdk50-v27-sleeve-elbow-continuity/koyomi-vts-v27.cmo3
 21a27e29463fc97b90d3a4e298dbd2ab9ad428e13a2f4586f4ea8aff29f8a1a0  development/vts-sdk50-v27-sleeve-elbow-continuity/preview/koyomi-v27-vtube-studio-voice-i.mp4
 619196fd7c956aeb4a8e506e903735f5193cdd59cc35eca5b557817542c60f8c  development/vts-sdk50-v27-sleeve-elbow-continuity/preview/v26-v27-native-matched-frames.jpg
 f239a8ff5c11f78af26128b18b41a0c5937c59eed71552d76704e015a5f96889  development/vts-sdk50-v27-sleeve-elbow-continuity/preview/v26-v27-same-input.jpg
@@ -1554,8 +1554,8 @@ f1c910cf6f37aad459ec7813e7d5158429c4d1b82033d9f744328b00468241f5  development/vt
 f1321069d8c991c27eb635331d0568eb63650aa2d56e544a218b0766d59af0a6  development/vts-sdk50-v3-tracking/koyomi-vts-v3/textures/texture_00.png
 fe61468df4b0830d6468cbed8c0b630cdb263ed8bb8cda9cde8945a88e19ef2d  development/vts-sdk50-v3-tracking/vts-api-check.json
 0368ac28ac1e6e3f72174072fead1dea60ce8c3ec2e9d93fced2577794da0470  development/vts-sdk50-v3-tracking/vts-blink-check.csv
-90c2c1673c05f2436e755791a40e90ffb32d9332f0e2469ec951f28eb9dd8f44  development/vts-sdk50-v5-full-body-gestures/README.md
-bd5085c61a714a7725463ec8d6a408b882078a1f2117fd2c8e0a95a9f7ddb009  development/vts-sdk50-v5-full-body-gestures/koyomi-vts-v5.cmo3
+ebcbabd2a53fa78bab6d33906ce120a753296494fb39303b6a4ae56f8e9b9dd6  development/vts-sdk50-v5-full-body-gestures/README.md
+b86c2d165ff1788262a11bd87109ea31a4042d3ce09b70d46b326722a7f5b2c4  development/vts-sdk50-v5-full-body-gestures/koyomi-vts-v5.cmo3
 b3c07e47a8daadc004852cd17f07cf2f4878b4f644fe12f7b9e2a88ff6e5ef3b  development/vts-sdk50-v5-full-body-gestures/koyomi-vts-v5-full-body-gestures/LICENSE.md
 370bd32f25c4d2bd1cc4f24b7a482863c20c4117345f5ff69f425942193267ef  development/vts-sdk50-v5-full-body-gestures/koyomi-vts-v5-full-body-gestures/expressions/01_normal.exp3.json
 f32fb3457a358dd42a9e9e9572a1f0840dbb1c152bfd4082bb209af049ce6bbb  development/vts-sdk50-v5-full-body-gestures/koyomi-vts-v5-full-body-gestures/expressions/02_happy.exp3.json

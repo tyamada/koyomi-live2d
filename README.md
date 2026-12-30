@@ -4,7 +4,7 @@
 
 こまいろ日和（Komairo Hiyori）／校内くらし試作部が制作する、小坂こよみのLive2Dモデルと動作検証の記録です。
 
-モデルの配布と[開発版の案内](development/README.md)はこのリポジトリで更新します。[旧公開元の制作資料](https://github.com/tyamada/manga-prompt-kit/tree/d6999fdacf27b9a398b18c4b18f5556c2ebe804e/live2d/koyomi)には、過去の配布物や検証用ツールが残っています。編集原本の取得には各版の固定リンクと復元手順を使ってください。
+モデルの配布と[開発版の案内](development/README.md)はこのリポジトリで更新します。[旧公開元の制作資料](https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/koyomi)には、過去の配布物や検証用ツールが残っています。編集原本の取得には各版の固定リンクと復元手順を使ってください。
 
 通常版は **v38** です。[実行モデル一式](runtime/)を取得し、フォルダー構成を保ったまま Cubism Viewer で `runtime/koyomi.model3.json` を開いてください。[表情の一覧](preview/six-expressions.jpg)と[音声設定](audio/README.md)も参照できます。
 
@@ -100,6 +100,28 @@ CMO3はZIPとは別に配布しています。3版ともMac版Cubism Editor 5.3.
 | [VTS版v27](development/vts-sdk50-v27-sleeve-elbow-continuity/README.md) | [CMO3](development/vts-sdk50-v27-sleeve-elbow-continuity/koyomi-vts-v27.cmo3) | 原画参照171件、パラメータ階層2件 |
 
 3版ともFREE版の保存制限により、復旧後の保存・再読み込みは未検証です。制作素材一式は含まれません。各版のREADMEに確認内容と同梱範囲を記載しています。
+
+<a id="psd-references"></a>
+
+### 編集原本6件のPSD参照
+
+v69〜v72とVTS版v5・v27では、ユーザーフォルダーを指す11件と一時フォルダーを指す2件を、下表の相対パスに変更しました。元のPSD名と埋め込み画像は維持しています。表は外部原画を手動で再指定するときの対応表です。初期表示の確認には埋め込み画像を使用しました。外部PSDの自動接続や再インポート後の表示は未確認です。
+
+| CMO3内の参照先 | 制作時の参照ファイルとのSHA-256照合 |
+|---|---|
+| `psd/01/happy-eyes.psd` | [同一PSD](source/happy-eyes.psd) |
+| `psd/02/hair-strands-add.psd` | [同一PSD](source/hair-strands-add.psd) |
+| `psd/03/neck-update-original-layers.psd` | [同一PSD](development/v33-smooth-turn/source/neck-update-original-layers.psd) |
+| `psd/04/depth-overlap-add.psd` | [同一PSD](development/v34-depth-study/source/depth-overlap-add.psd) |
+| `psd/05/left-overlap-add.psd` | [同一PSD](source/left-overlap-add.psd) |
+| `psd/06/right80-continuous-add.psd` | [同一PSD](development/v40-right80-switching/source/right80/right80-continuous-add.psd) |
+| `psd/07/skin-clean-add.psd` | [同一PSD](development/v44-eye-skin-study/source/skin-clean-add.psd) |
+| `psd/08/right60-rig-parts.psd` | [同一PSD](development/v42-mid60-rig/source/right60-rig-parts.psd) |
+| `psd/09/collar-clip.psd` | [同一PSD](development/v50-collar-clip-study/source/collar-clip.psd) |
+| `psd/10/right60-rig-parts.psd` | 08と同名ですが内容が異なります。08では代用できません。 |
+| `psd/11/koyomi-v56-body-mapped.psd` | 元の参照先にファイルがなく、同一性を確認できません。 |
+| `psd/12/koyomi-v57-body-corrected.psd` | 元の参照先にファイルがなく、同一性を確認できません。 |
+| `psd/13/koyomi-v62-intermediate-head.psd` | 元の参照先にファイルがなく、同一性を確認できません。 |
 
 ## 通常版と過去の動作確認
 
