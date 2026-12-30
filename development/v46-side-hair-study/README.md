@@ -5,7 +5,7 @@ v45を基に、画面右の横髪の内縁を、横を向くにつれて外へ�
 - [採用音声I・顔向き・開閉・6表情のViewer確認動画](preview/study-turn-30s.mp4)
 - [6表情の比較](preview/study-turn-six-expressions.jpg)
 - Cubism編集データ（初回移行版には未同梱）
-- [Viewer用モデル](runtime/koyomi.model3.json)
+- [実行用フォルダー](runtime/)の全13件を、サブフォルダーの構成を保ったまま取得します。Cubism Viewerで [`runtime/koyomi.model3.json`](runtime/koyomi.model3.json) を開きます。
 
 101段階の向きと3通りの開閉で新たな表示面の反転は0件でした。v45との比較で、位置が変わる描画パーツは対象の横髪1点です。モーション・表情・髪の物理設定は同一です。[検証記録](verification/)
 

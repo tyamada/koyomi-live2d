@@ -15,7 +15,7 @@ v41の中間原画候補Cを17パーツに分け、Cubismで目と口を動か�
 
 分割前の原画はv41の[中間原画候補C](../v41-intermediate-art/source/right60-candidate-C.png)と[下塗り](../v41-intermediate-art/source/right60-underpaint.png)です。
 
-- 実行：`runtime/koyomi.model3.json`
+- [実行用フォルダー](runtime/)の全6件を、サブフォルダーの構成を保ったまま取得します。Cubism Viewerで [`runtime/koyomi.model3.json`](runtime/koyomi.model3.json) を開きます。
 - Cubism編集原本：`source/koyomi-v42-mid60.cmo3`
 - 読み込み用PSD：`source/right60-rig-parts.psd`（17層）
 - 各パーツのPNG・作画用SVG・[素材情報](source/parts.json)

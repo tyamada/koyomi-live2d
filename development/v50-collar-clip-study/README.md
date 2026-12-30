@@ -4,7 +4,8 @@ v49のv42中間向きリグに、首の下側を徐々に透過させる反転�
 
 - [顔向きの往復・まばたき・口・6表情の音声付き動画](preview/study-turn-30s.mp4)
 - [中間向き固定の音声付き動画](preview/study-voice-30s.mp4)
-- Cubism編集原本（初回移行版には未同梱）・[実行用モデル](runtime/koyomi.model3.json)
+- Cubism編集原本（初回移行版には未同梱）
+- [実行用フォルダー](runtime/)の全13件を、サブフォルダーの構成を保ったまま取得します。Cubism Viewerで [`runtime/koyomi.model3.json`](runtime/koyomi.model3.json) を開きます。
 - [マスク素材](source/collar-clip.psd)・[検証記録](verification/)
 
 ## PSDの再インポート

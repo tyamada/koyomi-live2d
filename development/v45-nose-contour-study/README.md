@@ -5,7 +5,7 @@ v44を基に、横向きの終点で肌の輪郭を作る4頂点を調整しま�
 - [採用音声Iと顔向き・開閉・6表情の確認動画](preview/study-turn-30s.mp4)
 - [6表情の比較](preview/study-turn-six-expressions.jpg)
 - Cubism編集データ（初回移行版には未同梱）
-- [Viewer用モデル](runtime/koyomi.model3.json)
+- [実行用フォルダー](runtime/)の全13件を、サブフォルダーの構成を保ったまま取得します。Cubism Viewerで [`runtime/koyomi.model3.json`](runtime/koyomi.model3.json) を開きます。
 
 通常〜45度・開閉・6表情の頂点位置はv38との差が1e-6未満です。101段階の向きと3通りの開閉で、新たな表示面の反転は0件でした。口・目・表情のモーション、6表情設定、髪の物理設定はv44と同一です。[検証記録](verification/)
 

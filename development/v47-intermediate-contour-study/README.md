@@ -6,7 +6,7 @@ v46を基に、既存の肌パーツにv42の中間向きの輪郭を参照し�
 - [顔向き・まばたき・口・6表情のViewer確認動画（無音）](preview/study-turn-30s-silent.mp4)
 - [6表情の比較](preview/study-turn-six-expressions.jpg)
 - Cubism編集データ（初回移行版には未同梱）
-- [実行用モデル](runtime/koyomi.model3.json)
+- [実行用フォルダー](runtime/)の全13件を、サブフォルダーの構成を保ったまま取得します。Cubism Viewerで [`runtime/koyomi.model3.json`](runtime/koyomi.model3.json) を開きます。
 - [検証記録](verification/)
 
 45度では元の形を保ち、その先で中間の形を経由します。101段階の向きと3通りの開閉で新しい面の反転はありませんでした。モーション、6表情、髪の物理設定はv46と同一です。

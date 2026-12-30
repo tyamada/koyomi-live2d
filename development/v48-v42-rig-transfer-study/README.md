@@ -5,7 +5,8 @@ v47のCubismモデルへ、v42の頭部、両目、眉、口の17描画パーツ
 - [採用音声I付きのViewer確認動画](preview/study-turn-30s.mp4)
 - [中間向き固定での音声と開閉の確認動画](preview/study-voice-30s.mp4)
 - [45度側での6表情](preview/study-turn-six-expressions.jpg)
-- Cubism編集原本（初回移行版には未同梱）・[実行用モデル](runtime/koyomi.model3.json)
+- Cubism編集原本（初回移行版には未同梱）
+- [実行用フォルダー](runtime/)の全13件を、サブフォルダーの構成を保ったまま取得します。Cubism Viewerで [`runtime/koyomi.model3.json`](runtime/koyomi.model3.json) を開きます。
 - [移植したパーツ・マスク・開閉形状の照合](verification/rig-transfer-verification.json)
 
 動作確認では顔向きパラメーター `ParamProfileR80` の0.4でv42が表示されます。0と1ではv47の形状と表示を保ちます。途中は両頭部の透明度で切り替える試作のため輪郭が重なります。襟元の境目、右80度の鼻先と顎・首の形、およびv42側への専用の笑顔目など6表情の移植は未完成です。動画後半の6表情は45度側で確認できます。

@@ -10,7 +10,7 @@
 
 - Cubism編集原本（初回移行版には未同梱）
 - [8層PSD](source/koyomi-v37-right80-study.psd)・[分割した原画8枚](source/right80-parts/)
-- [実行用試作](runtime/koyomi-v37-right80-study.model3.json)
+- [実行用フォルダー](runtime/)の全5件を、サブフォルダーの構成を保ったまま取得します。Cubism Viewerで [`runtime/koyomi-v37-right80-study.model3.json`](runtime/koyomi-v37-right80-study.model3.json) を開きます。
 - [素材の検査](source-verification.json)・[実行モデルの検査](runtime-verification.json)
 
 Cubism Editorで取り込み、2048×2048の1枚へ100%で配置してMOC3を書き出しました。Viewerの`StateCheck`は通常→閉眼→発話口→閉眼＋発話口を各3秒表示します。これは0/1の終点だけを切り替える検査で、滑らかなまばたきの実演とは扱いません。

@@ -15,7 +15,9 @@ v38の正面〜45度の顔立ち・採用音声I・既存6表情と、v39で改�
 
 ## 実行と編集
 
-`runtime/koyomi.model3.json` が実行モデル、`source/koyomi-v40.cmo3` がCubism編集原本です。`source/right80/` に右80度の追加PSD・PNG・SVGを含めています。基礎の正面PSDは[通常配布の原画](../../source/koyomi-v38.psd)を参照してください。
+[実行用フォルダー](runtime/)の全30件を、サブフォルダーの構成を保ったまま取得します。Cubism Viewerで [`runtime/koyomi.model3.json`](runtime/koyomi.model3.json) を開きます。
+
+`source/koyomi-v40.cmo3` がCubism編集原本です。`source/right80/` に右80度の追加PSD・PNG・SVGを含めています。基礎の正面PSDは[通常配布の原画](../../source/koyomi-v38.psd)を参照してください。
 
 右80度の素材を編集するときは、[追加PSD](source/right80/right80-continuous-add.psd)と[パーツの配置記録](source/right80/parts.json)を合わせて参照してください。
 

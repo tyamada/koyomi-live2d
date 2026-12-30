@@ -8,7 +8,7 @@
 - [中間形状の音声同期確認・後半の6表情（30秒）](preview/study-voice-30s.mp4)／[無音版](preview/study-voice-30s-silent.mp4)
 - [向きの途中フレーム](preview/turn-states.jpg)／[6表情の比較](preview/study-turn-six-expressions.jpg)
 - Cubism編集原本：`source/koyomi-v43.cmo3`
-- 実行モデル：`runtime/koyomi.model3.json`
+- [実行用フォルダー](runtime/)の全13件を、サブフォルダーの構成を保ったまま取得します。Cubism Viewerで [`runtime/koyomi.model3.json`](runtime/koyomi.model3.json) を開きます。
 - [編集箇所・未合格理由](source/editing-notes.json)
 
 音声：**VOICEVOX:春日部つむぎ**（採用音声I）。映像と音声を同じ時間だけ切り出し、音声単独の同期補正は行っていません。単体WAVとSound参照は公開物に含めません。音声の再生成・自分の環境での組み合わせは[採用音声Iの案内](../../audio/README.md)を参照してください。

@@ -7,7 +7,8 @@
 - [向きの往復・採用音声I・開閉・6表情（30秒）](preview/study-turn-30s.mp4)／[無音版](preview/study-turn-30s-silent.mp4)
 - [中間向きの音声同期・6表情（30秒）](preview/study-voice-30s.mp4)／[無音版](preview/study-voice-30s-silent.mp4)
 - [向きの途中フレーム](preview/turn-states.jpg)／[6表情比較](preview/study-turn-six-expressions.jpg)
-- 編集原本：`source/koyomi-v44.cmo3`、実行モデル：`runtime/koyomi.model3.json`
+- 編集原本：`source/koyomi-v44.cmo3`
+- [実行用フォルダー](runtime/)の全13件を、サブフォルダーの構成を保ったまま取得します。Cubism Viewerで [`runtime/koyomi.model3.json`](runtime/koyomi.model3.json) を開きます。
 - 横向き用の肌：`source/R44_SkinClean.png`、読み込みPSD：`source/skin-clean-add.psd`
 - [編集箇所と残る作業](source/editing-notes.json)
 

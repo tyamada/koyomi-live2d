@@ -4,7 +4,8 @@ v48に移植したv42のリグを基に、手前の眉を既存の表情パラ�
 
 - [中間向き固定の採用音声I付きViewer動画](preview/study-voice-30s.mp4)
 - [中間向きの表情比較](preview/study-voice-six-expressions.jpg)
-- Cubism編集原本（初回移行版には未同梱）・[実行用モデル](runtime/koyomi.model3.json)
+- Cubism編集原本（初回移行版には未同梱）
+- [実行用フォルダー](runtime/)の全13件を、サブフォルダーの構成を保ったまま取得します。Cubism Viewerで [`runtime/koyomi.model3.json`](runtime/koyomi.model3.json) を開きます。
 - [眉の動きの照合](verification/rig-transfer-verification.json)・[同期測定](verification/video-sync.json)
 
 二重輪郭と襟元の境目、右80度の鼻先と顎から首の形は未完成です。衣装を手前に重ねる試行は首に新たな段差が出たため取り除きました。眉が既存の表情に連動する一方、移植先での6表情の仕上げは制作中です。

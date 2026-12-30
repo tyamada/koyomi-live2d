@@ -15,7 +15,9 @@ v38のモデルへ、v37の右80度素材から分割した13パーツを追加�
 
 ## 編集と実行
 
-`source/koyomi-v39.cmo3` はCubism編集原本、`source/right80/` は右80度用の追加PSD・PNG等、`runtime/koyomi.model3.json` は実行用モデルです。基礎の正面PSDは[通常配布の原画](../../source/koyomi-v38.psd)を参照します。追加素材のPSDだけで全モデル原画を置換しないでください。
+[実行用フォルダー](runtime/)の全29件を、サブフォルダーの構成を保ったまま取得します。Cubism Viewerで [`runtime/koyomi.model3.json`](runtime/koyomi.model3.json) を開きます。
+
+`source/koyomi-v39.cmo3` はCubism編集原本、`source/right80/` は右80度用の追加PSD・PNG等です。基礎の正面PSDは[通常配布の原画](../../source/koyomi-v38.psd)を参照します。追加素材のPSDだけで全モデル原画を置換しないでください。
 
 右80度の素材を編集するときは、[追加PSD](source/right80/right80-continuous-add.psd)と[パーツの配置記録](source/right80/parts.json)を合わせて参照してください。
 

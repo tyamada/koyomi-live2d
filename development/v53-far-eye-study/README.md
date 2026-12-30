@@ -3,7 +3,7 @@
 斜め横向きで奥側に見える目を、v52に対して90%の大きさに調整した開発版です。目のクリッピングとテクスチャ画像は維持しています。右80度までの連続変形と鼻先・顎から首の仕上げは開発中です。
 
 - Cubism編集用モデル（初回移行版には未同梱）
-- [実行用モデル](runtime/koyomi-v53.model3.json)
+- [実行用フォルダー](runtime/)の全13件を、サブフォルダーの構成を保ったまま取得します。Cubism Viewerで [`runtime/koyomi-v53.model3.json`](runtime/koyomi-v53.model3.json) を開きます。
 - [採用音声I付き確認動画](preview/study-voice-30s.mp4)と[無音版](preview/study-voice-30s-silent.mp4)
 - [修正前後の比較](preview/far-eye-before-after.jpg)と[中間向きの6表情](preview/six-expressions.jpg)
 - [まばたきとマスクの検証記録](verification/far-eye.json)と[口の動きと音声の同期記録](verification/video-sync.json)
