@@ -2,7 +2,7 @@
 
 # こよみLive2D 開発中の資料
 
-- **全身採寸と3D骨格設計**　[主要動作点v2の136図と顔の回転角・設計v1](koyomi-base-motion-skeleton-v1/README.md)
+- **全身採寸と3D骨格設計**　[設計v2 方向別の位置補正と40点の再照合](koyomi-base-motion-skeleton-v2/README.md) · [主要動作点v2の136図と顔の回転角・設計v1](koyomi-base-motion-skeleton-v1/README.md)
 
 - **素体主要動作点**　[v2 関節印・顔の回転・支持脚の修正](koyomi-base-motion-art-v2/README.md) · v1 [12動作・17姿勢の8方向原画と時刻](koyomi-base-motion-art-v1/README.md)
 
