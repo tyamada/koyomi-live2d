@@ -4,11 +4,19 @@
 
 こまいろ日和（Komairo Hiyori）／校内くらし試作部が制作する、小坂こよみのLive2Dモデルと動作検証の記録です。
 
-モデルの配布と[開発版の案内](development/README.md)はこのリポジトリで更新します。[旧公開元の制作資料](https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/koyomi)には、過去の配布物や検証用ツールが残っています。編集原本の取得には各版の固定リンクと復元手順を使ってください。
+モデルの配布と[開発版の案内](development/README.md)はこのリポジトリで更新します。[旧公開元の制作資料](https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/koyomi)には、過去の配布物や検証用ツールが残っています。
 
 通常版は **v38** です。[実行モデル一式](runtime/)を取得し、フォルダー構成を保ったまま Cubism Viewer で `runtime/koyomi.model3.json` を開いてください。[表情の一覧](preview/six-expressions.jpg)と[音声設定](audio/README.md)も参照できます。
 
 [開発版一覧](development/)には、通常版とは別に40件の実行モデルがあります。[自己紹介 v50](development/phase-2-5/point-intro-v50/) · [全身原画修正版 v24](development/art-revision-v24/) · [3Dボーン v2 r22](development/3d-bone-v2-r22/)
+
+## 旧版のCMO3編集原本の保管と復元
+
+v31・v45〜v49・v53・v66・v67のCMO3編集原本9件は、保管用のコピーを非公開で管理しています。過去に公開した原本は、現在も旧リポジトリの履歴から取得できます。
+
+各版の固定リンクから原本を取得し、SHA-256が一致することを確認してから、指定の場所に作業用コピーを置いてください。
+
+**版別の復元手順**　[v31](#v27〜v31のcmo3編集原本の復元) · [v45](development/v45-nose-contour-study/README.md) · [v46](development/v46-side-hair-study/README.md) · [v47](development/v47-intermediate-contour-study/README.md) · [v48](development/v48-v42-rig-transfer-study/README.md) · [v49](development/v49-mid-rig-expression-study/README.md) · [v53](development/v53-far-eye-study/README.md) · [v66](development/v66-profile-runtime/README.md) · [v67](development/v67-breathing/README.md)
 
 ## 通常版 v38 の編集原本を復元する
 
