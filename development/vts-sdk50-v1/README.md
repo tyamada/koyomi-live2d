@@ -7,17 +7,21 @@
 | VTube Studioで追従・表情・自己紹介を使う | [設定付きZIP](koyomi-vts-v1-sdk50-configured.zip) | [設定後の6表情](preview/expressions-configured.jpg) |
 | Cubism Viewerで書き出し時の状態を確認する | [通常版ZIP](koyomi-vts-v1-sdk50.zip) | [書き出し時の6表情](preview/expressions.jpg) |
 
-設定付き版では視線を動かせるように表情04〜06から視線指定を外しています。同名ファイルを混ぜないでください。[検証記録](verification.json)の `configured/koyomi-vts-v1.vtube.json` は、設定付きZIP内の `koyomi-vts-v1-configured/koyomi-vts-v1.vtube.json` に対応します。[v2](../vts-sdk50-v2-short-blink/README.md)では短いまばたきの追従を調整しています。
+設定付き版では、Auto-Setupの11項目から追従用の `MouthSmile → ParamEyeLSmile` を外し、10項目に整理しました。視線を動かせるように表情04〜06から視線指定を外しています。同名ファイルを混ぜないでください。[検証記録](verification.json)の `configured/koyomi-vts-v1.vtube.json` は、設定付きZIP内の `koyomi-vts-v1-configured/koyomi-vts-v1.vtube.json` に対応します。[v2](../vts-sdk50-v2-short-blink/README.md)では短いまばたきの追従を調整しています。
 
 ## 比較と実機確認
+
+旧公開元の制作時の `main`（`f7889fe`）とその履歴を調べ、顔向き、まばたき、口パク、6表情、髪揺れを採用音声Iと合わせて確認済みのv38（`5577dae`）を比較の基準に選びました。
 
 [比較動画](preview/koyomi-v38-vts-comparison.mp4)は左がv38、右がv1です。Cubism Coreで顔と口の動きに同じ入力を使い、採用音声Iに合わせて描画しました。
 
 [Cubism Coreでの比較記録](verification.json)では、顔の角度、目の開閉、視線、発話口を組み合わせた864通りで、v1の頂点と不透明度がv38と一致しました。
 
-Steam版VTube Studio 1.35.10では、公式APIから追従入力を送り、67条件で1,026サンプルを記録しました。定常状態の判定には各条件の最後の4点の中央値を使いました。6表情と顔の向き3通り（正面・左右8度）を組み合わせた18条件でも、閉眼・視線・開口の入力に応答しました。実カメラ・マイクでの追従は未検証です。
+MacのSteam版VTube Studio 1.35.10では、公式APIから追従入力を送り、67条件で1,026サンプルを記録しました。定常状態の判定には各条件の最後の4点の中央値を使いました。6表情と顔の向き3通り（正面・左右8度）を組み合わせた18条件でも、閉眼・視線・開口の入力に応答しました。自己紹介をボタンで再生し、終了後に開口が0に戻ることも確認しました。実カメラ・マイクでの追従は未検証です。
 
-- [画面での確認結果](verification/vts-window-qa.md)・[測定値](verification/vts-window-qa.json)
+初回の動作確認では、VTube Studio内での採用音声Iと口パクの同期は測定していません。その後の[同期試験](verification/vts-window-qa.md)では、音声の遅延を0に設定し、同じホットキーで音声と自己紹介モーションを再生しました。録画から推定した口の動きの遅れは、音声に対して冒頭が約9 ms、中盤と終盤が各約5 msで、いずれも録画の1フレーム未満でした。
+
+- [測定値](verification/vts-window-qa.json)
 - [APIの結果](verification/vts-api-results.json)・[追従の記録](verification/vts-tracking.csv)・[自己紹介の記録](verification/vts-introduction-motion.csv)
 
 [モデルと資料の利用条件](LICENSE.md)を確認してください。ZIPに単体音声は含まれません。**VOICEVOX:春日部つむぎ**（ノーマル）の合成音声はCC BY 4.0の対象外です。[音声の出典と利用条件](../../VOICE.md)
