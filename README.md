@@ -45,6 +45,23 @@ CMO3はZIPとは別に配布しています。3版ともMac版Cubism Editor 5.3.
 
 3版ともFREE版の保存制限により、復旧後の保存・再読み込みは未検証です。制作素材一式は含まれません。各版のREADMEに確認内容と同梱範囲を記載しています。
 
+## 通常版と過去の動作確認
+
+収録動画は全89本です。通常版と過去の確認動画16本、[開発版](development/)の確認動画62本、下表の全身モデルなどの紹介・比較動画11本があります。
+
+音声は **VOICEVOX:春日部つむぎ** です。[合成音声の利用条件](VOICE.md)が適用されます。30秒版では冒頭の約9秒に自己紹介が入り、その後は無音で表情が変わります。
+
+| 内容 | 音声付き | 無音 |
+|---|---|---|
+| 自己紹介（9.5秒） | [再生](preview/self-introduction.mp4) | [再生](preview/self-introduction-silent.mp4) |
+| 左右の動きと6表情（30秒） | [再生](preview/showcase-30s.mp4) | [再生](preview/showcase-30s-silent.mp4) |
+| 左斜めと6表情（30秒） | [再生](preview/showcase-l45-30s.mp4) | [再生](preview/showcase-l45-30s-silent.mp4) |
+
+部位別の確認動画はすべて無音です。
+
+- 顔と表情　[顔向き](preview/head-turn-check.mp4) · [視線](preview/gaze-check.mp4) · [眉](preview/brow-check.mp4) · [眉の角度](preview/brow-angle-check.mp4) · [口](preview/mouth-check.mp4) · [表情](preview/expression-test.mp4)
+- 髪と物理演算　[髪の動き](preview/hair-test.mp4) · [毛束](preview/hair-strands-check.mp4) · [物理演算あり](preview/physics-on.mp4) · [物理演算なし](preview/physics-off.mp4)
+
 ## 紹介動画と動作比較
 
 6版の動画11本とWebVTT字幕4件を収録しています。字幕は同名のMP4と一緒に取得し、WebVTT対応プレーヤーで読み込めます。
@@ -64,7 +81,7 @@ CMO3はZIPとは別に配布しています。3版ともMac版Cubism Editor 5.3.
 
 - [利用条件](LICENSE.md)　独自のモデル、原画、モーション、映像などには、権利を保有する範囲で CC BY 4.0 を適用します。
 - [クレジットと表記例](CREDITS.md)　使用した素材の作者・出典・ライセンスを示し、変更した場合はその旨を明記してください。
-- [音声付き動画の索引](VOICE.md)　合成音声 **VOICEVOX:春日部つむぎ** は CC BY 4.0 の対象外です。音声付き7本の出典と旧公開元の記録を掲載しています。単体音声は同梱しません。
+- [音声付き動画の索引](VOICE.md)　合成音声 **VOICEVOX:春日部つむぎ** は CC BY 4.0 の対象外です。音声付き44本の出典と旧公開元の記録を掲載しています。単体音声は同梱しません。
 
 ## ファイルの構成
 

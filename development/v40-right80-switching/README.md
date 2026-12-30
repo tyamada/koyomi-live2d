@@ -6,8 +6,8 @@ v38の正面〜45度の顔立ち・採用音声I・既存6表情と、v39で改�
 
 ## 確認動画
 
-- 45度→右80度の切り替え・音声・まばたき・口・後半の6表情（初回移行版には未同梱）／無音版（初回移行版には未同梱）
-- 右80度を保持した音声同期確認・後半の既存6表情（初回移行版には未同梱）／無音版（初回移行版には未同梱）
+- [45度→右80度の切り替え・音声・まばたき・口・後半の6表情](preview/right80-turn-30s.mp4)／[無音版](preview/right80-turn-30s-silent.mp4)
+- [右80度を保持した音声同期確認・後半の既存6表情](preview/right80-voice-30s.mp4)／[無音版](preview/right80-voice-30s-silent.mp4)
 - [4回の切り替え前後のフレーム](preview/transition-frames.jpg)／[6表情](preview/right80-turn-six-expressions.jpg)
 - [v39から保持した開閉形状](preview/blink-mouth-states.jpg)
 
@@ -40,3 +40,5 @@ Viewerでは `Right80Turn` の `showcase-r80.motion3.json` を再生すると移
 
 
 連続モーフに向けた次工程として、[v41の中間原画候補と仮分割PSD](../v41-intermediate-art/README.md)を保存しています。v41は原画準備版で、Cubismへの組み込みは未完了です。本v40の実行モデルは変更していません。
+
+[音声付き動画の出典と利用条件](../../VOICE.md)

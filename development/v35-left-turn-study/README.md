@@ -4,11 +4,11 @@ v34を基に左斜め向きの頭部・髪の追従を追加した開発版で�
 
 ![左向きの5段階](preview/smooth-left-comparison.jpg)
 
-左右を行き来する音声付き30秒（初回移行版には未同梱） · 無音版（初回移行版には未同梱） · 左向きの低速確認（初回移行版には未同梱）
+[左右を行き来する音声付き30秒](preview/showcase-both-30s.mp4) · [無音版](preview/showcase-both-30s-silent.mp4) · [左向きの低速確認](preview/smooth-left-check.mp4)
 
 ![左向きでの6表情](preview/profile-l45-six-expressions.jpg)
 
-左斜め終点・音声付き30秒（初回移行版には未同梱） · 無音版（初回移行版には未同梱）
+[左斜め終点・音声付き30秒](preview/showcase-l45-30s.mp4) · [無音版](preview/showcase-l45-30s-silent.mp4)
 
 音声：**VOICEVOX:春日部つむぎ**。Viewerの実再生を録画しています。動画と音声を別々にずらす補正、収録後の音声差し替えは行っていません。待ち時間は映像と音声を一緒にカットしています。録画中は重い動画変換を止め、確認用Viewerを1画面だけ動かしました。測定結果は[連続向き](verification/both-video-verification.json)・[左終点](verification/l45-video-verification.json)に記録しています。今回の測定では、音声に対する口の遅れは左右の連続向き約0.020秒、左終点約0.012秒でした。30fpsの測定分解能は約0.033秒です。
 
@@ -38,3 +38,5 @@ CMO3編集原本（初回移行版には未同梱）と[37層PSD](source/koyomi-
 独自のモデル・原画・文書・映像部分は **CC BY 4.0**、合成音声は例外です。[利用条件](LICENSE.md)・[クレジット](CREDITS.md)。単体WAV、個人パスが映る全画面録画、SDK・アプリ本体は公開対象から除外しています。
 
 制作時に参照した機能：[Live2D公式・動きの反転](https://docs.live2d.com/cubism-editor-manual/motion-mirroring/)。反転後に親子の追従と実行モデルの表示を確認しています。
+
+[音声付き動画の出典と利用条件](../../VOICE.md)

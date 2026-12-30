@@ -4,8 +4,8 @@
 
 ## 確認動画と編集原本
 
-- 顔向きの連続変形試作・採用音声I・開閉・6表情（30秒）（初回移行版には未同梱）／無音版（初回移行版には未同梱）
-- 中間形状の音声同期確認・後半の6表情（30秒）（初回移行版には未同梱）／無音版（初回移行版には未同梱）
+- [顔向きの連続変形試作・採用音声I・開閉・6表情（30秒）](preview/study-turn-30s.mp4)／[無音版](preview/study-turn-30s-silent.mp4)
+- [中間形状の音声同期確認・後半の6表情（30秒）](preview/study-voice-30s.mp4)／[無音版](preview/study-voice-30s-silent.mp4)
 - [向きの途中フレーム](preview/turn-states.jpg)／[6表情の比較](preview/study-turn-six-expressions.jpg)
 - Cubism編集原本：`source/koyomi-v43.cmo3`
 - 実行モデル：`runtime/koyomi.model3.json`
@@ -28,3 +28,5 @@ v42の顔・目・鼻・耳・髪をv38の基準へ合わせ、45度・中間・
 ## 利用条件
 
 独自モデル・編集素材・モーション・文書・検証記録・映像部分は、権利の存在と保有の範囲で **CC BY 4.0**。**合成音声は対象外**でVOICEVOXと春日部つむぎの規約に従います。[利用条件](LICENSE.md)・[クレジット](CREDITS.md)。単体WAV・全画面録画・アプリ・SDKは含めません。
+
+[音声付き動画の出典と利用条件](../../VOICE.md)

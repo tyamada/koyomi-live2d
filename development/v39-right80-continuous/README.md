@@ -6,8 +6,8 @@ v38のモデルへ、v37の右80度素材から分割した13パーツを追加�
 
 ## 確認動画
 
-- 右80度で音声・開閉を確認、後半に既存6表情（初回移行版には未同梱）／無音版（初回移行版には未同梱）
-- 45度→80度の接続試行：二重輪郭が残る（初回移行版には未同梱）／無音版（初回移行版には未同梱）
+- [右80度で音声・開閉を確認、後半に既存6表情](preview/right80-voice-30s.mp4)／[無音版](preview/right80-voice-30s-silent.mp4)
+- [45度→80度の接続試行：二重輪郭が残る](preview/right80-turn-refined-30s.mp4)／[無音版](preview/right80-turn-refined-30s-silent.mp4)
 - [開眼・半眼・閉眼と口の途中形状](preview/blink-mouth-states.jpg)
 - [6表情](preview/right80-turn-refined-six-expressions.jpg)／[接続の未解決フレーム](preview/transition-known-issue.jpg)
 
@@ -31,3 +31,5 @@ v38のモデルへ、v37の右80度素材から分割した13パーツを追加�
 
 
 後継の[v40](../v40-right80-switching/README.md)では、閉眼中の排他的な切り替え方式で確認モーションの二重輪郭を解消しています。全角度の連続モーフは今後の課題です。本ページはv39時点の記録です。
+
+[音声付き動画の出典と利用条件](../../VOICE.md)

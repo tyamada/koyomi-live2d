@@ -4,13 +4,13 @@ v35の左右向きを基に、左向きで遠くなる目の幅、鼻筋側の�
 
 ![左向き5段階](preview/smooth-left-comparison.jpg)
 
-左右連続・音声付き30秒（初回移行版には未同梱） · 無音版（初回移行版には未同梱） · 途中角度の低速確認（初回移行版には未同梱）
+[左右連続・音声付き30秒](preview/showcase-both-30s.mp4) · [無音版](preview/showcase-both-30s-silent.mp4) · [途中角度の低速確認](preview/smooth-left-check.mp4)
 
 ![v35との比較](preview/v35-v36-left-comparison.jpg)
 
 ![左向きの6表情](preview/profile-l45-six-expressions.jpg)
 
-左終点・音声付き30秒（初回移行版には未同梱） · 無音版（初回移行版には未同梱）
+[左終点・音声付き30秒](preview/showcase-l45-30s.mp4) · [無音版](preview/showcase-l45-30s-silent.mp4)
 
 ![閉眼と口の確認](preview/blink-mouth-check.jpg)
 
@@ -51,3 +51,5 @@ CMO3（初回移行版には未同梱）と[39層PSD](source/koyomi-v36.psd)を�
 独自のモデル・原画・文書・映像部分は **CC BY 4.0**、合成音声は例外です。[利用条件](LICENSE.md)・[クレジット](CREDITS.md)。単体WAV、個人パスが映る全画面録画、SDK・アプリ本体は配布しません。
 
 制作時の機能参照：[Live2D公式・ワープデフォーマ](https://docs.live2d.com/cubism-editor-manual/making-and-placement-of-warp-deformer/)。
+
+[音声付き動画の出典と利用条件](../../VOICE.md)

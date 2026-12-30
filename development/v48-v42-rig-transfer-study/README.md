@@ -2,8 +2,8 @@
 
 v47のCubismモデルへ、v42の頭部、両目、眉、口の17描画パーツとその変形を移しました。中間位置でv42の目と口が動きます。既存と移植側の画像を1枚のテクスチャアトラスに再配置しました。
 
-- 採用音声I付きのViewer確認動画（初回移行版には未同梱）
-- 中間向き固定での音声と開閉の確認動画（初回移行版には未同梱）
+- [採用音声I付きのViewer確認動画](preview/study-turn-30s.mp4)
+- [中間向き固定での音声と開閉の確認動画](preview/study-voice-30s.mp4)
 - [45度側での6表情](preview/study-turn-six-expressions.jpg)
 - Cubism編集原本（初回移行版には未同梱）・[実行用モデル](runtime/koyomi.model3.json)
 - [移植したパーツ・マスク・開閉形状の照合](verification/rig-transfer-verification.json)
@@ -13,3 +13,5 @@ v47のCubismモデルへ、v42の頭部、両目、眉、口の17描画パーツ
 音声は **VOICEVOX:春日部つむぎ**（採用音声I）です。Viewerを内蔵スピーカー経由で再生し、収録した音声と映像を同じ時刻で切り出しています。音声単独の同期補正はありません。[同期測定](verification/video-sync.json)・[採用音声Iの利用案内](../../audio/README.md)
 
 独自モデル・編集素材・モーション・文書・映像部分は権利の保有範囲でCC BY 4.0です。合成音声は対象外で、VOICEVOXと春日部つむぎの利用条件に従います。単体WAVと全画面録画は公開物から除外しています。[利用条件](LICENSE.md)・[クレジット](CREDITS.md)
+
+[音声付き動画の出典と利用条件](../../VOICE.md)

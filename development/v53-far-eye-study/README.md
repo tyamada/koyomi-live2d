@@ -4,10 +4,12 @@
 
 - Cubism編集用モデル（初回移行版には未同梱）
 - [実行用モデル](runtime/koyomi-v53.model3.json)
-- 採用音声I付き確認動画（初回移行版には未同梱）と無音版（初回移行版には未同梱）
+- [採用音声I付き確認動画](preview/study-voice-30s.mp4)と[無音版](preview/study-voice-30s-silent.mp4)
 - [修正前後の比較](preview/far-eye-before-after.jpg)と[中間向きの6表情](preview/six-expressions.jpg)
 - [まばたきとマスクの検証記録](verification/far-eye.json)と[口の動きと音声の同期記録](verification/video-sync.json)
 
 Cubism Viewerで実行用モデルを開くと、モーションと6表情を確認できます。音声は確認動画で聴けます。Viewerでも音を出す場合は[採用音声Iの再生成手順](../../audio/README.md)を参照し、再生成したWAVをローカルのみに保存して、発話モーションの `Sound` にその相対パスを設定してください。
 
 独自素材と動画の映像部分には、権利の存在と保有の範囲で[CC BY 4.0](LICENSE.md)を適用します。合成音声は適用範囲外です。[音声クレジットと利用条件](CREDITS.md)を確認してください。音声：VOICEVOX:春日部つむぎ。
+
+[音声付き動画の出典と利用条件](../../VOICE.md)
