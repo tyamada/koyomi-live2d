@@ -1,0 +1,35 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>小坂こよみ ｜ 素体の採寸と3D骨格</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1120px;background:#eff3f5;color:#152c43;font:15px/1.6 system-ui;padding:20px}h1{font-size:clamp(20px,3vw,28px);margin:4px 0 14px}small{letter-spacing:.13em;color:#40657b}button,select,a{background:white;color:#143957;padding:7px 11px;border:1px solid #bccdda;border-radius:7px;text-decoration:none;font:inherit;cursor:pointer}button.on{background:#125869;color:white}nav,footer{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:10px 0}main{display:grid;grid-template-columns:1fr 1fr;gap:16px}section{background:white;border-radius:14px;overflow:hidden;text-align:center}h2{font-size:16px;margin:11px}canvas{width:100%;max-width:385px;display:block;margin:auto}#space{background:#142a41}section+section{background:#142a41;color:white}input{vertical-align:middle;accent-color:#17b6a5}#orbit{width:55%}p{margin:8px 0 12px}#details{padding:10px;background:#dfe9ed;border-radius:8px}label{white-space:nowrap}@media(max-width:650px){main{grid-template-columns:1fr}body{padding:10px}}
+</style><small>小坂こよみ　 /　 素体主要動作点 v2　 /　 骨格設計 01</small><h1>全身の採寸と3D骨格</h1>
+<nav><select id="pose" aria-label="姿勢"></select><span id="dirs"></span></nav>
+<div id="details"></div>
+<main><section><h2>原画と再投影　 <label><input id="show" type="checkbox" checked>重ねる</label></h2><canvas id="flat" width="724" height="1086"></canvas><p>○ 原画上の点　<span style="color:#b72c68">● 15px超の差</span></p></section>
+<section><h2>3D骨格　 <span style="color:#ff9488">本人右</span> ／ <span style="color:#52e2cc">本人左</span></h2><canvas id="space" width="724" height="1086"></canvas><p>回転　<input type="range" id="orbit" min="0" max="360" aria-label="骨格の回転"><output id="deg"></output></p></section></main>
+<p id="report"></p><footer><a href="face.csv">顔の推定角</a><a href="dimensions.csv">採寸表</a><a href="joints.csv">対応点</a><a href="skeleton.json">3D座標</a><a href="README.md">測定方法</a></footer>
+<script src="data.js"></script><script>
+const $=s=>document.getElementById(s),poses=model.poses,pose=$('pose'),turn=$('orbit'),show=$('show'),dirs=$('dirs')
+let k=0,p,img
+poses.forEach(v=>pose.add(new Option(String(v.id).padStart(2,'0')+'　'+v.title,v.id)))
+function select(j){k=j;turn.value=45*k;[...dirs.children].forEach((b,i)=>b.className=i===k?'on':'');draw()}
+for(let i=0;i<8;i++){const b=document.createElement('button');b.textContent=i*45+'°';b.onclick=()=>select(i);dirs.append(b)}
+function draw(){
+ const d=p.headDegrees.map(x=>x.toFixed(1)),e=p.errors[k]
+ $('details').textContent='顔の推定角　右＋ / 左− '+d[0]+'°　 前傾 '+d[1]+'°　 右傾 '+d[2]+'°'
+ $('report').textContent='この方向の比較点 '+e[0]+'　位置差の中央値 '+e[1].toFixed(2)+' px　最大 '+e[3].toFixed(2)+' px'+(p.id===8&&k===3?'　袖と手袋の左右配色が不一致。腕の採寸に注意。':'')
+ $('deg').textContent=turn.value+'°'
+ for(const flat of [true,false]){
+ const ctx=$(flat?'flat':'space').getContext('2d');ctx.setTransform(2,0,0,2,0,0);ctx.clearRect(0,0,362,543)
+ if(flat){if(img.naturalWidth)ctx.drawImage(img,k%4*362,Math.floor(k/4)*543,362,543,0,0,362,543);if(!show.checked)continue}
+ const t=(flat?45*k:+turn.value)*Math.PI/180,s=flat?p.scale:.88,o=flat?p.offsets[k]:[181,255],pts={}
+ for(const [n,[x,y,z]] of Object.entries(p.positions))pts[n]=[o[0]+s*(x*Math.cos(t)-z*Math.sin(t)),o[1]-s*y]
+ function line(a,b,c,w){ctx.beginPath();ctx.moveTo(...a);ctx.lineTo(...b);ctx.strokeStyle=c;ctx.lineWidth=w;ctx.stroke()}
+ function dot(a,c,r){ctx.beginPath();ctx.arc(...a,r,0,Math.PI*2);ctx.fillStyle=c;ctx.fill()}
+ const color=n=>n.length>1||'CNO'.includes(n)?(flat?'#323051':'#ffd477'):n===n.toUpperCase()?(flat?'#bc3935':'#ff9488'):(flat?'#007572':'#52e2cc')
+ if(!flat){for(let j=1;j<11;j++)line([0,j*50],[362,j*50],'#213951',.7);dot(pts.O,'#385266',30)}
+ for(const [n,[m]] of Object.entries(model.edges)){line(pts[n],pts[m],color(n),flat?1.4:3);dot(pts[n],color(n),flat?2:3.6)}
+ if(flat)for(const [n,q] of Object.entries(p.measured[k])){let a=pts[n],bad=Math.hypot(q[0]-a[0],q[1]-a[1])>15;line(a,q,bad?'#bf166e':'#767491',bad?1.7:.8);dot(q,'white',3.2);dot(q,bad?'#bf166e':'#102e55',2)}
+ }}
+pose.onchange=()=>{p=poses[+pose.value-1];img=new Image;img.onload=draw;img.onerror=()=>{$('report').textContent='原画フォルダーも一緒に展開してください'};img.src='../koyomi-base-motion-art-v2/art/'+String(p.id).padStart(2,'0')+'.png';select(k)}
+turn.oninput=show.onchange=draw;pose.value=12;pose.onchange()
+</script></html>

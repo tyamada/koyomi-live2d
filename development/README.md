@@ -2,6 +2,8 @@
 
 # こよみLive2D 開発中の資料
 
+- **全身採寸と3D骨格設計**　[主要動作点v2の136図と顔の回転角・設計v1](koyomi-base-motion-skeleton-v1/README.md)
+
 - **素体主要動作点**　[v2 関節印・顔の回転・支持脚の修正](koyomi-base-motion-art-v2/README.md) · v1 [12動作・17姿勢の8方向原画と時刻](koyomi-base-motion-art-v1/README.md)
 
 - **原画着色版**　[r22 お礼225°の裾の位置と指先の検証](koyomi-base-motion-check-b30-h35-u4-color-r22/README.md)。再検証用にr6の原画、r17の可逆動画と測定値、r21の再生用動画を収録。
