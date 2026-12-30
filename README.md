@@ -23,6 +23,18 @@
 
 現在の同梱ファイルは [SHA256SUMS](SHA256SUMS) で照合できます。[制作時の検証台帳](verification/files.json) は当時のファイル構成と照合値を記録しています。
 
+### 原画と制作記録をたどる
+
+[制作・確認記録（v21〜v44）](guides/production.md)では、各版で変更した箇所と検証範囲を確認できます。v38の[原画パーツ](source/parts/)と[編集原本の再出力結果](verification/editor-roundtrip.json)は、復元後に素材と書き出し結果を照合するときに使います。
+
+| 確認したい箇所 | 統合PSD・設定 | 追加素材と照合記録 |
+| --- | --- | --- |
+| 初期の原画分割 | [v17の原画PSD](source/koyomi-v17.psd) | v21の編集原本から参照するときのファイル名は `こよみ_元絵境界分割_v17.psd` |
+| 笑顔の目 | [v25](source/koyomi-v25.psd) | [笑顔の目の追加PSD](source/happy-eyes.psd) |
+| 毛束の分割と揺れ | [v26](source/koyomi-v26.psd)・[v27](source/koyomi-v27.psd) | [毛束の追加PSD](source/hair-strands-add.psd)・[毛束の照合結果](source/strands-check.json) |
+| 正面の顔立ち | [v31の35層PSD](source/koyomi-v31.psd) | 首と肌、毛束、笑顔の目を個別に編集する際は、35層を一括で差し替えないでください。 |
+| 左向きの重なり | [v36の設定](source/rig-notes-v36.json) | [左向きの原画記録](source/left-overlap-source.json)・[重なりの追加PSD](source/left-overlap-add.psd) |
+
 ## 全身原画版の配布ZIPと編集原本
 
 VTube Studio用のSDK 5.0モデルです。改訂版（migration-r1）では、旧ZIP内の `LICENSE.md` を移行先の利用条件に更新しました。モデルとモーションは旧ZIPと同じです。
@@ -52,6 +64,8 @@ CMO3はZIPとは別に配布しています。3版ともMac版Cubism Editor 5.3.
 収録動画は全92本です。通常版と過去の確認動画16本、[開発版](development/)の確認動画65本、下表の全身モデルなどの紹介・比較動画11本があります。
 
 音声は **VOICEVOX:春日部つむぎ** です。[合成音声の利用条件](VOICE.md)が適用されます。30秒版では冒頭の約9秒に自己紹介が入り、その後は無音で表情が変わります。
+
+v38の測定結果は[左右の連続シーン](verification/both-video-verification.json)と[左斜めのシーン](verification/l45-video-verification.json)に分けて記録しています。中間向きの輪郭と顎の調整は、[v47の採用音声I付き確認動画](development/v47-intermediate-contour-study/preview/study-turn-speaker-30s.mp4)で確認できます。
 
 | 内容 | 音声付き | 無音 |
 |---|---|---|

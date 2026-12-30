@@ -17,6 +17,8 @@
 
 肌に描き込まれていた前髪の線を除いた下塗り画像を用意し、元の193頂点の肌を複製して適用しました。通常は元画像、横向きでは新画像を表示します。新画像が十分に表示されてから元画像を隠し、肌に穴が空かない順序にしています。肌の追加親枠で形状差が出た試行は不採用とし、元メッシュを復元したうえで透明度を直接設定しました。
 
+[v34の頭部PNG](../v34-depth-study/source/03_Skin_Head.png)と[肌の位置合わせ記録](source/skin-registration.json)で、下塗りの位置を確認できます。作画時の[生成条件](source/generation.json)と[生成指示](source/generation-prompt.txt)も保存しています。
+
 元の50パーツのUVとテクスチャ参照は完全一致、既存の参照画像領域の変更は0画素です。[画像参照の照合](verification/atlas-verification.json)。通常状態・正面〜45度・閉眼・開口・6表情の頂点位置はv38との差1e-6未満、101段階×3通りの開閉で新たな表示面の反転は0でした。[Core検証](verification/core-verification.json)。[肌と奥側の目の切り替え](verification/visibility-verification.json)。これらは右80度の作画・自然さの合格を意味しません。
 
 ## 再生と音声

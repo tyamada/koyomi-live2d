@@ -1,4 +1,5 @@
 {
+  "standard_viewer_baseline_file": "viewer-sync-check.json",
   "standard_viewer_baseline": {
     "opening_mouth_lead_seconds": 0.93,
     "later_mouth_lead_seconds": 1.26

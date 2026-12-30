@@ -17,6 +17,8 @@ v38の正面〜45度の顔立ち・採用音声I・既存6表情と、v39で改�
 
 `runtime/koyomi.model3.json` が実行モデル、`source/koyomi-v40.cmo3` がCubism編集原本です。`source/right80/` に右80度の追加PSD・PNG・SVGを含めています。基礎の正面PSDは[通常配布の原画](../../source/koyomi-v38.psd)を参照してください。
 
+右80度の素材を編集するときは、[追加PSD](source/right80/right80-continuous-add.psd)と[パーツの配置記録](source/right80/parts.json)を合わせて参照してください。
+
 Viewerでは `Right80Turn` の `showcase-r80.motion3.json` を再生すると移行を確認できます。`Right80Voice` は右80度の音声確認、`Right80States` は低速の開閉確認です。動画の後半には既存の6表情が入っています。右80度専用の6表情を新たに完成させた版ではありません。
 
 配布物にWAVとSound参照は含みません。音声を再生成して自分の環境で組み合わせる場合は、[採用音声Iの案内](../../audio/README.md)を参照し、対象モーションへSoundを設定してください。

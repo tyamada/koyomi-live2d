@@ -9,7 +9,7 @@
 元の正面デザインを参照し、画面右へ大きく向いた頭部、顔の下塗り、閉眼・発話口を作成。後髪／顔・耳・首／前髪・髪留め／眉／開眼／閉じ口／閉眼／開き口の8層へ分けました。角度は作画上の目安で計測値ではありません。
 
 - Cubism編集原本（初回移行版には未同梱）
-- [8層PSD](source/koyomi-v37-right80-study.psd)
+- [8層PSD](source/koyomi-v37-right80-study.psd)・[分割した原画8枚](source/right80-parts/)
 - [実行用試作](runtime/koyomi-v37-right80-study.model3.json)
 - [素材の検査](source-verification.json)・[実行モデルの検査](runtime-verification.json)
 
