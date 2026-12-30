@@ -2,7 +2,7 @@
 
 # こよみLive2D 開発中の資料
 
-- **素体骨格**　[v27 着座終点と安定性の比較](koyomi-base-skeleton-v27/README.md) · [v26 着座と途中反転の検証](koyomi-base-skeleton-v26/README.md) · [8方向の素体原画](koyomi-base-art-v1/README.md)。v2は可動域の仕様、v24・v25は比較に使うファイルのみを収録。
+- **素体骨格**　[v28 座面接触後の膝の伸展](koyomi-base-skeleton-v28/README.md) · [v27 着座終点と安定性の比較](koyomi-base-skeleton-v27/README.md) · [v26 着座と途中反転の検証](koyomi-base-skeleton-v26/README.md) · [8方向の素体原画](koyomi-base-art-v1/README.md)。v2は可動域の仕様、v24・v25は比較に使うファイルのみを収録。
 
 - **顔と呼吸**　[v66 分割頭部](v66-profile-runtime/README.md) · [v67 呼吸](v67-breathing/README.md)
 - **VTube Studio**　[v2 短いまばたき](vts-sdk50-v2-short-blink/README.md) · [v3 追従](vts-sdk50-v3-tracking/README.md) · [v5 右腕の3ポーズ](vts-sdk50-v5-full-body-gestures/README.md) · [v27 袖と肘](vts-sdk50-v27-sleeve-elbow-continuity/README.md)
