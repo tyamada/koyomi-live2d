@@ -2,6 +2,8 @@
 
 # こよみLive2D 開発中の資料
 
+- **素体骨格**　[v26 着座と途中反転の検証](koyomi-base-skeleton-v26/README.md) · [8方向の素体原画](koyomi-base-art-v1/README.md)。v2は可動域の仕様、v24・v25は比較に使うファイルのみを収録。
+
 - **顔と呼吸**　[v66 分割頭部](v66-profile-runtime/README.md) · [v67 呼吸](v67-breathing/README.md)
 - **VTube Studio**　[v2 短いまばたき](vts-sdk50-v2-short-blink/README.md) · [v3 追従](vts-sdk50-v3-tracking/README.md) · [v5 右腕の3ポーズ](vts-sdk50-v5-full-body-gestures/README.md) · [v27 袖と肘](vts-sdk50-v27-sleeve-elbow-continuity/README.md)
 - **全身原画**　[v3](illustration-fullbody-v3/README.md) · [v5 動作別立ち絵](illustration-fullbody-v5/intent-pose-sheets/README.md) · [v6](illustration-fullbody-v6/README.md) · [v9](illustration-fullbody-v9/README.md) · [両腕を広げた立ち絵](full-body-hands/arms-open-upper-sleeve-reference/README.md) · [修正版 v24](art-revision-v24/README.md) · [v24 紹介動画](art-revision-v24/introduction/README.md)
