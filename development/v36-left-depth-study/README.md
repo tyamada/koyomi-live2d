@@ -38,7 +38,7 @@ v35の左右向きを基に、左向きで遠くなる目の幅、鼻筋側の�
 
 ## 編集原本と検証
 
-CMO3（初回移行版には未同梱）と[39層PSD](source/koyomi-v36.psd)を同梱。元の37層は画素・位置・表示状態を保持し、新しい2層は初期非表示です。正面のPSD合成画素はv35と同一。[原画の照合](source/left-overlap-source.json)・[設定記録](source/rig-notes-v36.json)。追加用2層PSDは `left-overlap-add.psd` です。
+CMO3と[39層PSD](source/koyomi-v36.psd)を同梱。元の37層は画素・位置・表示状態を保持し、新しい2層は初期非表示です。正面のPSD合成画素はv35と同一。[原画の照合](source/left-overlap-source.json)・[設定記録](source/rig-notes-v36.json)。追加用2層PSDは `left-overlap-add.psd` です。
 
 正面・右向き2,160条件では、頂点数の変わらないパーツの最大形状差は約4.052原画px、表示率差0。元の30秒901フレームでは最大約0.353原画px、通常の正面は約0.046原画pxです。完全な形状一致とは扱いません。閉じ目は頂点数が変わるため点ごとの比較から除外し、画像の被覆と録画で確認しています。[形状照合](verification/motion-preservation.json)。
 
@@ -50,7 +50,15 @@ CMO3（初回移行版には未同梱）と[39層PSD](source/koyomi-v36.psd)を�
 
 ## PSDの再インポート
 
-旧公開元から[編集原本 `source/koyomi-v36.cmo3`](https://github.com/tyamada/manga-prompt-kit/blob/b83cc52fc0656a5d9e95ed630fb8f969228c7ae8/live2d/koyomi/development/v36-left-depth-study/source/koyomi-v36.cmo3)を取得し、作業用コピーを開きます。この版のREADMEを基準に [`source/left-overlap-add.psd`](source/left-overlap-add.psd) を同じ相対位置に保存し、Cubism Editorで既存の原画 `left-overlap-add.psd` を選んで差し替えてください。
+同梱の[編集原本 `source/koyomi-v36.cmo3`](source/koyomi-v36.cmo3)を複製し、作業用コピーを開きます。この版のREADMEを基準に [`source/left-overlap-add.psd`](source/left-overlap-add.psd) を同じ相対位置に保存し、Cubism Editorで既存の原画 `left-overlap-add.psd` を選んで差し替えてください。
+
+### 原画を差し替えたときの確認結果
+
+[旧公開元の原本](https://github.com/tyamada/manga-prompt-kit/blob/b83cc52fc0656a5d9e95ed630fb8f969228c7ae8/live2d/koyomi/development/v36-left-depth-study/source/koyomi-v36.cmo3)と同じCMO3を収録しています。2026年12月30日にMac版 Cubism Editor 5.3.05 FREEで、PSDごとに別の作業用コピーを使いました。
+
+- [`left-overlap-add.psd`](source/left-overlap-add.psd) の2層すべてでIDと層名が一致し、保存時の内部チェックと、閉じた後の再読み込みに成功しました。未変更のコピーと比べ、確認範囲の表示は一致しました。
+
+未使用原画を残して保存し、画面の共通領域（1088 × 1144画素）を比較しました。全モーション、非表示部分の全画素、実行モデルの再出力は検証範囲外です。
 
 [再インポートの注意点と過去の確認範囲](../../README.md#旧編集原本にpsdを再インポートする)
 

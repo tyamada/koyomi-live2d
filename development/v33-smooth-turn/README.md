@@ -33,13 +33,23 @@ v31の顔立ちを保ちながら、v32で二重輪郭が出ていた途中の�
 
 ## 編集データ
 
-`source/koyomi-v33.cmo3`（初回移行版には未同梱） がCubism編集原本、[`source/koyomi-v33.psd`](source/koyomi-v33.psd) が35層の統合原画です。首・肌の補完は同フォルダーのSVG/PNG、構成は [rig-notes.json](source/rig-notes.json) に記録しました。
+`source/koyomi-v33.cmo3` がCubism編集原本、[`source/koyomi-v33.psd`](source/koyomi-v33.psd) が35層の統合原画です。首・肌の補完は同フォルダーのSVG/PNG、構成は [rig-notes.json](source/rig-notes.json) に記録しました。
 
 `neck-update-original-layers.psd` は首・肌の補完を含む**元の26層PSDへの差し替え専用**です。35層の統合PSDを元の26層PSDへ差し替えると、別PSDで追加した毛束や笑顔目を重複させる可能性があるため、用途を区別してください。
 
 ## PSDの再インポート
 
-旧公開元から[編集原本 `source/koyomi-v33.cmo3`](https://github.com/tyamada/manga-prompt-kit/blob/b83cc52fc0656a5d9e95ed630fb8f969228c7ae8/live2d/koyomi/development/v33-smooth-turn/source/koyomi-v33.cmo3)を取得し、作業用コピーを開きます。この版のREADMEを基準に [`source/neck-update-original-layers.psd`](source/neck-update-original-layers.psd) を同じ相対位置に保存し、Cubism Editorで既存の原画 `neck-update-original-layers.psd` を選んで差し替えてください。
+同梱の[編集原本 `source/koyomi-v33.cmo3`](source/koyomi-v33.cmo3)を複製し、作業用コピーを開きます。この版のREADMEを基準に [`source/neck-update-original-layers.psd`](source/neck-update-original-layers.psd) を同じ相対位置に保存し、Cubism Editorで既存の原画 `neck-update-original-layers.psd` を選んで差し替えてください。
+
+### 原画を差し替えたときの確認結果
+
+[旧公開元の原本](https://github.com/tyamada/manga-prompt-kit/blob/b83cc52fc0656a5d9e95ed630fb8f969228c7ae8/live2d/koyomi/development/v33-smooth-turn/source/koyomi-v33.cmo3)と同じCMO3を収録しています。2026年12月30日にMac版 Cubism Editor 5.3.05 FREEで、PSDごとに別の作業用コピーを使いました。
+
+- [`neck-update-original-layers.psd`](source/neck-update-original-layers.psd) の26層すべてでIDと層名が一致し、保存時の内部チェックと、閉じた後の再読み込みに成功しました。未変更のコピーと比べ、確認範囲の表示は一致しました。
+
+初回は差し替え先の選択を確認できなかったため、原本から複製し直し、対象を確認できた再試験の結果を記載しています。
+
+未使用原画を残して保存し、画面の共通領域（1088 × 1144画素）を比較しました。全モーション、非表示部分の全画素、実行モデルの再出力は検証範囲外です。
 
 [再インポートの注意点と過去の確認範囲](../../README.md#旧編集原本にpsdを再インポートする)
 

@@ -24,13 +24,23 @@ v31の目・眉・口・閉眼線・笑顔目・視線・6表情を横顔へ配�
 2. 自動目パチ・カーソル追従・呼吸・アイドリングモーション・手動表情は解除し、物理演算をオンにします。最初はパラメータをデフォルトに戻してください。
 3. `motions > ShowcaseR45` が右45度、`Showcase` が通常向きです。右45度から通常へ戻るときも、いったんパラメータをデフォルトに戻します。
 4. 配布モデルは無音です。音声付きの確認は上記動画を使います。音声を追加する場合は、安定版の音声追加手順を参照してください。WAVの相対参照は配布設定から除いています。
-5. 編集用は `source/koyomi-v32.cmo3`（初回移行版には未同梱）。統合原画は [`source/koyomi-v32.psd`](source/koyomi-v32.psd)、追加分だけのPSDは [`source/profile-r45-add.psd`](source/profile-r45-add.psd) です。統合38層PSDを、旧26層のPSDに差し替えないでください。
+5. 編集用は `source/koyomi-v32.cmo3`。統合原画は [`source/koyomi-v32.psd`](source/koyomi-v32.psd)、追加分だけのPSDは [`source/profile-r45-add.psd`](source/profile-r45-add.psd) です。統合38層PSDを、旧26層のPSDに差し替えないでください。
 
 `ParamProfileR45` は0が通常、1が右45度です。**途中の値は頭部が重なって見えるため、滑らかな顔向きの完成形として使えません。** 右45度用モーションでは1に固定しています。左向き・80度・途中角度の原画とリグは未完成です。
 
 ## PSDの再インポート
 
-旧公開元から[編集原本 `source/koyomi-v32.cmo3`](https://github.com/tyamada/manga-prompt-kit/blob/b83cc52fc0656a5d9e95ed630fb8f969228c7ae8/live2d/koyomi/development/v32-profile-rig/source/koyomi-v32.cmo3)を取得し、作業用コピーを開きます。この版のREADMEを基準に [`source/profile-r45-add.psd`](source/profile-r45-add.psd) を同じ相対位置に保存し、Cubism Editorで既存の原画 `profile-r45-add.psd` を選んで差し替えてください。
+同梱の[編集原本 `source/koyomi-v32.cmo3`](source/koyomi-v32.cmo3)を複製し、作業用コピーを開きます。この版のREADMEを基準に [`source/profile-r45-add.psd`](source/profile-r45-add.psd) を同じ相対位置に保存し、Cubism Editorで既存の原画 `profile-r45-add.psd` を選んで差し替えてください。
+
+### 原画を差し替えたときの確認結果
+
+[旧公開元の原本](https://github.com/tyamada/manga-prompt-kit/blob/b83cc52fc0656a5d9e95ed630fb8f969228c7ae8/live2d/koyomi/development/v32-profile-rig/source/koyomi-v32.cmo3)と同じCMO3を収録しています。2026年12月30日にMac版 Cubism Editor 5.3.05 FREEで、PSDごとに別の作業用コピーを使いました。
+
+- [`profile-r45-add.psd`](source/profile-r45-add.psd) の3層すべてでIDと層名が一致し、保存時の内部チェックと、閉じた後の再読み込みに成功しました。未変更のコピーとの表示差がありました。旧公開元のPSDで同じ操作をした結果との差は確認範囲で0画素です。未変更時との差の原因は未特定です。
+
+初回は差し替え先の選択を確認できなかったため、原本から複製し直し、対象を確認できた再試験の結果を記載しています。初回は顔が隠れました。
+
+未使用原画を残して保存し、画面の共通領域（1088 × 1144画素）を比較しました。全モーション、非表示部分の全画素、実行モデルの再出力は検証範囲外です。
 
 [再インポートの注意点と過去の確認範囲](../../README.md#旧編集原本にpsdを再インポートする)
 

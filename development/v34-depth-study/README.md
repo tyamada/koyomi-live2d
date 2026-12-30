@@ -35,7 +35,7 @@ v33の同じ原画と連続変形を基に、遠い目の幅、鼻の位置・�
 
 ## 編集原本と検証
 
-`source/koyomi-v34.cmo3`（初回移行版には未同梱） が編集原本、[`source/koyomi-v34.psd`](source/koyomi-v34.psd) が37層PSDです。元の35層は同一、追加2層は初期非表示で、正面の合成画素はv33と同一です。追加用の2層PSDは `depth-overlap-add.psd` です。`neck-update-original-layers.psd` は元の26層PSDへ差し替える専用素材で、37層PSDとは用途を区別してください。[設定記録](source/rig-notes.json)。
+`source/koyomi-v34.cmo3` が編集原本、[`source/koyomi-v34.psd`](source/koyomi-v34.psd) が37層PSDです。元の35層は同一、追加2層は初期非表示で、正面の合成画素はv33と同一です。追加用の2層PSDは `depth-overlap-add.psd` です。`neck-update-original-layers.psd` は元の26層PSDへ差し替える専用素材で、37層PSDとは用途を区別してください。[設定記録](source/rig-notes.json)。
 
 [v31との照合記録](source/baseline.json)・[追加原画の記録](source/overlap-source.json)・[モーションの維持を確認した記録](verification/motion-preservation.json)
 
@@ -47,12 +47,21 @@ v33の同じ原画と連続変形を基に、遠い目の幅、鼻の位置・�
 
 ## PSDの再インポート
 
-旧公開元の編集原本を複製し、この版のREADMEを基準に下表の位置にPSDを保存します。Cubism Editorでは用途に合わせて既存の原画を1件ずつ選び、差し替えてください。
+同梱の編集原本を複製し、この版のREADMEを基準に下表の位置にPSDを保存します。Cubism Editorでは用途に合わせて既存の原画を1件ずつ選び、差し替えてください。
 
-| 旧公開元の編集原本 | 取得するPSDと保存先 | Editorで選ぶ既存の原画名 |
+| 同梱の編集原本 | 取得するPSDと保存先 | Editorで選ぶ既存の原画名 |
 | --- | --- | --- |
-| [`source/koyomi-v34.cmo3`](https://github.com/tyamada/manga-prompt-kit/blob/b83cc52fc0656a5d9e95ed630fb8f969228c7ae8/live2d/koyomi/development/v34-depth-study/source/koyomi-v34.cmo3) | [`source/depth-overlap-add.psd`](source/depth-overlap-add.psd) | `depth-overlap-add.psd` |
-| [`source/koyomi-v34.cmo3`](https://github.com/tyamada/manga-prompt-kit/blob/b83cc52fc0656a5d9e95ed630fb8f969228c7ae8/live2d/koyomi/development/v34-depth-study/source/koyomi-v34.cmo3) | [`source/neck-update-original-layers.psd`](source/neck-update-original-layers.psd) | `neck-update-original-layers.psd` |
+| [`source/koyomi-v34.cmo3`](source/koyomi-v34.cmo3) | [`source/depth-overlap-add.psd`](source/depth-overlap-add.psd) | `depth-overlap-add.psd` |
+| [`source/koyomi-v34.cmo3`](source/koyomi-v34.cmo3) | [`source/neck-update-original-layers.psd`](source/neck-update-original-layers.psd) | `neck-update-original-layers.psd` |
+
+### 原画を差し替えたときの確認結果
+
+[旧公開元の原本](https://github.com/tyamada/manga-prompt-kit/blob/b83cc52fc0656a5d9e95ed630fb8f969228c7ae8/live2d/koyomi/development/v34-depth-study/source/koyomi-v34.cmo3)と同じCMO3を収録しています。2026年12月30日にMac版 Cubism Editor 5.3.05 FREEで、PSDごとに別の作業用コピーを使いました。
+
+- [`depth-overlap-add.psd`](source/depth-overlap-add.psd) の2層すべてでIDと層名が一致し、保存時の内部チェックと、閉じた後の再読み込みに成功しました。未変更のコピーとの表示差がありました。旧公開元のPSDで同じ操作をした結果との差は確認範囲で0画素です。未変更時との差の原因は未特定です。
+- [`neck-update-original-layers.psd`](source/neck-update-original-layers.psd) の26層すべてでIDと層名が一致し、保存時の内部チェックと、閉じた後の再読み込みに成功しました。未変更のコピーとの表示差がありました。旧公開元のPSDで同じ操作をした結果との差は確認範囲で0画素です。未変更時との差の原因は未特定です。
+
+未使用原画を残して保存し、画面の共通領域（1088 × 1144画素）を比較しました。全モーション、非表示部分の全画素、実行モデルの再出力は検証範囲外です。
 
 [再インポートの注意点と過去の確認範囲](../../README.md#旧編集原本にpsdを再インポートする)
 

@@ -12,7 +12,7 @@
 
 ## 通常版 v38 の編集原本を復元する
 
-1. [旧公開元のCMO3編集原本](https://github.com/tyamada/manga-prompt-kit/blob/e0fc708a20863d0e32aa4544b7db9c9e896f6db5/live2d/koyomi/source/koyomi-v38.cmo3)をダウンロードします。このリポジトリにはCMO3の通常版を同梱していません。
+1. 同梱の [koyomi-v38.cmo3](source/koyomi-v38.cmo3) を使います。[旧公開元のCMO3編集原本](https://github.com/tyamada/manga-prompt-kit/blob/e0fc708a20863d0e32aa4544b7db9c9e896f6db5/live2d/koyomi/source/koyomi-v38.cmo3)と同じ内容です。
 2. 作業用コピーのルートを基準に、`source/koyomi-v38.cmo3` として保存します。[39層の統合PSD](source/koyomi-v38.psd) と [層一覧](source/layers.json) と同じフォルダーです。
 3. CMO3のSHA-256が `4263c1ef4c6f4526810d204f9f97ce25641bfd32703a0a598b80701a3cc16fc2` と一致することを確認し、コピーをCubism Editorで開きます。
 
@@ -39,18 +39,29 @@
 
 ### 旧編集原本にPSDを再インポートする
 
-旧公開元のCMO3を再編集するときは、原本を残して作業用コピーを開きます。下表のパスはこのリポジトリのルートからの相対位置です。PSDはファイル名を変えずに保存し、Cubism Editorの再インポートで右端の原画名を選んで差し替えます。アートメッシュを新規追加すると、絵が二重に表示される場合があります。
+下表の同梱CMO3を再編集するときは、原本を残して作業用コピーを開きます。下表のパスはこのリポジトリのルートからの相対位置です。PSDはファイル名を変えずに保存し、Cubism Editorの再インポートで右端の原画名を選んで差し替えます。アートメッシュを新規追加すると、絵が二重に表示される場合があります。
 
-| 旧公開元の編集原本 | 取得するPSDと保存先 | Editorで選ぶ既存の原画名 |
+| 同梱の編集原本と出典 | 取得するPSDと保存先 | Editorで選ぶ既存の原画名 |
 | --- | --- | --- |
-| [`source/koyomi-v21.cmo3`](https://github.com/tyamada/manga-prompt-kit/blob/b83cc52fc0656a5d9e95ed630fb8f969228c7ae8/live2d/koyomi/source/koyomi-v21.cmo3) | [`source/koyomi-v17.psd`](source/koyomi-v17.psd) | `こよみ_元絵境界分割_v17.psd` |
-| [`source/koyomi-v25.cmo3`](https://github.com/tyamada/manga-prompt-kit/blob/b83cc52fc0656a5d9e95ed630fb8f969228c7ae8/live2d/koyomi/source/koyomi-v25.cmo3) | [`source/happy-eyes.psd`](source/happy-eyes.psd) | `happy-eyes.psd` |
-| [`source/koyomi-v26.cmo3`](https://github.com/tyamada/manga-prompt-kit/blob/b83cc52fc0656a5d9e95ed630fb8f969228c7ae8/live2d/koyomi/source/koyomi-v26.cmo3) | [`source/hair-strands-add.psd`](source/hair-strands-add.psd) | `hair-strands-add.psd` |
-| [`source/koyomi-v38.cmo3`](https://github.com/tyamada/manga-prompt-kit/blob/b83cc52fc0656a5d9e95ed630fb8f969228c7ae8/live2d/koyomi/source/koyomi-v38.cmo3) | [`source/left-overlap-add.psd`](source/left-overlap-add.psd) | `left-overlap-add.psd` |
+| [`source/koyomi-v21.cmo3`](source/koyomi-v21.cmo3) · [出典](https://github.com/tyamada/manga-prompt-kit/blob/b83cc52fc0656a5d9e95ed630fb8f969228c7ae8/live2d/koyomi/source/koyomi-v21.cmo3) | [`source/koyomi-v17.psd`](source/koyomi-v17.psd) | `こよみ_元絵境界分割_v17.psd` |
+| [`source/koyomi-v25.cmo3`](source/koyomi-v25.cmo3) · [出典](https://github.com/tyamada/manga-prompt-kit/blob/b83cc52fc0656a5d9e95ed630fb8f969228c7ae8/live2d/koyomi/source/koyomi-v25.cmo3) | [`source/happy-eyes.psd`](source/happy-eyes.psd) | `happy-eyes.psd` |
+| [`source/koyomi-v26.cmo3`](source/koyomi-v26.cmo3) · [出典](https://github.com/tyamada/manga-prompt-kit/blob/b83cc52fc0656a5d9e95ed630fb8f969228c7ae8/live2d/koyomi/source/koyomi-v26.cmo3) | [`source/hair-strands-add.psd`](source/hair-strands-add.psd) | `hair-strands-add.psd` |
+| [`source/koyomi-v38.cmo3`](source/koyomi-v38.cmo3) · [出典](https://github.com/tyamada/manga-prompt-kit/blob/b83cc52fc0656a5d9e95ed630fb8f969228c7ae8/live2d/koyomi/source/koyomi-v38.cmo3) | [`source/left-overlap-add.psd`](source/left-overlap-add.psd) | `left-overlap-add.psd` |
 
 v21ではファイル名とEditorの表示名が異なります。[v22の毛束](development/v22-hair-profile/README.md)にも同じ違いがあります。開発版の手順は各版のREADMEに記載しています。
 
-**過去の確認範囲**　通常版と開発版を合わせてPSD 16件を1件ずつ試し、延べ156層のIDと名前の一致、保存、再読み込みを確認しました。11件では未変更のコピーと比べて表示に差が出ました。この11件は旧PSDと新PSDで再インポートした結果を比較し、確認した画面領域で差は0画素でした。未変更時との差の原因は未特定です。全モーション、非表示部分の全画素、実行モデルの再出力はこの試験に含みません。
+#### 原本別の試験結果
+
+| 版 | 差し替えた層数 | 保存・再読み込み | 未変更のコピーとの表示比較 |
+| --- | ---: | --- | --- |
+| v21 | 26 | 成功 | 差あり。旧PSDを使った場合との差は0画素 |
+| v25 | 2 | 成功 | 差あり。旧PSDを使った場合との差は0画素 |
+| v26 | 7 | 成功 | 差あり。旧PSDを使った場合との差は0画素 |
+| v38 | 2 | 成功 | 一致 |
+
+開発版の個別結果は[v22](development/v22-hair-profile/README.md#psdの再インポート)、[v32](development/v32-profile-rig/README.md#psdの再インポート)、[v33](development/v33-smooth-turn/README.md#psdの再インポート)、[v34](development/v34-depth-study/README.md#psdの再インポート)、[v36](development/v36-left-depth-study/README.md#psdの再インポート)、[v37](development/v37-right80-study/README.md#psdの再インポート)、[v39](development/v39-right80-continuous/README.md#psdの再インポート)、[v40](development/v40-right80-switching/README.md#psdの再インポート)、[v42](development/v42-mid60-rig/README.md#psdの再インポート)、[v44](development/v44-eye-skin-study/README.md#psdの再インポート)、[v50](development/v50-collar-clip-study/README.md#psdの再インポート)を参照してください。v34は2件を別々に試しました。
+
+**過去の確認範囲**　2026年12月30日、Mac版 Cubism Editor 5.3.05 FREEで同梱の15原本を複製し、PSD 16件を1件ずつ既存の原画に再インポートしました。未使用原画を残して保存し、閉じてから開き直しました。延べ156層のIDと名前の一致、保存、再読み込みを確認しました。11件では未変更のコピーと比べて表示に差が出ました。この11件は旧PSDと新PSDで再インポートした結果を比較し、画面の共通領域（1088 × 1144画素）で差は0画素でした。未変更時との差の原因は未特定です。全モーション、非表示部分の全画素、実行モデルの再出力はこの試験に含みません。
 
 ## v27〜v31のCMO3編集原本の復元
 
