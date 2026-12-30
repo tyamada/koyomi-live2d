@@ -6,6 +6,8 @@
 
 [実行用モデル](runtime/koyomi-v70.model3.json) · Cubism編集データ（初回移行版には未同梱） · [Viewerでの閉眼直前の比較](preview/viewer-closure.jpg) · [音声付きの比較試写](preview/koyomi-v69-v70-comparison.mp4)
 
+[実行用フォルダー](runtime/)の全7件を、テクスチャのサブフォルダーも含めて同じ構成で取得します。Cubism Viewerで `runtime/koyomi-v70.model3.json` を開きます。呼吸だけを確認するには `Breathing`、左目の動きとまばたきを確認するには `SmileBlinkCheck` を再生します。この手順はモデル単体の起動用です。音声同期の試験で使ったViewerの起動補正は含みません。
+
 Viewerで両版に同じ姿勢を適用しました。左目の開き0.008、左笑い目0.65、呼吸1、体Z＋2、開口0.45です。v70では左目が一本の線で表示されました。実行用モデルの `SmileBlinkCheck` には、呼吸、体の傾き、開口とまばたきを重ねた12秒の確認モーションを登録しています。
 
 比較試写はCubism Coreで同じ画角・モーションと音源を使って描画したもので、左がv69、右がv70です。音声から求めた開口値と音声トラックは同じ時間軸を使います。Viewerでの同期は下記の実録画で検証しました。Cubism Coreで1,080通りを検査し、左閉眼線と左笑い目素材以外の頂点・不透明度は一致しました。[検証記録](verification.json)
@@ -21,3 +23,31 @@ Viewerで両版に同じ姿勢を適用しました。左目の開き0.008、左
 Viewer 5.3.05の音声スレッドが再生状態の確定より先に動くと、最大1秒の待機に入る経路を確認しました。今回のViewerプロセスでだけ、この起動順を修正しました。音声に対する口の遅れは独立した2回の試験で約0.056秒と約0.036秒でした。標準版で見られた途中の約0.33秒の増加は再現しませんでしたが、その増加の発生箇所は個別に特定できていません。確認動画には2回目のViewer実録画を使用し、映像と音声の間の時間補正や音声差し替えは行っていません。
 
 [音声付き動画の出典と利用条件](../../VOICE.md)
+
+## 固定版の音声同期の修正前の記録を照合する
+
+標準Viewerでの[修正前の録画](preview/viewer-v70-audio-check.mp4)と[測定記録](viewer-sync-check.json)の計2件を照合します。[固定版 `4ccb142`](https://github.com/tyamada/koyomi-live2d/tree/4ccb142e614e88d186bb8a478864b0af7d8d6ba8) を展開し、ルートで次のコマンドを実行してください。Python 3が必要です。
+
+個別に取得する場合は、作業フォルダー直下に[固定版の SHA256SUMS](https://raw.githubusercontent.com/tyamada/koyomi-live2d/4ccb142e614e88d186bb8a478864b0af7d8d6ba8/SHA256SUMS) を保存し、対象ファイルを `development/v70-single-left-eyelid/` 以下に元の階層のまま置きます。この場合は作業フォルダー直下で実行します。現行版の照合表とは内容が異なります。
+
+```sh
+python3 - <<'PY'
+from hashlib import sha256
+from pathlib import Path
+
+folder = Path("development/v70-single-left-eyelid")
+files = '''preview/viewer-v70-audio-check.mp4
+viewer-sync-check.json'''.splitlines()
+checks = Path("SHA256SUMS").read_bytes()
+if sha256(checks).hexdigest() != "35292c120fac5bd7266891617f1d9a06a22a69247025ec4aea5f9169b4211a7e":
+    raise SystemExit("固定版の SHA256SUMS を使用してください")
+expected = {line[66:]: line[:64] for line in checks.decode().splitlines()}
+for name in files:
+    path = folder / name
+    if not path.is_file() or sha256(path.read_bytes()).hexdigest() != expected.get(str(path)):
+        raise SystemExit(f"ファイルがないか、内容が一致しません　{path}")
+    print("OK", path)
+PY
+```
+
+最初に照合表自体を検証します。続いて各ファイルに `OK` が表示され、合計2件になれば一致です。

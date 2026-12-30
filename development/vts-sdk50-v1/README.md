@@ -21,3 +21,42 @@ Steam版VTube Studio 1.35.10では、公式APIから追従入力を送り、67�
 - [APIの結果](verification/vts-api-results.json)・[追従の記録](verification/vts-tracking.csv)・[自己紹介の記録](verification/vts-introduction-motion.csv)
 
 [モデルと資料の利用条件](LICENSE.md)を確認してください。ZIPに単体音声は含まれません。**VOICEVOX:春日部つむぎ**（ノーマル）の合成音声はCC BY 4.0の対象外です。[音声の出典と利用条件](../../VOICE.md)
+
+## 固定版の配布ZIPと検証資料を照合する
+
+設定付き・通常版のZIP 2件、導入案内と利用条件、比較動画1件、画像2件、検証資料6件の計13件を照合します。[固定版 `4ccb142`](https://github.com/tyamada/koyomi-live2d/tree/4ccb142e614e88d186bb8a478864b0af7d8d6ba8) を展開し、ルートで次のコマンドを実行してください。Python 3が必要です。
+
+個別に取得する場合は、作業フォルダー直下に[固定版の SHA256SUMS](https://raw.githubusercontent.com/tyamada/koyomi-live2d/4ccb142e614e88d186bb8a478864b0af7d8d6ba8/SHA256SUMS) を保存し、対象ファイルを `development/vts-sdk50-v1/` 以下に元の階層のまま置きます。この場合は作業フォルダー直下で実行します。現行版の照合表とは内容が異なります。
+
+```sh
+python3 - <<'PY'
+from hashlib import sha256
+from pathlib import Path
+
+folder = Path("development/vts-sdk50-v1")
+files = '''LICENSE.md
+VTube-Studio.md
+koyomi-vts-v1-sdk50-configured.zip
+koyomi-vts-v1-sdk50.zip
+preview/expressions-configured.jpg
+preview/expressions.jpg
+preview/koyomi-v38-vts-comparison.mp4
+verification/vts-api-results.json
+verification/vts-introduction-motion.csv
+verification/vts-tracking.csv
+verification/vts-window-qa.json
+verification/vts-window-qa.md
+verification.json'''.splitlines()
+checks = Path("SHA256SUMS").read_bytes()
+if sha256(checks).hexdigest() != "35292c120fac5bd7266891617f1d9a06a22a69247025ec4aea5f9169b4211a7e":
+    raise SystemExit("固定版の SHA256SUMS を使用してください")
+expected = {line[66:]: line[:64] for line in checks.decode().splitlines()}
+for name in files:
+    path = folder / name
+    if not path.is_file() or sha256(path.read_bytes()).hexdigest() != expected.get(str(path)):
+        raise SystemExit(f"ファイルがないか、内容が一致しません　{path}")
+    print("OK", path)
+PY
+```
+
+最初に照合表自体を検証します。続いて各ファイルに `OK` が表示され、合計13件になれば一致です。

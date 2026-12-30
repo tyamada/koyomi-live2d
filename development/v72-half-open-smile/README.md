@@ -4,6 +4,8 @@
 
 [実行用モデル](runtime/koyomi-v72.model3.json) · Cubism編集データ（初回移行版には未同梱） · [音声付き比較動画](preview/koyomi-v71-v72-smile-comparison.mp4) · [静止画比較](preview/comparison.jpg) · [測定結果](verification.json)
 
+[実行用フォルダー](runtime/)の全7件を、テクスチャのサブフォルダーも含めて同じ構成で取得します。Cubism Viewerで `runtime/koyomi-v72.model3.json` を開きます。呼吸だけを確認するには `Breathing`、左目の動きとまばたきを確認するには `SmileBlinkCheck` を再生します。
+
 Cubism Coreで正面と顔X±8度を含む864通りを比較しました。開き0.45、笑い目0から1で、左のまぶた・白目の頂点は正面で最大約7.2 px（原画座標）動きました。v71の同条件では0 pxでした。変形の対象は左の上下まぶたと白目のメッシュです。閉眼時の一本線、左右の虹彩と瞳孔、右目、口、呼吸、体の傾きは照合した条件で維持されています。
 
 比較動画では同じ画角・音声・開口カーブを使用し、正面、顔X −8度、＋8度の順で、半目から閉眼へまばたきする様子を並べています。左がv71、右がv72です。Cubism Coreで描画しました。Cubism Viewerでのv72の再生・音声同期は未検証です。

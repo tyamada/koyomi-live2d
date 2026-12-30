@@ -4,6 +4,8 @@
 
 [実行用モデル](runtime/koyomi-v71.model3.json) · Cubism編集データ（初回移行版には未同梱） · [Viewer比較動画](preview/koyomi-v70-v71-viewer-comparison.mp4) · [閉眼時の比較画像](preview/viewer-blink-comparison.jpg)
 
+[実行用フォルダー](runtime/)の全7件を、テクスチャのサブフォルダーも含めて同じ構成で取得します。Cubism Viewerで `runtime/koyomi-v71.model3.json` を開きます。呼吸だけを確認するには `Breathing`、左目の動きとまばたきを確認するには `SmileBlinkCheck` を再生します。
+
 Cubism Coreで1,080通りを比較しました。変更は左閉眼線の形状だけです。左笑い目の別素材は表示されず、右目、口、胴体を含む他のメッシュの頂点と全メッシュの不透明度は一致しました。呼吸と確認モーションはv70と同じファイルです。[Coreの測定結果](verification.json)
 
 比較動画の左はv70、右はv71です。両方とも音声スレッドの起動順を修正したCubism Viewer 5.3.05の実録画を使用しました。両テイクの冒頭を比較用にそろえ、右側のViewerが再生した音声を収録しています。各テイクで映像と音声の間の補正は行っていません。口の動きの遅れはv70が約0.036秒、v71が約0.040秒で、v71で発話途中に遅れが増える現象は確認されませんでした。[Viewerの測定結果](viewer-comparison.json)
