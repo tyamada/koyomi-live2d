@@ -13,7 +13,7 @@
 
 ## 再生と比較
 
-[実行用フォルダー](runtime/)の全6件を、テクスチャのサブフォルダーも含めて同じ構成で取得します。Cubism Viewerで [`runtime/koyomi-v68.model3.json`](runtime/koyomi-v68.model3.json) を開きます。`Breathing` を再生すると呼吸を確認できます。呼吸と表示設定はv69、テクスチャはv66、物理設定はv40の同一データをv68のファイル名で収録しました。編集用CMO3と単体音声は含みません。
+[実行用フォルダー](runtime/)の全6件を、テクスチャのサブフォルダーも含めて同じ構成で取得します。Cubism Viewerで [`runtime/koyomi-v68.model3.json`](runtime/koyomi-v68.model3.json) を開きます。`Breathing` を再生すると呼吸を確認できます。呼吸と表示設定はv69、テクスチャはv66、物理設定はv40の同一データをv68のファイル名で収録しました。[編集原本](#cmo3編集原本の復元)は実行用フォルダーの外に収録しています。単体音声は含みません。
 
 [12秒の比較動画](preview/koyomi-v67-v68-comparison.mp4)では左がv67、右がv68です。同じ音声から同時刻の開口値を求めています。[正面と左右の斜め](preview/combination-check.jpg)・[右45度から80度](preview/profile-check.jpg)も比較できます。
 
@@ -24,6 +24,42 @@
 **未検証の範囲**　配信アプリでの再生、体の傾き（`ParamBodyAngleZ`）が推奨範囲の−2.5〜+2.5を外れる組み合わせ、大きく横を向いたときに横向き専用の目に右の笑い目を重ねる操作は未検証です。
 
 独自部分には権利を保有する範囲で[CC BY 4.0](../../LICENSE.md)を適用します。**VOICEVOX:春日部つむぎ**（ノーマル）の合成音声はCC BY 4.0の対象外です。[音声の出典と利用条件](../../VOICE.md)
+
+## CMO3編集原本の復元
+
+制作記録として、個人パス11件と一時フォルダーの絶対パス2件を相対パスに変更した [`koyomi-v68.cmo3`](koyomi-v68.cmo3) を収録しました。制作素材一式は含みません。次のSHA-256を照合し、作業用コピーをCubism Editorで開いてください。
+
+- 収録先　`development/v68-introduction-rig/koyomi-v68.cmo3`
+- SHA-256　`ce1d9a3b45ffcdfabf13f0bf615a4d842e53710c3b4ac9730d4ad7e3cee8d916`
+
+### 読み込み時の自動復旧と表示
+
+Mac版Cubism Editor 5.3.05 FREEで、修正前、修正後、修正版を閉じて開き直したときの3回とも、右目の笑顔（`ParamEyeRSmile`）と体の傾きZ（`ParamBodyAngleZ`）のパラメータグループで自動復旧が発生しました。内蔵原画の参照欠落による自動復旧は各回0件でした。
+
+修正前後で内蔵PNG 638枚の内容と順序が一致しました。全身を含む初期表示の範囲（1650 × 1210画素）では、修正前後と修正版の開き直し前後のどちらもRGB差分は0画素でした。全モーションの比較は行っていません。
+
+**保存後の再読み込みとMOC3再出力は未検証です。** ワープデフォーマの分割数がFREE版の上限（9 × 9）を超え、保存と書き出しがキャンセルされました。開き直したのはパス修正済みのCMO3です。
+
+### 外部PSDの確認範囲
+
+13件のうち01〜09は、制作時の参照先と下表のファイルでSHA-256が一致しました。作業用コピーの隣に `psd` フォルダーを作り、番号ごとに配置する場合の対応は以下のとおりです。
+
+| CMO3からの相対パス | 照合済みのPSD |
+| --- | --- |
+| `psd/01/happy-eyes.psd` | [happy-eyes.psd](../../source/happy-eyes.psd) |
+| `psd/02/hair-strands-add.psd` | [hair-strands-add.psd](../../source/hair-strands-add.psd) |
+| `psd/03/neck-update-original-layers.psd` | [neck-update-original-layers.psd](../../development/v33-smooth-turn/source/neck-update-original-layers.psd) |
+| `psd/04/depth-overlap-add.psd` | [depth-overlap-add.psd](../../development/v34-depth-study/source/depth-overlap-add.psd) |
+| `psd/05/left-overlap-add.psd` | [left-overlap-add.psd](../../development/v36-left-depth-study/source/left-overlap-add.psd) |
+| `psd/06/right80-continuous-add.psd` | [right80-continuous-add.psd](../../development/v39-right80-continuous/source/right80/right80-continuous-add.psd) |
+| `psd/07/skin-clean-add.psd` | [skin-clean-add.psd](../../development/v44-eye-skin-study/source/skin-clean-add.psd) |
+| `psd/08/right60-rig-parts.psd` | [right60-rig-parts.psd](../../development/v42-mid60-rig/source/right60-rig-parts.psd) |
+| `psd/09/collar-clip.psd` | [collar-clip.psd](../../development/v50-collar-clip-study/source/collar-clip.psd) |
+
+- **10**　`psd/10/right60-rig-parts.psd` は制作時の手元にのみ一致する原画を確認しました。08と同名でも内容が異なるため、08で代用しないでください。
+- **11〜13**　`psd/11/koyomi-v56-body-mapped.psd`、`psd/12/koyomi-v57-body-corrected.psd`、`psd/13/koyomi-v62-intermediate-head.psd` は元のPSDを特定できていません。
+
+表示確認時は01〜10を配置しました。全13件について、Editorが外部PSDを自動で見つけて接続できるか、再インポートできるかは未検証です。
 
 ## 固定版から実行用の6件を復元する
 
