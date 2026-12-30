@@ -1,4 +1,4 @@
-> **旧版の制作記録**　手順に登場する制作ツール・分割原本・旧版ZIPなどは初回移行版に含まれません。
+> 制作コマンドの相対パスは、[旧版の配置を復元した作業フォルダー](https://github.com/tyamada/manga-prompt-kit/blob/3a568d0c6125bb6c2cb1d380d53bfb11c752becd/live2d/koyomi-legacy.md#restore-koyomi-688)を基準にしています。
 
 # フェーズ2.5 20 pxの中間幅を入れた再調整版の実機確認
 
@@ -13,11 +13,17 @@
 
 16秒台で発話中の驚きの丸口と口内色を確認した。18.572秒の閉眼では白目と虹彩が隠れている。採用音声Iは再調整版の実機録画の音声を使った。AAC 1,145パケットの時刻と内容を照合し、動画側で同期補正は行っていない。音声開始とモーション開始のAPI記録との差は、照合した3区間で約33 msだった。実カメラとマイクの追従は未検証。
 
-- 採用音声I付き実機比較動画（初回移行版には未同梱）
+- [採用音声I付き実機比較動画（旧公開元）](https://github.com/tyamada/manga-prompt-kit/blob/3a568d0c6125bb6c2cb1d380d53bfb11c752becd/live2d/koyomi/development/phase-2-5/expression-bridge-middle-refined/verification/koyomi-surprise-idea-middle-retake-vts-comparison.mp4)
 - [口幅のコマ送り比較](verification/native-transition-frames.jpg) · [各コマの口幅と高さ](verification/native-mouth-transition.csv)
 - [驚きの丸口・発話・閉眼の比較](verification/native-round-mouth-frames.jpg) · [録画と音声の検証](verification/native-verification.json)
-- [SDK 5.0ランタイム](runtime/koyomi-phase-2-5-expression-bridge-middle-refined/koyomi-phase-2-5-expression-bridge-middle-refined.model3.json) · 編集用CMO3の分割ZIPと照合用ハッシュ（初回移行版には未同梱） · [Cubism Coreの検証結果](verification/core-short-fade-verification.json)
+- [SDK 5.0ランタイム](runtime/koyomi-phase-2-5-expression-bridge-middle-refined/koyomi-phase-2-5-expression-bridge-middle-refined.model3.json) · [編集用CMO3の分割ZIP（旧公開元）](https://github.com/tyamada/manga-prompt-kit/tree/3a568d0c6125bb6c2cb1d380d53bfb11c752becd/live2d/koyomi/development/phase-2-5/expression-bridge-middle-refined/editable) · [Cubism Coreの検証結果](verification/core-short-fade-verification.json)
 
-分割ZIPは `editable` で `cat koyomi-phase-2-5-expression-bridge-middle-cmo3.zip.part-* > koyomi-phase-2-5-expression-bridge-middle-cmo3.zip` として結合できる。展開後に `shasum -a 256 -c SHA256SUMS` で照合する。分割ZIPに編集原本を収録した。 `source/ease_middle.py` は、制作時に前版の `BuildFresh.java` へ適用した変更を記録したファイル。
+分割ZIPは `editable` で `cat koyomi-phase-2-5-expression-bridge-middle-cmo3.zip.part-* > koyomi-phase-2-5-expression-bridge-middle-cmo3.zip` として結合できる。[照合表](https://github.com/tyamada/manga-prompt-kit/blob/3630f56434eb6263dd4e3f4d7d0e61261a67d394/live2d/koyomi/development/phase-2-5/expression-bridge-middle-refined/editable/SHA256SUMS)を同じフォルダーに `SHA256SUMS` として保存し、展開後に `shasum -a 256 -c SHA256SUMS` で照合する。分割ZIPに編集原本を収録した。 `source/ease_middle.py` は、制作時に前版の `BuildFresh.java` へ適用した変更を記録したファイル。
 
 [既存の利用条件](../../../LICENSE.md)に従い、原画と比較動画の映像部分にはCC BY 4.0を適用する。採用音声Iは **VOICEVOX:春日部つむぎ**。音声には [VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/) と [春日部つむぎ公式規約](https://tsumugi-official.studio.site/rule) が適用される。
+
+## 旧版の制作処理
+
+分割原本と照合表は別々に取得します。 [復元手順と必要な素材](https://github.com/tyamada/manga-prompt-kit/blob/3a568d0c6125bb6c2cb1d380d53bfb11c752becd/live2d/koyomi-legacy.md#restore-koyomi-688)を確認し、以下の固定版を作業用コピーで使用してください。
+
+[source/ease_middle.py](https://github.com/tyamada/manga-prompt-kit/blob/3630f56434eb6263dd4e3f4d7d0e61261a67d394/live2d/koyomi/development/phase-2-5/expression-bridge-middle-refined/source/ease_middle.py)

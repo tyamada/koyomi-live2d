@@ -31,8 +31,23 @@ MacのSteam版VTube Studioで採用音声I付きの紹介モーションを再�
 
 ## モデルと利用条件
 
-VTube Studio用 SDK 5.0 ZIP（初回移行版には未同梱）を展開し、モデルフォルダーをVTube Studioの Live2DModels に入れてください。
+[VTube Studio用 改訂版ZIP](koyomi-vts-v27-sleeve-elbow-continuity-sdk50-migration-r1.zip)を展開し、モデルフォルダーをVTube Studioの Live2DModels に入れてください。
 
 [Cubism編集原本（CMO3）](koyomi-vts-v27.cmo3) · [VTube Studio用SDK 5.0モデル](koyomi-vts-v27-sleeve-elbow-continuity/koyomi-vts-v27-sleeve-elbow-continuity.model3.json)
 
 独自の立ち絵、モデル、モーション、映像部分は権利の存在と保有の範囲で[CC BY 4.0](../../LICENSE.md)です。確認動画の合成音声は **VOICEVOX:春日部つむぎ（採用音声I）** です。音声には[モデル同梱の利用条件](koyomi-vts-v27-sleeve-elbow-continuity/LICENSE.md)に記載したVOICEVOXと春日部つむぎの規約が適用されます。
+
+## 改訂版ZIPの照合
+
+[旧配布版](https://github.com/tyamada/manga-prompt-kit/blob/3a568d0c6125bb6c2cb1d380d53bfb11c752becd/live2d/koyomi/development/vts-sdk50-v27-sleeve-elbow-continuity/koyomi-vts-v27-sleeve-elbow-continuity-sdk50.zip)のうち、同梱の `LICENSE.md` の参照先を更新しました。モデル・テクスチャ・モーションなど他のファイルは旧版と同一です。実機確認の記録は旧版のものです。
+
+[照合ファイル](koyomi-vts-v27-sleeve-elbow-continuity-sdk50-migration-r1.zip.sha256) をZIPと同じ場所に保存し、展開前に `shasum -a 256 -c koyomi-vts-v27-sleeve-elbow-continuity-sdk50-migration-r1.zip.sha256` を実行してください。
+
+- 改訂版のSHA-256　`49443ee28064650e2fc4515b0afa9d00bdb97a7c23510f8f975ea2b7b70550a3`
+- 旧版のSHA-256　`f48bbd2aa9b8404bf3f758b79395282181972709b185f7ac851e0cbc45fe581d`
+
+## 旧版の制作処理
+
+袖の再生成には元モデル、切り出し画像、CubismとJavaの環境が必要です。 [復元手順と必要な素材](https://github.com/tyamada/manga-prompt-kit/blob/3a568d0c6125bb6c2cb1d380d53bfb11c752becd/live2d/koyomi-legacy.md#restore-koyomi-688)を確認し、以下の固定版を作業用コピーで使用してください。
+
+[source/SleeveCutouts.java](https://github.com/tyamada/manga-prompt-kit/blob/3630f56434eb6263dd4e3f4d7d0e61261a67d394/live2d/koyomi/development/vts-sdk50-v27-sleeve-elbow-continuity/source/SleeveCutouts.java)

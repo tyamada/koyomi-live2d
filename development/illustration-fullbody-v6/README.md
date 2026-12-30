@@ -52,3 +52,9 @@ Steam版VTube Studio 1.35.10で公式APIにより、モーション、6表情の
 モデル・独自の素材・モーション・映像部分は権利を有する範囲で[CC BY 4.0](../../LICENSE.md)です。動画の音声は **VOICEVOX:春日部つむぎ（採用音声I）** で、CC BY 4.0の対象外です。[VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/) · [春日部つむぎの利用規約](https://tsumugi-official.studio.site/rule)
 
 [リグとモーションの作成元](source/)には、立ち絵から切り出した手のひらと下向きの目を同梱しています。
+
+## 旧版の制作処理
+
+手のひらと下向きの目は [source/layers](source/layers/) にあります。実行モデルの組み立てにはv5の元モデルが必要です。 [復元手順と必要な素材](https://github.com/tyamada/manga-prompt-kit/blob/3a568d0c6125bb6c2cb1d380d53bfb11c752becd/live2d/koyomi-legacy.md#restore-koyomi-688)を確認し、以下の固定版を作業用コピーで使用してください。
+
+[source/BuildFresh.java](https://github.com/tyamada/manga-prompt-kit/blob/3630f56434eb6263dd4e3f4d7d0e61261a67d394/live2d/koyomi/development/illustration-fullbody-v6/source/BuildFresh.java) · [source/assemble_runtime.py](https://github.com/tyamada/manga-prompt-kit/blob/3630f56434eb6263dd4e3f4d7d0e61261a67d394/live2d/koyomi/development/illustration-fullbody-v6/source/assemble_runtime.py) · [source/extract_reference_parts.py](https://github.com/tyamada/manga-prompt-kit/blob/3630f56434eb6263dd4e3f4d7d0e61261a67d394/live2d/koyomi/development/illustration-fullbody-v6/source/extract_reference_parts.py)

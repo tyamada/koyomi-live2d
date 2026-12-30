@@ -52,3 +52,9 @@ Steam版VTube Studio 1.35.10で採用音声I付きの自己紹介を再生し、
 独自の立ち絵、モデル、モーションと映像部分は権利を有する範囲で[CC BY 4.0](../../LICENSE.md)です。Cubism Coreの比較動画と配布ZIPは無音です。
 
 実機動画の合成音声は **CC BY 4.0 の対象外**です。[VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/) と [春日部つむぎの利用規約](https://tsumugi-official.studio.site/rule) が適用されます。
+
+## 旧版の制作処理
+
+手のひらや袖の原画は、各版のレイヤー配置を維持して使用してください。 [復元手順と必要な素材](https://github.com/tyamada/manga-prompt-kit/blob/3a568d0c6125bb6c2cb1d380d53bfb11c752becd/live2d/koyomi-legacy.md#restore-koyomi-688)を確認し、以下の固定版を作業用コピーで使用してください。
+
+[source/BuildFresh.java](https://github.com/tyamada/manga-prompt-kit/blob/3630f56434eb6263dd4e3f4d7d0e61261a67d394/live2d/koyomi/development/illustration-fullbody-v3/source/BuildFresh.java) · [source/fit_sleeves.py](https://github.com/tyamada/manga-prompt-kit/blob/3630f56434eb6263dd4e3f4d7d0e61261a67d394/live2d/koyomi/development/illustration-fullbody-v3/source/fit_sleeves.py)

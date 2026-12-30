@@ -50,7 +50,7 @@ shasum -a 256 -c koyomi-illustration-v9-vts-sdk50-migration-r1.zip.sha256
 
 ## 素材と利用条件
 
-手のひらの追加素材はv8の手の形を参考に作画し、袖口を基準に切り出しました。[元の追加作画](source/palm-cels-reference.png)と切り出し手順（初回移行版には未同梱）を同梱しています。元のモデル素材は[v3](../illustration-fullbody-v3/source/layers/)と[v6](../illustration-fullbody-v6/source/layers/)の順に重ね、v9の[追加パーツ](source/layers/)を最後に重ねて使用します。追加パーツにはv8から引き継いだ手振りの中間形状3枚も含まれます。
+手のひらの追加素材はv8の手の形を参考に作画し、袖口を基準に切り出しました。[元の追加作画](source/palm-cels-reference.png)と[切り出し手順（旧版）](https://github.com/tyamada/manga-prompt-kit/blob/3630f56434eb6263dd4e3f4d7d0e61261a67d394/live2d/koyomi/development/illustration-fullbody-v9/source/extract_palm_cels.py)を参照してください。元のモデル素材は[v3](../illustration-fullbody-v3/source/layers/)と[v6](../illustration-fullbody-v6/source/layers/)の順に重ね、v9の[追加パーツ](source/layers/)を最後に重ねて使用します。追加パーツにはv8から引き継いだ手振りの中間形状3枚も含まれます。
 
 独自のモデル・モーション・映像は権利を有する範囲で[CC BY 4.0](../../LICENSE.md)を適用します。録画の音声は **VOICEVOX:春日部つむぎ（採用音声I）** で、CC BY 4.0の対象外です。[VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/) · [春日部つむぎの利用規約](https://tsumugi-official.studio.site/rule)
 
@@ -61,3 +61,9 @@ shasum -a 256 -c koyomi-illustration-v9-vts-sdk50-migration-r1.zip.sha256
 全身と上半身を並べ、手振り、手のひらを返して説明する動き、お礼のおじぎ、まばたきと重心移動を紹介します。公開済みのv9ランタイムをCubism Coreで描画し、v8の紹介動画と同じナレーション、字幕、発話のタイミングを使いました。
 
 動画の映像部分は権利を有する範囲でCC BY 4.0を適用します。音声は **VOICEVOX:春日部つむぎ** で、CC BY 4.0の適用範囲外です。[利用条件](../../LICENSE.md)
+
+## 旧版の制作処理
+
+実行モデルの組み立てにはv8の元モデルが必要です。 [復元手順と必要な素材](https://github.com/tyamada/manga-prompt-kit/blob/3a568d0c6125bb6c2cb1d380d53bfb11c752becd/live2d/koyomi-legacy.md#restore-koyomi-688)を確認し、以下の固定版を作業用コピーで使用してください。
+
+[source/BuildFresh.java](https://github.com/tyamada/manga-prompt-kit/blob/3630f56434eb6263dd4e3f4d7d0e61261a67d394/live2d/koyomi/development/illustration-fullbody-v9/source/BuildFresh.java) · [source/assemble_runtime.py](https://github.com/tyamada/manga-prompt-kit/blob/3630f56434eb6263dd4e3f4d7d0e61261a67d394/live2d/koyomi/development/illustration-fullbody-v9/source/assemble_runtime.py)

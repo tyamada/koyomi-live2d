@@ -99,6 +99,18 @@ VTube Studio用のSDK 5.0モデルです。改訂版（migration-r1）では、�
 
 CMO3はZIPとは別に配布しています。3版ともMac版Cubism Editor 5.3.05 FREE版で読み込み時に原画参照の自動復旧を確認しました。保存制限があるため、編集後の保存と再読み込みは未検証です。詳細は各版のREADME、原本の照合値は[SHA256SUMS](SHA256SUMS)をご覧ください。
 
+## 3Dボーン版とVTS版の改訂版ZIP
+
+展開前に各版のSHA-256を確認してください。旧版から変更したファイルは同梱の `LICENSE.md` だけです。導入方法と旧版の確認記録は版名から開けます。
+
+| 版 | 配布ファイル | 照合ファイル |
+|---|---|---|
+| [3Dボーンv2 r13](development/3d-bone-v2-r13/README.md) | [改訂版ZIP](development/3d-bone-v2-r13/koyomi-bone-v2-rebuilt-r13-VTS-tail-migration-r1.zip) | [SHA-256](development/3d-bone-v2-r13/koyomi-bone-v2-rebuilt-r13-VTS-tail-migration-r1.zip.sha256) |
+| [3Dボーンv2 r22](development/3d-bone-v2-r22/README.md) | [改訂版ZIP](development/3d-bone-v2-r22/koyomi-bone-v2-rebuilt-r22-migration-r1.zip) | [SHA-256](development/3d-bone-v2-r22/koyomi-bone-v2-rebuilt-r22-migration-r1.zip.sha256) |
+| [VTS版 v3](development/vts-sdk50-v3-tracking/README.md) | [改訂版ZIP](development/vts-sdk50-v3-tracking/koyomi-vts-v3-sdk50-migration-r1.zip) | [SHA-256](development/vts-sdk50-v3-tracking/koyomi-vts-v3-sdk50-migration-r1.zip.sha256) |
+| [VTS版 v5](development/vts-sdk50-v5-full-body-gestures/README.md) | [改訂版ZIP](development/vts-sdk50-v5-full-body-gestures/koyomi-vts-v5-full-body-gestures-sdk50-migration-r1.zip) | [SHA-256](development/vts-sdk50-v5-full-body-gestures/koyomi-vts-v5-full-body-gestures-sdk50-migration-r1.zip.sha256) |
+| [VTS版 v27](development/vts-sdk50-v27-sleeve-elbow-continuity/README.md) | [改訂版ZIP](development/vts-sdk50-v27-sleeve-elbow-continuity/koyomi-vts-v27-sleeve-elbow-continuity-sdk50-migration-r1.zip) | [SHA-256](development/vts-sdk50-v27-sleeve-elbow-continuity/koyomi-vts-v27-sleeve-elbow-continuity-sdk50-migration-r1.zip.sha256) |
+
 ## 全身原画修正版とVTS版の編集原本
 
 | 版 | 編集原本 | 読み込み時の自動復旧 |
@@ -135,7 +147,7 @@ v69〜v72とVTS版v5・v27では、ユーザーフォルダーを指す11件と�
 
 [v68の表情と体の傾き](development/v68-introduction-rig/)・[v70のViewer音声同期](development/v70-single-left-eyelid/)・[VTube Studio用v1](development/vts-sdk50-v1/)・[短いまばたきに対応したv2](development/vts-sdk50-v2-short-blink/)
 
-収録動画は全92本です。通常版と過去の確認動画16本、[開発版](development/)の確認動画65本、下表の全身モデルなどの紹介・比較動画11本があります。
+収録動画は全94本です。通常版と過去の確認動画16本、[開発版](development/)の確認動画65本、下表の全身モデルなどの紹介・比較動画13本があります。
 
 音声は **VOICEVOX:春日部つむぎ** です。[合成音声の利用条件](VOICE.md)が適用されます。30秒版では冒頭の約9秒に自己紹介が入り、その後は無音で表情が変わります。
 
@@ -158,10 +170,11 @@ v38の測定結果は[左右の連続シーン](verification/both-video-verifica
 
 ## 紹介動画と動作比較
 
-6版の動画11本とWebVTT字幕4件を収録しています。字幕は同名のMP4と一緒に取得し、WebVTT対応プレーヤーで読み込めます。
+7版の動画13本とWebVTT字幕4件を収録しています。字幕は同名のMP4と一緒に取得し、WebVTT対応プレーヤーで読み込めます。
 
 | 版 | 音声付き | 無音の比較 | 字幕 |
 |---|---|---|---|
+| [3Dボーンv2 r22](development/3d-bone-v2-r22/introduction/README.md) | [全身紹介](development/3d-bone-v2-r22/introduction/koyomi-3d-bone-v2-r22-introduction.mp4) · [構造比較](development/3d-bone-v2-r22/introduction/koyomi-3d-bone-v2-r22-structure.mp4) | — | 画面内に表示 |
 | [全身原画修正版 v24](development/art-revision-v24/README.md) | [紹介](development/art-revision-v24/introduction/koyomi-v24-introduction-voice-i.mp4) | [おじぎ](development/art-revision-v24/preview/koyomi-bow-v23-v24-vts-native-comparison.mp4) | 画面内に表示 |
 | [全身原画版 v3](development/illustration-fullbody-v3/README.md) | [実機](development/illustration-fullbody-v3/preview/koyomi-illustration-v3-native-voice-i.mp4) | [袖](development/illustration-fullbody-v3/preview/koyomi-sleeve-v2-v3-comparison.mp4) | [音声表記](development/illustration-fullbody-v3/preview/koyomi-illustration-v3-native-voice-i.vtt) |
 | [全身原画版 v6](development/illustration-fullbody-v6/README.md) | [実機](development/illustration-fullbody-v6/preview/koyomi-illustration-v6-native-voice-i.mp4) | [6動作](development/illustration-fullbody-v6/preview/koyomi-v5-v6-poses-comparison.mp4) | [動作の区切り](development/illustration-fullbody-v6/preview/koyomi-illustration-v6-native-voice-i.vtt) |
@@ -175,7 +188,7 @@ v38の測定結果は[左右の連続シーン](verification/both-video-verifica
 
 - [利用条件](LICENSE.md)　独自のモデル、原画、モーション、映像などには、権利を保有する範囲で CC BY 4.0 を適用します。
 - [クレジットと表記例](CREDITS.md)　使用した素材の作者・出典・ライセンスを示し、変更した場合はその旨を明記してください。
-- [音声付き動画の索引](VOICE.md)　合成音声 **VOICEVOX:春日部つむぎ** は CC BY 4.0 の対象外です。音声付き47本の出典と旧公開元の記録を掲載しています。単体音声は同梱しません。
+- [音声付き動画の索引](VOICE.md)　合成音声 **VOICEVOX:春日部つむぎ** は CC BY 4.0 の対象外です。音声付き49本の出典と旧公開元の記録を掲載しています。単体音声は同梱しません。
 
 ## ファイルの構成
 

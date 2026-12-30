@@ -10,7 +10,7 @@
 
 ## Mac版VTube Studioによる確認
 
-採用音声I付きのv22・v23比較動画（初回移行版には未同梱） · [実機のコマ送り](koyomi-point-intro-v23-native-closeup.jpg) · [録画と同期の測定](native-verification.json)
+[採用音声I付きのv22・v23比較動画（旧公開元）](https://github.com/tyamada/manga-prompt-kit/blob/3a568d0c6125bb6c2cb1d380d53bfb11c752becd/live2d/koyomi/development/phase-2-5/point-intro-v23/koyomi-point-intro-v23-vts-comparison-voice-i.mp4) · [実機のコマ送り](koyomi-point-intro-v23-native-closeup.jpg) · [録画と同期の測定](native-verification.json)
 
 同じ固定画角とAPI入力で再撮影した。修正後のテイクは約10.87秒から。主な確認箇所は比較動画の約16.0秒。実機のコマ送りでは手首と袖口の接続を確認し、指の細い線は上記の拡大比較で照合した。4.483秒付近の指先の輪郭にはv22由来の薄いにじみが残る。測定した3区間の口パクと音声の差は最大9 msで、動画側で同期補正は行っていない。実カメラ・マイクは使用していない。
 
@@ -23,3 +23,9 @@
 ## 利用条件
 
 モデル・原画・映像・資料には権利を有する範囲で[既存の利用条件](../../../LICENSE.md)のCC BY 4.0を適用する。音声は **VOICEVOX:春日部つむぎ（採用音声I）**。音声はCC BY 4.0の対象外で、[VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/)と[春日部つむぎ公式規約](https://tsumugi-official.studio.site/rule)が適用される。単体WAVと全画面録画は収録していない。
+
+## 旧版の制作処理
+
+検証には別途 `point_frame_review` が必要です。 [復元手順と必要な素材](https://github.com/tyamada/manga-prompt-kit/blob/3a568d0c6125bb6c2cb1d380d53bfb11c752becd/live2d/koyomi-legacy.md#restore-koyomi-688)を確認し、以下の固定版を作業用コピーで使用してください。
+
+[source/audit_lowering.py](https://github.com/tyamada/manga-prompt-kit/blob/3630f56434eb6263dd4e3f4d7d0e61261a67d394/live2d/koyomi/development/phase-2-5/point-intro-v23/source/audit_lowering.py) · [source/compose_point_rise.py](https://github.com/tyamada/manga-prompt-kit/blob/3630f56434eb6263dd4e3f4d7d0e61261a67d394/live2d/koyomi/development/phase-2-5/point-intro-v23/source/compose_point_rise.py) · [source/install_intro_point.py](https://github.com/tyamada/manga-prompt-kit/blob/3630f56434eb6263dd4e3f4d7d0e61261a67d394/live2d/koyomi/development/phase-2-5/point-intro-v23/source/install_intro_point.py) · [source/native_closeup.py](https://github.com/tyamada/manga-prompt-kit/blob/3630f56434eb6263dd4e3f4d7d0e61261a67d394/live2d/koyomi/development/phase-2-5/point-intro-v23/source/native_closeup.py) · [source/package_native.py](https://github.com/tyamada/manga-prompt-kit/blob/3630f56434eb6263dd4e3f4d7d0e61261a67d394/live2d/koyomi/development/phase-2-5/point-intro-v23/source/package_native.py) · [source/record_intro.py](https://github.com/tyamada/manga-prompt-kit/blob/3630f56434eb6263dd4e3f4d7d0e61261a67d394/live2d/koyomi/development/phase-2-5/point-intro-v23/source/record_intro.py) · [source/retouch_fingers.py](https://github.com/tyamada/manga-prompt-kit/blob/3630f56434eb6263dd4e3f4d7d0e61261a67d394/live2d/koyomi/development/phase-2-5/point-intro-v23/source/retouch_fingers.py)

@@ -4,7 +4,7 @@
 
 - [SDK 5.0実行モデル](runtime/koyomi-animated-refs-v5/) · [model3.json](runtime/koyomi-animated-refs-v5/koyomi-animated-refs-v5.model3.json)
 - [変更した「説明・お礼の通し」のモーション](runtime/koyomi-animated-refs-v5/motions/gestures-showcase.motion3.json)
-- 採用音声I付きのMac版VTube Studio実機比較動画（初回移行版には未同梱）
+- [採用音声I付きのMac版VTube Studio実機比較動画（旧公開元）](https://github.com/tyamada/manga-prompt-kit/blob/3a568d0c6125bb6c2cb1d380d53bfb11c752becd/live2d/koyomi/development/phase-2-5/palm-return-v5/koyomi-palm-return-v5-vts-comparison-voice-i.mp4)
 - [実機の連続コマ1](frame-by-frame/return-frames-01.jpg) · [連続コマ2](frame-by-frame/return-frames-02.jpg) · [連続コマ3](frame-by-frame/return-frames-03.jpg) · [待機に戻るまで](frame-by-frame/return-frames-04.jpg)
 - [Cubism Coreによる輪郭の測定](core-verification.json) · [実機録画と音声の測定](native-verification.json) · [各コマの記録](frame-sequence.json) · [待機に戻る切り替えの記録](reset.json)
 

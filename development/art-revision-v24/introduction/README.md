@@ -12,6 +12,8 @@
 
 ## 制作環境で紹介動画を再生成する
 
+[旧版の復元手順](https://github.com/tyamada/manga-prompt-kit/blob/3a568d0c6125bb6c2cb1d380d53bfb11c752becd/live2d/koyomi-legacy.md#restore-koyomi-688)で制作時の配置を確認してください。描画スクリプトは下記の固定版から取得し、採用音声Iの単体WAVは別途用意します。
+
 [描画スクリプト render.py](https://github.com/tyamada/manga-prompt-kit/blob/b14f32b9d38d048f16059aa1b55303348662fe8b/live2d/koyomi/development/art-revision-v24/introduction/render.py) を制作環境の `development/art-revision-v24/introduction/` に置き、[v24の実行モデル](../runtime/koyomi-art-revision-v24/) を同じ版の `runtime/koyomi-art-revision-v24/` に配置します。macOSのヒラギノ角ゴシック、Python 3、NumPy、Pillow、FFmpeg、Cubism Coreを使います。制作時の `development/art-revision-v1/source/check_core.py` と採用音声Iの単体WAVは別途必要です。公開ファイルだけでは再生成できません。
 
 旧公開元の `manga-prompt-kit/live2d/koyomi/` 以下にこの構成を復元し、`manga-prompt-kit` と同じ親フォルダーに `koyomi-live2d` を置くと、スクリプトはGitから[固定版の採用記録](https://github.com/tyamada/koyomi-live2d/blob/79a12364f3b2d14fdf6253e7085890a4f116deb3/verification/v38-adoption.json)を読みます。`render.py` があるフォルダーで、WAVと新しい出力先のパスを指定します。

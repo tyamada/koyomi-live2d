@@ -2,7 +2,7 @@
 
 全身開発版v4（`4e13dba4aa6b54331985a2040957350423e10e52`）を基準に、小さなガッツポーズ、ひらめきの指立て、挨拶の手振りを追加しました。腕を上げるときは袖・手と脇の補正を同時に切り替えます。通常姿勢ではv4のテクスチャとメッシュを使います。
 
-- VTube Studio用SDK 5.0 ZIP（初回移行版には未同梱）
+- [VTube Studio用 改訂版ZIP](koyomi-vts-v5-full-body-gestures-sdk50-migration-r1.zip)
 - [モデル入口](koyomi-vts-v5-full-body-gestures/koyomi-vts-v5-full-body-gestures.model3.json) ・ [Cubism編集原本（CMO3）](koyomi-vts-v5.cmo3) ・ [配置済み作画PSD](source/koyomi-v5-gesture-parts.psd)
 
 ## 編集原本を開く前に
@@ -48,3 +48,12 @@ ZIPを展開し、`koyomi-vts-v5-full-body-gestures` をVTube Studioの `Live2DM
 ## 利用条件
 
 独自モデル・素材・映像・測定資料は、権利の存在と保有の範囲で [CC BY 4.0](koyomi-vts-v5-full-body-gestures/LICENSE.md) です。音声付き動画の **VOICEVOX:春日部つむぎ（ノーマル／採用音声I）** は適用対象外です。[VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/) ・ [春日部つむぎ公式規約](https://tsumugi-official.studio.site/rule)。ZIPには単体WAV・全画面録画を含めていません。
+
+## 改訂版ZIPの照合
+
+[旧配布版](https://github.com/tyamada/manga-prompt-kit/blob/3a568d0c6125bb6c2cb1d380d53bfb11c752becd/live2d/koyomi/development/vts-sdk50-v5-full-body-gestures/koyomi-vts-v5-full-body-gestures-sdk50.zip)のうち、同梱の `LICENSE.md` の参照先を更新しました。モデル・テクスチャ・モーションなど他のファイルは旧版と同一です。実機確認の記録は旧版のものです。
+
+[照合ファイル](koyomi-vts-v5-full-body-gestures-sdk50-migration-r1.zip.sha256) をZIPと同じ場所に保存し、展開前に `shasum -a 256 -c koyomi-vts-v5-full-body-gestures-sdk50-migration-r1.zip.sha256` を実行してください。
+
+- 改訂版のSHA-256　`bc8f985e1effa1f07df3a9c76af41008cd098882e641ce4813a681eeef27ced7`
+- 旧版のSHA-256　`13f79c40ed44b5af65126f4f51cfafdf9b33d8167c80e76647d9a2e9881903db`

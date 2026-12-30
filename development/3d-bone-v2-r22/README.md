@@ -1,10 +1,10 @@
 # 小坂こよみ 3Dボーンv2 全パーツ再制作版 r22
 
-実行用ZIP（初回移行版には未同梱） ／ [全身紹介・構造比較の動画2本と公開記録](introduction/README.md) ／ SHA-256（初回移行版には未同梱）
+[VTube Studio用 改訂版ZIP](koyomi-bone-v2-rebuilt-r22-migration-r1.zip) ／ [全身紹介・構造比較の動画2本と公開記録](introduction/README.md) ／ [改訂版のSHA-256](koyomi-bone-v2-rebuilt-r22-migration-r1.zip.sha256)
 
-[実行モデル](koyomi-bone-v2-rebuilt-r22/koyomi-bone-v2-rebuilt-r22.model3.json) ／ 編集用（初回移行版には未同梱） ／ [PSD](koyomi-bone-v2-rebuilt-r22.psd) ／ [モデル構成](r22-tree.csv)
+[実行モデル](koyomi-bone-v2-rebuilt-r22/koyomi-bone-v2-rebuilt-r22.model3.json) ／ [編集用CMO3（旧公開元）](https://github.com/tyamada/manga-prompt-kit/blob/3a568d0c6125bb6c2cb1d380d53bfb11c752becd/live2d/koyomi/development/3d-bone-v2-r22/koyomi-bone-v2-rebuilt-r22.cmo3) ／ [PSD](koyomi-bone-v2-rebuilt-r22.psd) ／ [モデル構成](r22-tree.csv)
 
-[原画と片手の比較](r22-art.png) ／ [お礼・説明・動作集など](r22-art-both.png) ／ r21とr22の5分の1倍速比較（初回移行版には未同梱） ／ [抜粋](r22-preview.png) ／ [代表姿勢](r22-poses.png)
+[原画と片手の比較](r22-art.png) ／ [お礼・説明・動作集など](r22-art-both.png) ／ [r21とr22の5分の1倍速比較（旧公開元）](https://github.com/tyamada/manga-prompt-kit/blob/3a568d0c6125bb6c2cb1d380d53bfb11c752becd/live2d/koyomi/development/3d-bone-v2-r22/r22-comparison.mp4) ／ [抜粋](r22-preview.png) ／ [代表姿勢](r22-poses.png)
 
 ## 手の形の切り替え
 
@@ -18,3 +18,12 @@ r21の口と指の単独表示を維持。原画から作った手を手首で�
 各版の切り替えを中心に、手首を固定して手だけを描画。前後約21ミリ秒で1/240秒ごとのRGB絶対差の最大値を求め、161件の合計は10.2%減少した。切り替えの1/120秒前と1/120秒後を比べた差の合計は9.7%減少した。数値は手の画像の変化量で、見た目の改善率ではない。手振りの0.28秒付近では手が返る途中に袖口が指の一部を隠す。動作集の3.94秒付近やこぶしを握る場面では低速で指の形の切り替えを判別できる。動画は同一時刻での比較、原画比較表は各版の切り替え時刻に合わせた比較。Cubism Coreの直接再生で検証し、VTube Studio実機と割り込み時のフェードは未確認。
 
 © 2026 こまいろ日和／校内くらし試作部。独自素材は権利を有する範囲でCC BY 4.0。[出典と利用条件](koyomi-bone-v2-rebuilt-r22/LICENSE.md)。低速比較は無音。紹介動画2本の音声（VOICEVOX:春日部つむぎ）は適用対象外です。
+
+## 改訂版ZIPの照合
+
+[旧配布版](https://github.com/tyamada/manga-prompt-kit/blob/3a568d0c6125bb6c2cb1d380d53bfb11c752becd/live2d/koyomi/development/3d-bone-v2-r22/koyomi-bone-v2-rebuilt-r22.zip)のうち、同梱の `LICENSE.md` の参照先を更新しました。モデル・テクスチャ・モーションなど他のファイルは旧版と同一です。実機確認の記録は旧版のものです。
+
+[照合ファイル](koyomi-bone-v2-rebuilt-r22-migration-r1.zip.sha256) をZIPと同じ場所に保存し、展開前に `shasum -a 256 -c koyomi-bone-v2-rebuilt-r22-migration-r1.zip.sha256` を実行してください。
+
+- 改訂版のSHA-256　`f3838702397680cb2b1bc9fa35056a26c4d41fead543c24c77c0abe5c3f7b27a`
+- 旧版のSHA-256　`58757b1cfe99706c130dc5d4dd59b802eb51603e8bae76e971c38ba35c23a26f`

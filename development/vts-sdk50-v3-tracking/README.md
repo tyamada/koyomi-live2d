@@ -1,6 +1,6 @@
 # 小坂こよみ VTube Studio用開発版 v3
 
-SDK 5.0の配布ZIP（初回移行版には未同梱） · [ランタイム入口](koyomi-vts-v3/koyomi-vts-v3.model3.json) · 編集用CMO3（初回移行版には未同梱） · [公式API計測](vts-api-check.json) · [Cubism Core描画比較](cubism-core-check.csv) · [130 ms閉眼のAPI出力](vts-blink-check.csv)
+[VTube Studio用 改訂版ZIP](koyomi-vts-v3-sdk50-migration-r1.zip) · [ランタイム入口](koyomi-vts-v3/koyomi-vts-v3.model3.json) · [編集用CMO3（旧公開元）](https://github.com/tyamada/manga-prompt-kit/blob/3a568d0c6125bb6c2cb1d380d53bfb11c752becd/live2d/koyomi/development/vts-sdk50-v3-tracking/koyomi-vts-v3.cmo3) · [公式API計測](vts-api-check.json) · [Cubism Core描画比較](cubism-core-check.csv) · [130 ms閉眼のAPI出力](vts-blink-check.csv)
 
 基準は[公開済みのVTube Studio用v2](https://github.com/tyamada/manga-prompt-kit/tree/06e4fdb976c8ca0d6bb948e4a055758dc6216c28/live2d/koyomi/development/vts-sdk50-v2-short-blink)（`06e4fdb976c8ca0d6bb948e4a055758dc6216c28`）です。v2が引き継いだv1の編集データ（`f533b45b583de1fd9cebf75b1e8e8acc36e4365b`）から、Cubism Editor 5.3.05でSDK 5.0として書き出しました。通常配布v38、Viewer向け公開開発版v70、全身の作業版v72（`fb8b5df8361afe72b16d65d7436503f39c46a58a`）を確認し、VTube Studioで実測済みのv2を選びました。
 
@@ -28,3 +28,12 @@ Steam版VTube Studio 1.35.10で、カメラなしに公式APIの合成入力を�
 動画はCubism Coreの固定画角で描画しました。採用音声Iと口パク曲線は元の時間軸で使用しています。実カメラ・マイク追従と、v3のVTube Studio内での実音声同時再生の遅延は未計測です。
 
 独自のモデル・映像・検証資料は権利の存在と保有の範囲で [CC BY 4.0](koyomi-vts-v3/LICENSE.md) です。通し再生の合成音声は **VOICEVOX:春日部つむぎ（ノーマル／採用音声I）** で、CC BY 4.0の適用対象外です。ZIPに単体WAV・全画面録画は含めていません。
+
+## 改訂版ZIPの照合
+
+[旧配布版](https://github.com/tyamada/manga-prompt-kit/blob/3a568d0c6125bb6c2cb1d380d53bfb11c752becd/live2d/koyomi/development/vts-sdk50-v3-tracking/koyomi-vts-v3-sdk50.zip)のうち、同梱の `LICENSE.md` の参照先を更新しました。モデル・テクスチャ・モーションなど他のファイルは旧版と同一です。実機確認の記録は旧版のものです。
+
+[照合ファイル](koyomi-vts-v3-sdk50-migration-r1.zip.sha256) をZIPと同じ場所に保存し、展開前に `shasum -a 256 -c koyomi-vts-v3-sdk50-migration-r1.zip.sha256` を実行してください。
+
+- 改訂版のSHA-256　`eb7ed1c04846ef26e5a66c5c817d0e4f45c120b757d286374b4878764189d5f0`
+- 旧版のSHA-256　`10fdd6795dce8187b0b86178a7923b81a4b928e814e37ca1d8120bb85d24d477`

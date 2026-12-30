@@ -2,7 +2,7 @@
 
 **音声　VOICEVOX:春日部つむぎ**。合成音声には[VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/)と[春日部つむぎ公式規約](https://tsumugi-official.studio.site/rule)が適用され、[独自映像のCC BY 4.0](LICENSE.md)には含まれません。[表記例](CREDITS.md)も参照してください。
 
-音声付き動画は計47本です。追加収録の3本と、旧公開版の索引にある44本を収録しています。
+音声付き動画は計49本です。追加収録の3本と、旧公開版の索引にある46本を収録しています。
 
 ## 追加収録した開発版の3本
 
@@ -14,9 +14,13 @@
 | [v70 標準Viewerでの録画](development/v70-single-left-eyelid/preview/viewer-v70-audio-check.mp4) | [v70](development/v70-single-left-eyelid/README.md)の音声同期を修正する前の記録。口が音声に先行 |
 | [v38とVTube Studio用v1の比較](development/vts-sdk50-v1/preview/koyomi-v38-vts-comparison.mp4) | [VTS版v1](development/vts-sdk50-v1/README.md)のCubism Coreによる比較。採用音声Iを使用 |
 
+## 3Dボーンv2 r22の紹介動画
+
+[全身紹介](development/3d-bone-v2-r22/introduction/koyomi-3d-bone-v2-r22-introduction.mp4)と[構造比較](development/3d-bone-v2-r22/introduction/koyomi-3d-bone-v2-r22-structure.mp4)は、全身原画修正版v24と同じ採用音声I（**VOICEVOX:春日部つむぎ**）を使用しています。両方とも下の索引の収録本数に含まれます。[制作記録・字幕と音声の照合](development/3d-bone-v2-r22/introduction/README.md)
+
 ## 旧公開版の索引
 
-[移行元の公開版](https://github.com/tyamada/manga-prompt-kit/tree/220460c7511347004205a7cd1567af320cfdbe17/live2d/koyomi)で音声トラックを確認した51本の索引です。パスは移行元の `live2d/koyomi/` からの相対表記です。このうち同梱した44本はファイル名から開けます。残る7本は旧公開元の記録です。版ごとの表記は右欄の原資料にリンクしています。
+[移行元の公開版](https://github.com/tyamada/manga-prompt-kit/tree/220460c7511347004205a7cd1567af320cfdbe17/live2d/koyomi)で音声トラックを確認した51本の索引です。パスは移行元の `live2d/koyomi/` からの相対表記です。このうち同梱した46本はファイル名から開けます。残る5本は旧公開元の記録です。版ごとの表記は右欄の原資料にリンクしています。
 
 ## 通常版と過去の自己紹介
 
@@ -32,8 +36,8 @@
 
 |移行元のファイル|音声の記載|
 |---|---|
-|`development/3d-bone-v2-r22/introduction/koyomi-3d-bone-v2-r22-introduction.mp4`|[README.md](https://github.com/tyamada/manga-prompt-kit/blob/220460c7511347004205a7cd1567af320cfdbe17/live2d/koyomi/development/3d-bone-v2-r22/introduction/README.md)|
-|`development/3d-bone-v2-r22/introduction/koyomi-3d-bone-v2-r22-structure.mp4`|[README.md](https://github.com/tyamada/manga-prompt-kit/blob/220460c7511347004205a7cd1567af320cfdbe17/live2d/koyomi/development/3d-bone-v2-r22/introduction/README.md)|
+|[koyomi-3d-bone-v2-r22-introduction.mp4](development/3d-bone-v2-r22/introduction/koyomi-3d-bone-v2-r22-introduction.mp4)|[README.md](https://github.com/tyamada/manga-prompt-kit/blob/220460c7511347004205a7cd1567af320cfdbe17/live2d/koyomi/development/3d-bone-v2-r22/introduction/README.md)|
+|[koyomi-3d-bone-v2-r22-structure.mp4](development/3d-bone-v2-r22/introduction/koyomi-3d-bone-v2-r22-structure.mp4)|[README.md](https://github.com/tyamada/manga-prompt-kit/blob/220460c7511347004205a7cd1567af320cfdbe17/live2d/koyomi/development/3d-bone-v2-r22/introduction/README.md)|
 |[koyomi-v24-introduction-voice-i.mp4](development/art-revision-v24/introduction/koyomi-v24-introduction-voice-i.mp4) · [同梱版の解説](development/art-revision-v24/introduction/README.md)|[README.md](https://github.com/tyamada/manga-prompt-kit/blob/220460c7511347004205a7cd1567af320cfdbe17/live2d/koyomi/development/art-revision-v24/introduction/README.md)|
 |[koyomi-illustration-v3-native-voice-i.mp4](development/illustration-fullbody-v3/preview/koyomi-illustration-v3-native-voice-i.mp4) · [同梱版の解説](development/illustration-fullbody-v3/README.md)|[README.md](https://github.com/tyamada/manga-prompt-kit/blob/220460c7511347004205a7cd1567af320cfdbe17/live2d/koyomi/development/illustration-fullbody-v3/README.md)|
 |[koyomi-illustration-v6-native-voice-i.mp4](development/illustration-fullbody-v6/preview/koyomi-illustration-v6-native-voice-i.mp4) · [同梱版の解説](development/illustration-fullbody-v6/README.md)|[README.md](https://github.com/tyamada/manga-prompt-kit/blob/220460c7511347004205a7cd1567af320cfdbe17/live2d/koyomi/development/illustration-fullbody-v6/README.md)|

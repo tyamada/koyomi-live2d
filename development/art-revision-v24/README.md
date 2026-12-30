@@ -1,4 +1,4 @@
-> **旧版の制作記録**　手順に登場する制作ツール・分割原本・旧版ZIPなどは初回移行版に含まれません。
+> 制作コマンドの相対パスは、[旧版の配置を復元した作業フォルダー](https://github.com/tyamada/manga-prompt-kit/blob/3a568d0c6125bb6c2cb1d380d53bfb11c752becd/live2d/koyomi-legacy.md#restore-koyomi-688)を基準にしています。
 
 # 小坂こよみ 全身原画修正版 v24 おじぎの描画順
 
@@ -38,3 +38,9 @@ VTube Studioで使うには、`runtime/koyomi-art-revision-v24/` をフォルダ
 1. `./build.sh /path/to/build` でCMO3とSDK 5.0ランタイムを書き出します。
 2. `python3 source/check_bow.py runtime/koyomi-art-revision-v24 /path/to/core-continuity.json` で既存モーションとメッシュの位置を照合します。
 3. `verification/native-bow/` の `capture_window.swift` を `swiftc -parse-as-library capture_window.swift -o capture-window` でコンパイルし、`record_pair.py stage STAGING_DIR` でv23・v24の比較用モデルを用意します。VTube Studioで公式APIによる録画を行い、`compare_pair.py CAPTURE_DIR OUTPUT_DIR` で比較を再生成します。
+
+## 旧版の制作処理
+
+v24の生成には原画修正版v1の部品表、v5の前処理、v23の実行モデルも必要です。 [復元手順と必要な素材](https://github.com/tyamada/manga-prompt-kit/blob/3a568d0c6125bb6c2cb1d380d53bfb11c752becd/live2d/koyomi-legacy.md#restore-koyomi-688)を確認し、以下の固定版を作業用コピーで使用してください。
+
+[build.sh](https://github.com/tyamada/manga-prompt-kit/blob/3630f56434eb6263dd4e3f4d7d0e61261a67d394/live2d/koyomi/development/art-revision-v24/build.sh) · [source/BuildFresh.java](https://github.com/tyamada/manga-prompt-kit/blob/3630f56434eb6263dd4e3f4d7d0e61261a67d394/live2d/koyomi/development/art-revision-v24/source/BuildFresh.java) · [source/check_bow.py](https://github.com/tyamada/manga-prompt-kit/blob/3630f56434eb6263dd4e3f4d7d0e61261a67d394/live2d/koyomi/development/art-revision-v24/source/check_bow.py) · [source/derive_runtime.py](https://github.com/tyamada/manga-prompt-kit/blob/3630f56434eb6263dd4e3f4d7d0e61261a67d394/live2d/koyomi/development/art-revision-v24/source/derive_runtime.py) · [verification/native-bow/capture_window.swift](https://github.com/tyamada/manga-prompt-kit/blob/3630f56434eb6263dd4e3f4d7d0e61261a67d394/live2d/koyomi/development/art-revision-v24/verification/native-bow/capture_window.swift) · [verification/native-bow/compare_pair.py](https://github.com/tyamada/manga-prompt-kit/blob/3630f56434eb6263dd4e3f4d7d0e61261a67d394/live2d/koyomi/development/art-revision-v24/verification/native-bow/compare_pair.py) · [verification/native-bow/record_pair.py](https://github.com/tyamada/manga-prompt-kit/blob/3630f56434eb6263dd4e3f4d7d0e61261a67d394/live2d/koyomi/development/art-revision-v24/verification/native-bow/record_pair.py)
