@@ -2,6 +2,8 @@
 
 [通常配布版v38](../../README.md)をCubism Editor 5.3.05でSDK 5.0向けに書き出した開発版です。[導入手順と入力の割り当て](VTube-Studio.md)に沿って、用途ごとに別のフォルダーへ展開してください。
 
+VTS版v1のCMO3編集原本は**非公開で保管**しており、下記のどちらのZIPにも含まれません。VTube Studioで使う場合は設定付きZIPを選んでください。制作の基になった[通常版v38の編集原本](../../README.md#通常版-v38-の編集原本を復元する)は別途取得できます。
+
 | 用途 | 配布データ | 確認画像 |
 | --- | --- | --- |
 | VTube Studioで追従・表情・自己紹介を使う | [設定付きZIP](koyomi-vts-v1-sdk50-configured.zip) | [設定後の6表情](preview/expressions-configured.jpg) |
