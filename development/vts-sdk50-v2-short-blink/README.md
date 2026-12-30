@@ -2,7 +2,35 @@
 
 [設定付きZIP](koyomi-vts-v2-short-blink.zip)を展開し、`koyomi-vts-v2-short-blink` フォルダーを VTube Studioの `Live2DModels` に入れて選びます。v1とは別のフォルダーで使ってください。[v1の導入案内](../vts-sdk50-v1/VTube-Studio.md)と同じ画面ボタンで操作できます。ZIPにはCubism SDK 5.0の実行データ、表情・モーションと設定を同梱しています。
 
-[v38](../../README.md)を基に書き出したVTube Studio向け[開発版v1](../vts-sdk50-v1/README.md)を基準に、左右の開眼パラメータ `EyeOpenLeft → ParamEyeLOpen` と `EyeOpenRight → ParamEyeROpen` のVTube Studio側の平滑化を10から0にしました。入力と出力の範囲は各0〜1です。モデル、テクスチャ、6表情、物理設定、自己紹介の口パク曲線はv1と同一です。
+## 展開前に設定付きZIPを照合する
+
+ZIPだけを取得した場合は、保存先のフォルダーで次のコマンドを実行します（macOS）。ファイル名の後に `OK` と表示されれば、[固定版のZIP](https://github.com/tyamada/koyomi-live2d/blob/4ccb142e614e88d186bb8a478864b0af7d8d6ba8/development/vts-sdk50-v2-short-blink/koyomi-vts-v2-short-blink.zip) と一致します。
+
+```sh
+echo 'ffb68fffafb1ca50416dae231384ced8f1162096a294713f2b7da888940997a4  koyomi-vts-v2-short-blink.zip' | shasum -a 256 -c -
+```
+
+[現行版の照合表](../../SHA256SUMS) と固定版の照合表は、ほかのファイルの更新によって内容が異なります。旧公開元の手順と同じ条件で照合する場合は、[固定版の SHA256SUMS](https://raw.githubusercontent.com/tyamada/koyomi-live2d/4ccb142e614e88d186bb8a478864b0af7d8d6ba8/SHA256SUMS) を作業フォルダー直下に保存し、ZIPを `development/vts-sdk50-v2-short-blink/` に置きます。作業フォルダー直下で次を実行すると、照合表自体を確認してから対象のZIPだけを検査します。
+
+```sh
+python3 - <<'PY'
+from hashlib import sha256
+from pathlib import Path
+
+checks = Path("SHA256SUMS").read_bytes()
+if sha256(checks).hexdigest() != "35292c120fac5bd7266891617f1d9a06a22a69247025ec4aea5f9169b4211a7e":
+    raise SystemExit("固定版の SHA256SUMS を使用してください")
+path = Path("development/vts-sdk50-v2-short-blink/koyomi-vts-v2-short-blink.zip")
+expected = {line[66:]: line[:64] for line in checks.decode().splitlines()}
+if not path.is_file() or sha256(path.read_bytes()).hexdigest() != expected.get(str(path)):
+    raise SystemExit(f"ZIPがないか、内容が一致しません　{path}")
+print("OK", path)
+PY
+```
+
+## v1からの変更点と確認結果
+
+[v38](../../README.md)を基に書き出したVTube Studio向け[設定付き開発版v1](../vts-sdk50-v1/README.md)（モデル設定のコミット `4ee4b66`）を基準に、左右の開眼パラメータ `EyeOpenLeft → ParamEyeLOpen` と `EyeOpenRight → ParamEyeROpen` のVTube Studio側の平滑化を10から0にしました。入力と出力の範囲は各0〜1です。モデル、テクスチャ、6表情、物理設定、自己紹介の口パク曲線はv1と同一です。
 
 Steam版VTube Studio 1.35.10で、同じ1470 × 922の画角で顔X 0°・−8°・+8°、両目・左目・右目に130 msと250 msの閉眼入力を送りました。130 msの9条件で、閉じる側の出力はv1の約0.065からv2の0.000になり、録画でも白目と虹彩の細い筋が消えました。片目閉じでは反対側の出力が1.000を保ちました。[API出力CSV](blink-api-comparison.csv)
 
