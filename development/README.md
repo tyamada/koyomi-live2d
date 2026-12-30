@@ -2,6 +2,8 @@
 
 # こよみLive2D 開発中の資料
 
+- **素体主要動作点**　[12動作・17姿勢の8方向原画と時刻](koyomi-base-motion-art-v1/README.md)
+
 - **原画着色版**　[r22 お礼225°の裾の位置と指先の検証](koyomi-base-motion-check-b30-h35-u4-color-r22/README.md)。再検証用にr6の原画、r17の可逆動画と測定値、r21の再生用動画を収録。
 
 - **素体骨格**　[v30 骨盤移動と膝の角度を調整](koyomi-base-skeleton-v30/README.md) · [v29 着座前からの膝の伸展](koyomi-base-skeleton-v29/README.md) · [v28 座面接触後の膝の伸展](koyomi-base-skeleton-v28/README.md) · [v27 着座終点と安定性の比較](koyomi-base-skeleton-v27/README.md) · [v26 着座と途中反転の検証](koyomi-base-skeleton-v26/README.md) · [8方向の素体原画](koyomi-base-art-v1/README.md)。v2は可動域の仕様、v24・v25は比較に使うファイルのみを収録。
