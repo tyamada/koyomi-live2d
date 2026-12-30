@@ -28,7 +28,7 @@ Viewerで両版に同じ姿勢を適用しました。左目の開き0.008、左
 2. 実行用7件のSHA-256を照合し、一時フォルダーにコピーしたモデルに音声を関連付けます。Viewer付属のBasicPlayerも検証時のハッシュと一致する場合に限り、起動したプロセスのメモリ上で補正します。Viewer本体、設定、元のモデルは変更しません。
 3. 補正の適用を一時フォルダーの `agent.log` で確認し、Viewerの `motions → SmileBlinkCheck → smile-blink-check.motion3.json` を再生します。
 
-この試験で使った起動スクリプト、補正用のJavaコード、単体音声はこのリポジトリに含まれません。
+この試験で使った起動スクリプト、補正用のJavaコード、単体音声はこのリポジトリに含まれません。起動スクリプトと補正用コードの使い方は[旧公開元の音声付きの起動手順](https://github.com/tyamada/manga-prompt-kit/blob/d6999fdacf27b9a398b18c4b18f5556c2ebe804e/live2d/koyomi/development/v70-single-left-eyelid/README.md#音声付きの起動手順)を参照してください。
 
 ### 起動順と測定結果
 
