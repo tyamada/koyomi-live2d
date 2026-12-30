@@ -24,11 +24,32 @@ Viewerで両版に同じ姿勢を適用しました。左目の開き0.008、左
 
 試験にはMac版Cubism Viewer 5.3.05、JDK 17以降、FFmpeg、Python 3を使いました。通常のモデル再生には、以下の起動補正や音声の準備は不要です。
 
-1. `SmileBlinkCheck` の制作に使った音声（VOICEVOX:春日部つむぎ）を別途用意し、先頭12秒を使います。録画後に音声を差し替えると、再生時の同期を検証できません。
-2. 実行用7件のSHA-256を照合し、一時フォルダーにコピーしたモデルに音声を関連付けます。Viewer付属のBasicPlayerも検証時のハッシュと一致する場合に限り、起動したプロセスのメモリ上で補正します。Viewer本体、設定、元のモデルは変更しません。
-3. 補正の適用を一時フォルダーの `agent.log` で確認し、Viewerの `motions → SmileBlinkCheck → smile-blink-check.motion3.json` を再生します。
+1. 制作時の `SmileBlinkCheck` 用WAV（VOICEVOX:春日部つむぎ）を別途用意します。スクリプトが先頭12秒を取り出します。録画後に音声を差し替えると、再生時の同期を検証できません。
+2. [固定版の実行モデル7件](https://github.com/tyamada/koyomi-live2d/tree/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v70-single-left-eyelid/runtime)をテクスチャのサブフォルダーごと用意します。
+3. 旧公開元の [start-viewer.sh](https://github.com/tyamada/manga-prompt-kit/blob/b14f32b9d38d048f16059aa1b55303348662fe8b/live2d/koyomi/development/v70-single-left-eyelid/viewer-sync/start-viewer.sh) と [AudioStartup.java](https://github.com/tyamada/manga-prompt-kit/blob/b14f32b9d38d048f16059aa1b55303348662fe8b/live2d/koyomi/development/v70-single-left-eyelid/viewer-sync/AudioStartup.java) を同じ `viewer-sync` フォルダーに保存します。この2件と単体WAVは本リポジトリに含まれません。
 
-この試験で使った起動スクリプト、補正用のJavaコード、単体音声はこのリポジトリに含まれません。起動スクリプトと補正用コードの使い方は[旧公開元の音声付きの起動手順](https://github.com/tyamada/manga-prompt-kit/blob/main/live2d/koyomi/development/v70-single-left-eyelid/README.md#音声付きの起動手順)を参照してください。
+#### 音声付きで起動する
+
+本リポジトリの直下から起動する場合は、次の例のスクリプトとWAVのパスを置き換えてください。モデルを別の場所に置いた場合は、`KOYOMI_V70_RUNTIME` に `koyomi-v70.model3.json` があるフォルダーを指定します。
+
+```bash
+KOYOMI_V70_RUNTIME="$PWD/development/v70-single-left-eyelid/runtime" bash "/path/to/viewer-sync/start-viewer.sh" "/path/to/narration.wav"
+```
+
+旧公開元の配置を保ち、同じ親フォルダーに `manga-prompt-kit` と `koyomi-live2d` がある場合は、代わりに `manga-prompt-kit` 直下から次の手順で起動できます。スクリプトが隣の `koyomi-live2d` 内のモデルを参照します。
+
+```bash
+cd live2d/koyomi/development/v70-single-left-eyelid/viewer-sync
+bash start-viewer.sh "/path/to/narration.wav"
+```
+
+実行モデル7件に不足がある場合や、モデルまたはViewer付属のBasicPlayerのSHA-256が試験時の値と異なる場合は起動前に停止します。音声はモデルの一時コピーに関連付け、起動順の補正は今回起動したViewerのメモリ上だけで行います。Viewer本体や設定、元のモデルは変更しません。
+
+#### 再生と補正の確認
+
+起動時に表示された `Viewer test folder` 内の `agent.log` で、`AudioStartup agent loaded` は補正プログラムの読み込みを示します。Viewerで `motions → SmileBlinkCheck → smile-blink-check.motion3.json` を選び、音声欄に `narration.wav` が表示されたら「再生」を押します。
+
+再生後に `BasicPlayer: PLAYING set before starting audio worker` が記録されれば、起動順の補正が適用されています。同期の精度は録画で別途測定します。確認後はViewerを閉じてから、その起動時に表示された一時フォルダーだけを削除できます。
 
 ### 起動順と測定結果
 
