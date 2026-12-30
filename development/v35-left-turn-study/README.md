@@ -29,9 +29,11 @@ v34を基に左斜め向きの頭部・髪の追従を追加した開発版で�
 
 ## 編集原本と確認範囲
 
-v35のCMO3はこのリポジトリに同梱していません。旧公開元から[編集原本 `koyomi-v35.cmo3`](https://github.com/tyamada/manga-prompt-kit/blob/bee7dd197edb40d625dd654450d966a3deffc21a/live2d/koyomi/development/v35-left-turn-study/source/koyomi-v35.cmo3)を取得し、このREADMEと同じフォルダーを基準に `source/koyomi-v35.cmo3` へ復元してください。
+[v35の編集原本 `source/koyomi-v35.cmo3`](source/koyomi-v35.cmo3)を同梱しています。[旧公開元の固定版](https://github.com/tyamada/manga-prompt-kit/blob/bee7dd197edb40d625dd654450d966a3deffc21a/live2d/koyomi/development/v35-left-turn-study/source/koyomi-v35.cmo3)と同じ内容です。
 
-取得したファイルのSHA-256が `1155013d9daf05e64b17b50f446739ecd8449e8afb0669b18b3624de2ae2ca73` と一致することを確認し、作業用コピーをCubism Editorで開きます。
+編集原本のSHA-256が `1155013d9daf05e64b17b50f446739ecd8449e8afb0669b18b3624de2ae2ca73` と一致することを確認し、作業用コピーをCubism Editorで開きます。
+
+[保存済み原本からの再出力記録](verification/editor-roundtrip.json)で、MOC3とテクスチャの一致を確認しています。 **原画の再インポート後の保存・再読み込みは未検証です。**
 
 [37層PSD](source/koyomi-v35.psd)はこのリポジトリに同梱しています。PSD・テクスチャ・6表情・物理演算設定はv34と同一です。[保持の照合](source/v35-preservation.json)・[制作設定](source/rig-notes-v35.json)。
 

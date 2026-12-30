@@ -65,15 +65,17 @@ v21ではファイル名とEditorの表示名が異なります。[v22の毛束]
 
 ## v27〜v31のCMO3編集原本の復元
 
-各版の編集原本は旧公開元の固定版から取得します。下表のリンクから必要な版をダウンロードし、このリポジトリの作業用コピーの `source/` に保存してください。SHA-256が表の値と一致することを確認してから、Cubism Editorで開きます。
+v27〜v30の編集原本を制作記録として `source/` に同梱しています。**この4版について、原画の再インポート後の保存・再読み込みは未検証です。** v31は引き続き旧公開元の固定版から取得し、下表の位置に保存してください。どの版もSHA-256を照合し、原本を残して作業用コピーをCubism Editorで開きます。
 
-| 旧公開元の編集原本 | 復元先（リポジトリ直下からの相対パス） | SHA-256 |
+| 編集原本・出典 | 配置先（リポジトリ直下からの相対パス） | SHA-256 |
 |---|---|---|
-| [v27 のCMO3](https://github.com/tyamada/manga-prompt-kit/blob/d6999fdacf27b9a398b18c4b18f5556c2ebe804e/live2d/koyomi/source/koyomi-v27.cmo3) | `source/koyomi-v27.cmo3` | `7d4436ee82aff5a409b7c6a1a026826bbc3fa056b400fca532b09b20c545856c` |
-| [v28 のCMO3](https://github.com/tyamada/manga-prompt-kit/blob/d6999fdacf27b9a398b18c4b18f5556c2ebe804e/live2d/koyomi/source/koyomi-v28.cmo3) | `source/koyomi-v28.cmo3` | `001e55ad13ef0dbc18caadd2e4f80bd4bd93318aa7c5930cc498d7585d3567d3` |
-| [v29 のCMO3](https://github.com/tyamada/manga-prompt-kit/blob/d6999fdacf27b9a398b18c4b18f5556c2ebe804e/live2d/koyomi/source/koyomi-v29.cmo3) | `source/koyomi-v29.cmo3` | `2d9161154ad7025b315efda97585e24cf694b30267e70f6e204a9ee6e4648153` |
-| [v30 のCMO3](https://github.com/tyamada/manga-prompt-kit/blob/d6999fdacf27b9a398b18c4b18f5556c2ebe804e/live2d/koyomi/source/koyomi-v30.cmo3) | `source/koyomi-v30.cmo3` | `ee9be968b055b732fcaf2e6c0e819da7e9fa04eb89534469e39a29ed94d57da9` |
+| [v27 のCMO3](source/koyomi-v27.cmo3) · [旧公開元](https://github.com/tyamada/manga-prompt-kit/blob/d6999fdacf27b9a398b18c4b18f5556c2ebe804e/live2d/koyomi/source/koyomi-v27.cmo3) · [制作記録](verification/v27-runtime.json) | `source/koyomi-v27.cmo3` | `7d4436ee82aff5a409b7c6a1a026826bbc3fa056b400fca532b09b20c545856c` |
+| [v28 のCMO3](source/koyomi-v28.cmo3) · [旧公開元](https://github.com/tyamada/manga-prompt-kit/blob/d6999fdacf27b9a398b18c4b18f5556c2ebe804e/live2d/koyomi/source/koyomi-v28.cmo3) · [制作記録](verification/v28-runtime.json) | `source/koyomi-v28.cmo3` | `001e55ad13ef0dbc18caadd2e4f80bd4bd93318aa7c5930cc498d7585d3567d3` |
+| [v29 のCMO3](source/koyomi-v29.cmo3) · [旧公開元](https://github.com/tyamada/manga-prompt-kit/blob/d6999fdacf27b9a398b18c4b18f5556c2ebe804e/live2d/koyomi/source/koyomi-v29.cmo3) · [制作記録](verification/v29-runtime.json) | `source/koyomi-v29.cmo3` | `2d9161154ad7025b315efda97585e24cf694b30267e70f6e204a9ee6e4648153` |
+| [v30 のCMO3](source/koyomi-v30.cmo3) · [旧公開元](https://github.com/tyamada/manga-prompt-kit/blob/d6999fdacf27b9a398b18c4b18f5556c2ebe804e/live2d/koyomi/source/koyomi-v30.cmo3) · [制作記録](verification/v30-runtime.json) | `source/koyomi-v30.cmo3` | `ee9be968b055b732fcaf2e6c0e819da7e9fa04eb89534469e39a29ed94d57da9` |
 | [v31 のCMO3](https://github.com/tyamada/manga-prompt-kit/blob/d6999fdacf27b9a398b18c4b18f5556c2ebe804e/live2d/koyomi/source/koyomi-v31.cmo3) | `source/koyomi-v31.cmo3` | `4ff8ed362fbe9fc8d7b915f6766c423a5c7502b493e390012a8c8573f887ea76` |
+
+v27〜v30の原画を確認する際は、[v27の35層PSD](source/koyomi-v27.psd)と[版ごとの変更内容](guides/production.md)を参照してください。v29の制作記録にある `koyomi-v29-mouth.cmo3` は同梱の `koyomi-v29.cmo3` と容量・SHA-256が一致します。
 
 v31の[35層の統合PSD](source/koyomi-v31.psd)は原画の比較用です。編集原本と同じ `source/` に置き、35層を一括で差し替えないでください。
 
