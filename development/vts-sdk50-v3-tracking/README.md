@@ -22,8 +22,8 @@ Steam版VTube Studio 1.35.10で、カメラなしに公式APIの合成入力を�
 
 ## 比較動画と採用音声Iの通し再生
 
-- [v2・v3の比較動画（16秒）](https://github.com/tyamada/manga-prompt-kit/blob/220460c7511347004205a7cd1567af320cfdbe17/docs/media/koyomi-v2-v3-brow-body-comparison.mp4) — 左v2、右v3。0秒から左眉、4秒から右眉、8秒から胴体X、12秒から胴体Yです。VTube Studioの割り当てを踏まえ、比較では胴体以外の顔入力を中立に固定して変形を分離しています。
-- [採用音声I付きの通し再生（約9秒）](https://github.com/tyamada/manga-prompt-kit/blob/220460c7511347004205a7cd1567af320cfdbe17/docs/media/koyomi-v3-voice-i-combined.mp4) — 既存の自己紹介に眉・胸元・縦視線・呼吸を重ねました。2.8秒と8.4秒で発話中の顎・首、4.8秒でまばたきと発話の重なり、5.6秒と6.8秒で傾いたときの髪と肩を確認できます。
+- [v2・v3の比較動画（無音・16秒）](../../docs/media/koyomi-v2-v3-brow-body-comparison.mp4) — 左が[v2](../vts-sdk50-v2-short-blink/README.md)、右がv3です。0秒から左眉、4秒から右眉、8秒から胴体X、12秒から胴体Yです。VTube Studioの割り当てを踏まえ、比較では胴体以外の顔入力を中立に固定して変形を分離しています。
+- [採用音声I付きの通し再生（約9秒）](../../docs/media/koyomi-v3-voice-i-combined.mp4) — 既存の自己紹介に眉・胸元・縦視線・呼吸を重ねました。2.8秒と8.4秒で発話中の顎・首、4.8秒でまばたきと発話の重なり、5.6秒と6.8秒で傾いたときの髪と肩を確認できます。
 
 動画はCubism Coreの固定画角で描画しました。採用音声Iと口パク曲線は元の時間軸で使用しています。実カメラ・マイク追従と、v3のVTube Studio内での実音声同時再生の遅延は未計測です。
 

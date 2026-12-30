@@ -3,7 +3,7 @@
 # こよみLive2D 開発中の資料
 
 - **顔と呼吸**　[v66 分割頭部](v66-profile-runtime/README.md) · [v67 呼吸](v67-breathing/README.md)
-- **VTube Studio**　[v3 追従](vts-sdk50-v3-tracking/README.md) · [v5 右腕の3ポーズ](vts-sdk50-v5-full-body-gestures/README.md) · [v27 袖と肘](vts-sdk50-v27-sleeve-elbow-continuity/README.md)
+- **VTube Studio**　[v2 短いまばたき](vts-sdk50-v2-short-blink/README.md) · [v3 追従](vts-sdk50-v3-tracking/README.md) · [v5 右腕の3ポーズ](vts-sdk50-v5-full-body-gestures/README.md) · [v27 袖と肘](vts-sdk50-v27-sleeve-elbow-continuity/README.md)
 - **全身原画**　[v3](illustration-fullbody-v3/README.md) · [v5 動作別立ち絵](illustration-fullbody-v5/intent-pose-sheets/README.md) · [v6](illustration-fullbody-v6/README.md) · [v9](illustration-fullbody-v9/README.md) · [両腕を広げた立ち絵](full-body-hands/arms-open-upper-sleeve-reference/README.md) · [修正版 v24](art-revision-v24/README.md) · [v24 紹介動画](art-revision-v24/introduction/README.md)
 - **フェーズ2.5**　[表情の中間幅](phase-2-5/expression-bridge-middle-refined/README.md) · [手のひら返し v5](phase-2-5/palm-return-v5/README.md) · [自己紹介 v23](phase-2-5/point-intro-v23/README.md) · [自己紹介 v50](phase-2-5/point-intro-v50/README.md) · [おじぎの影](phase-2-5/showcase-shadow-density/README.md)
 - **3Dボーン v2**　[r13](3d-bone-v2-r13/README.md) · [r13 実機確認](3d-bone-v2-r13/native-r13/README.md) · [r22](3d-bone-v2-r22/README.md) · [r22 動作紹介](3d-bone-v2-r22/introduction/README.md)

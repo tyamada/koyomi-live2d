@@ -147,7 +147,9 @@ v69〜v72とVTS版v5・v27では、ユーザーフォルダーを指す11件と�
 
 [v68の表情と体の傾き](development/v68-introduction-rig/)・[v70のViewer音声同期](development/v70-single-left-eyelid/)・[VTube Studio用v1](development/vts-sdk50-v1/)・[短いまばたきに対応したv2](development/vts-sdk50-v2-short-blink/)
 
-収録動画は全100本です。通常版と過去の確認動画16本、[開発版](development/)の確認動画71本、下表の全身モデルなどの紹介・比較動画13本があります。
+[VTS版v3の制作記録](development/vts-sdk50-v3-tracking/README.md)では、[v2・v3の眉と胴体の比較（無音・16秒）](docs/media/koyomi-v2-v3-brow-body-comparison.mp4)と[v3の採用音声I付き自己紹介（約9秒）](docs/media/koyomi-v3-voice-i-combined.mp4)を確認できます。
+
+収録動画は全102本です。通常版と過去の確認動画16本、[開発版](development/)の確認動画73本、下表の全身モデルなどの紹介・比較動画13本があります。
 
 音声は **VOICEVOX:春日部つむぎ** です。[合成音声の利用条件](VOICE.md)が適用されます。30秒版では冒頭の約9秒に自己紹介が入り、その後は無音で表情が変わります。
 
@@ -201,7 +203,7 @@ v38の測定結果は[左右の連続シーン](verification/both-video-verifica
 
 - [利用条件](LICENSE.md)　独自のモデル、原画、モーション、映像などには、権利を保有する範囲で CC BY 4.0 を適用します。
 - [クレジットと表記例](CREDITS.md)　使用した素材の作者・出典・ライセンスを示し、変更した場合はその旨を明記してください。
-- [音声付き動画の索引](VOICE.md)　合成音声 **VOICEVOX:春日部つむぎ** は CC BY 4.0 の対象外です。音声付き54本の出典と旧公開元の記録を掲載しています。単体音声は同梱しません。
+- [音声付き動画の索引](VOICE.md)　合成音声 **VOICEVOX:春日部つむぎ** は CC BY 4.0 の対象外です。音声付き55本の出典と旧公開元の記録を掲載しています。単体音声は同梱しません。
 
 ## ファイルの構成
 

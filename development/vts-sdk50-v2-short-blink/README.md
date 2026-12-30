@@ -2,6 +2,10 @@
 
 [設定付きZIP](koyomi-vts-v2-short-blink.zip)を展開し、`koyomi-vts-v2-short-blink` フォルダーを VTube Studioの `Live2DModels` に入れて選びます。v1とは別のフォルダーで使ってください。[v1の導入案内](../vts-sdk50-v1/VTube-Studio.md)と同じ画面ボタンで操作できます。ZIPにはCubism SDK 5.0の実行データ、表情・モーションと設定を同梱しています。
 
+## v3との動作比較
+
+[眉と胴体の比較（無音・16秒）](../../docs/media/koyomi-v2-v3-brow-body-comparison.mp4)では、左がv2、右がv3です。左眉、右眉、胴体の左右、前後の順に4秒ずつ動かします。[v3の制作記録](../vts-sdk50-v3-tracking/README.md)から、採用音声I付きの自己紹介も確認できます。
+
 ## 展開前に設定付きZIPを照合する
 
 ZIPだけを取得した場合は、保存先のフォルダーで次のコマンドを実行します（macOS）。ファイル名の後に `OK` と表示されれば、[固定版のZIP](https://github.com/tyamada/koyomi-live2d/blob/4ccb142e614e88d186bb8a478864b0af7d8d6ba8/development/vts-sdk50-v2-short-blink/koyomi-vts-v2-short-blink.zip) と一致します。

@@ -2,9 +2,9 @@
 
 **音声　VOICEVOX:春日部つむぎ**。合成音声には[VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/)と[春日部つむぎ公式規約](https://tsumugi-official.studio.site/rule)が適用され、[独自映像のCC BY 4.0](LICENSE.md)には含まれません。[表記例](CREDITS.md)も参照してください。
 
-音声付き動画は計54本です。追加収録の3本と、旧公開版の索引にある51本を収録しています。
+音声付き動画は計55本です。追加収録の4本と、旧公開版の索引にある51本を収録しています。
 
-## 追加収録した開発版の3本
+## 追加収録した開発版の4本
 
 いずれも **VOICEVOX:春日部つむぎ**（ノーマル）を使用しています。各版の制作記録から検証結果を確認できます。
 
@@ -13,6 +13,9 @@
 | [v67とv68の比較](development/v68-introduction-rig/preview/koyomi-v67-v68-comparison.mp4) | [v68](development/v68-introduction-rig/README.md)の表情と体の傾き。同じ音声で両モデルを比較 |
 | [v70 標準Viewerでの録画](development/v70-single-left-eyelid/preview/viewer-v70-audio-check.mp4) | [v70](development/v70-single-left-eyelid/README.md)の音声同期を修正する前の記録。口が音声に先行 |
 | [v38とVTube Studio用v1の比較](development/vts-sdk50-v1/preview/koyomi-v38-vts-comparison.mp4) | [VTS版v1](development/vts-sdk50-v1/README.md)のCubism Coreによる比較。採用音声Iを使用 |
+| [VTS版v3の自己紹介（約9秒）](docs/media/koyomi-v3-voice-i-combined.mp4) | [VTS版v3](development/vts-sdk50-v3-tracking/README.md)の眉・胸元・縦視線・呼吸を重ねた通し再生。採用音声Iを使用 |
+
+[v2・v3の眉と胴体の比較（16秒）](development/vts-sdk50-v3-tracking/README.md)は無音のため、音声付き動画の本数には含みません。
 
 ## 3Dボーンv2 r22の紹介動画
 

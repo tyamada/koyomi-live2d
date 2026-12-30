@@ -24,7 +24,7 @@
 <a class="cta" href="https://github.com/tyamada/koyomi-live2d/tree/main/runtime">実行モデル一式を見る　↗</a></div>
 <ol><li>リポジトリを取得して、<code>runtime</code> フォルダーを開きます。</li><li>テクスチャやモーションの配置を保ったまま、Cubism Viewer で <code>koyomi.model3.json</code> を開きます。</li><li>音声は別途用意します。<a href="https://github.com/tyamada/koyomi-live2d/blob/main/audio/README.md">音声の設定方法</a>をご確認ください。</li></ol></div></section>
 <section id="motions"><div class="label">02　 /　 MOTION STUDIES</div><h2>動きの細部を見比べる</h2>
-<p>画像を選ぶと大きく表示できます。実機動画は旧公開ページの該当箇所に移動して再生できます。</p>
+<p>画像を選ぶと大きく表示できます。実機動画は旧公開ページで再生できます。VTube Studio v2・v3の確認動画はこのページの下部で再生できます。</p>
 <div class="cards"><article id="koyomi-point-intro-v50"><a href="images/point-intro-v50.jpg"><img src="images/point-intro-v50.jpg" alt="右腕を下ろすときのスカート脇の連続画像"></a><div class="label">自己紹介　v50</div><h3>袖の外に残る小片</h3><p>6.000秒と6.017秒の右腕を比較。こぶしの軌道を保ちながら、スカート脇の小片を取り除きました。</p><div class="actions"><a id="koyomi-point-intro-v50-video" href="https://tyamada.github.io/manga-prompt-kit/#koyomi-point-intro-v50-video">実機比較動画 ↗</a><a href="https://github.com/tyamada/koyomi-live2d/blob/main/development/phase-2-5/point-intro-v50/README.md">検証記録</a></div></article>
 <article id="koyomi-point-intro-v23"><a href="images/point-intro-v23.jpg"><img src="images/point-intro-v23.jpg" alt="指を伸ばし始めるときの輪郭の拡大比較"></a><div class="label">指立て　v23</div><h3>指をほどく瞬間</h3><p>4.483〜4.550秒の5コマを調整。曲げた指の内側で二重に見えていた線を描き直しました。</p><div class="actions"><a id="koyomi-point-intro-v23-video" href="https://tyamada.github.io/manga-prompt-kit/#koyomi-point-intro-v23-video">実機比較動画 ↗</a><a href="https://github.com/tyamada/koyomi-live2d/blob/main/development/phase-2-5/point-intro-v23/README.md">検証記録</a></div></article>
 <article id="koyomi-showcase-shadow-density"><a href="images/showcase-shadow-density.jpg"><img src="images/showcase-shadow-density.jpg" alt="おじぎの姿勢で胸元の影を並べた画像"></a><div class="label">おじぎ</div><h3>胸元の影の濃さ</h3><p>おじぎの深い姿勢で、原画と胸元の布の色を比較。ボタンや折り目を保ち、影の内側の色を調整しました。</p><div class="actions"><a id="koyomi-showcase-shadow-density-video" href="https://tyamada.github.io/manga-prompt-kit/#koyomi-showcase-shadow-density-video">実機比較動画 ↗</a><a href="https://github.com/tyamada/koyomi-live2d/blob/main/development/phase-2-5/showcase-shadow-density/README.md">検証記録</a></div></article>
@@ -32,7 +32,19 @@
 <section id="history"><div class="label">03　 /　 ARCHIVE</div><h2>全身モデルと過去の試作</h2><article id="koyomi-v24-introduction"><h3>全身原画修正版 v24</h3><div><p>深くおじぎしたときに前腕や手が胴体の後ろへ隠れないよう、描画順を調整しました。</p><div class="actions"><a href="https://www.youtube.com/watch?v=9oYV-6olwFk">紹介動画 15.7秒 ↗</a><a href="https://github.com/tyamada/koyomi-live2d/blob/main/development/art-revision-v24/README.md">制作記録</a></div></div></article>
 <article id="koyomi-fullbody-v9"><h3>全身原画版 v9</h3><div><p>手のひらを返す途中に2枚の原画を加え、指先の線が重ならないようにしました。</p><div class="actions"><a id="koyomi-v9-introduction" href="https://tyamada.github.io/manga-prompt-kit/#koyomi-v9-introduction">紹介動画 19.4秒 ↗</a><a id="koyomi-fullbody-v9-video" href="https://tyamada.github.io/manga-prompt-kit/#koyomi-fullbody-v9-video">実機動画 約29秒 ↗</a><a href="https://github.com/tyamada/koyomi-live2d/blob/main/development/illustration-fullbody-v9/README.md">制作記録</a></div></div></article>
 <article id="koyomi-v27-introduction"><h3>VTube Studio 全身版 v27</h3><div><p>腕を曲げるときの右ひじの段差を、中間姿勢の原画に合わせて調整しました。</p><div class="actions"><a href="https://tyamada.github.io/manga-prompt-kit/#koyomi-v27-introduction">音声付き紹介 ↗</a><a href="https://github.com/tyamada/koyomi-live2d/blob/main/development/vts-sdk50-v27-sleeve-elbow-continuity/README.md">制作記録</a></div></div></article>
-<article id="koyomi-v3-tracking"><h3>VTube Studio v3・v2</h3><div><p>左右の眉を別々に動かしたときと、胴体を傾けたときの胸元の動きを比較できます。</p><div class="actions"><a id="koyomi-v3-voice-i-preview" href="https://tyamada.github.io/manga-prompt-kit/#koyomi-v3-voice-i-preview">通し再生 約9秒 ↗</a><a id="koyomi-v2-v3-comparison" href="https://tyamada.github.io/manga-prompt-kit/#koyomi-v2-v3-comparison">v2・v3比較 ↗</a><a href="https://github.com/tyamada/manga-prompt-kit/releases/tag/koyomi-vts-v2-short-blink">旧版の記録</a><a href="https://github.com/tyamada/koyomi-live2d/blob/main/development/vts-sdk50-v3-tracking/README.md">制作記録</a></div></div></article>
+<article id="koyomi-v3-tracking"><h3>VTube Studio v2・v3</h3><div>
+<figure id="koyomi-v2-v3-comparison">
+<figcaption><strong>眉と胴体の動きの比較</strong>　16秒・無音<br>左がv2、右がv3です。左眉、右眉、胴体の左右、前後の順に4秒ずつ動かします。</figcaption>
+<video controls playsinline preload="metadata" width="860" height="540" aria-label="左がv2、右がv3の動作比較" src="media/koyomi-v2-v3-brow-body-comparison.mp4"></video>
+<a href="media/koyomi-v2-v3-brow-body-comparison.mp4">比較動画を開く（MP4）</a>
+</figure>
+<figure id="koyomi-v3-voice-i-preview">
+<figcaption><strong>v3の自己紹介</strong>　約9秒・音声あり<br>眉と胸元の動き、視線、呼吸を重ねた通し再生です。<br>採用音声I　VOICEVOX:春日部つむぎ（CC BY 4.0の対象外）</figcaption>
+<video controls playsinline preload="metadata" width="540" height="576" aria-label="v3の採用音声I付き自己紹介" src="media/koyomi-v3-voice-i-combined.mp4"></video>
+<a href="media/koyomi-v3-voice-i-combined.mp4">自己紹介動画を開く（MP4）</a>
+</figure>
+<div class="actions"><a href="https://github.com/tyamada/koyomi-live2d/blob/main/development/vts-sdk50-v2-short-blink/README.md">v2の制作記録</a><a href="https://github.com/tyamada/koyomi-live2d/blob/main/development/vts-sdk50-v3-tracking/README.md">v3の制作記録</a><a href="#credit">音声の利用条件</a><a href="https://github.com/tyamada/manga-prompt-kit/releases/tag/koyomi-vts-v2-short-blink">旧版の記録</a></div>
+</div></article>
 </section>
 <section id="credit"><div class="label">04　 /　 CREDITS</div><h2>利用条件とクレジット</h2>
 <p>『ためし部』小坂こよみ　© 2026 こまいろ日和（Komairo Hiyori）／校内くらし試作部</p>
