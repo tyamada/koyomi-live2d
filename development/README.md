@@ -2,6 +2,20 @@
 
 # こよみLive2D 開発中の資料
 
+- **全身採寸と3D骨格設計**　[設計v2 方向別の位置補正と40点の再照合](koyomi-base-motion-skeleton-v2/README.md) · [主要動作点v2の136図と顔の回転角・設計v1](koyomi-base-motion-skeleton-v1/README.md)
+
+- **部位別原画 v11**　[両腕上げ135°の頭頂部と右腕付近の後ろ髪の再作画・再検査](koyomi-component-art-v11/README.md)
+- **部位別原画 v10**　[両腕上げ135°の後ろ髪右下の再作画・再検査](koyomi-component-art-v10/README.md)
+- **部位別原画 v9**　[カーディガン3図と後ろ髪135°の再作画・再検査](koyomi-component-art-v9/README.md)
+- **部位別原画 v8**　[顔相関8図と識別色差10図の再作画・再検査](koyomi-component-art-v8/README.md)
+- **部位別原画 v7**　[顔・素体色・関節印・袖口の再作画・再検査](koyomi-component-art-v7/README.md)
+- **部位別原画 v6**　[輪郭35図とスカートの識別色11図の再作画・再検査](koyomi-component-art-v6/README.md)
+- **部位別原画 v5**　[関節印27点とスカートの識別色の再作画・再検査](koyomi-component-art-v5/README.md)
+- **部位別原画 v4**　[122点と後ろ髪・髪留めの再作画と再検査](koyomi-component-art-v4/README.md)
+- **部位別原画 v3**　[ImageGen再作画・素体との比較と関節の再点検](koyomi-component-art-v3/README.md)
+- **部位別原画 v2**　[ヘアー4種と制服5種の待機・主要動作点 1,296図](koyomi-component-art-v2/README.md)
+- **素体主要動作点**　[v2 関節印・顔の回転・支持脚の修正](koyomi-base-motion-art-v2/README.md) · v1 [12動作・17姿勢の8方向原画と時刻](koyomi-base-motion-art-v1/README.md)
+
 - **顔と呼吸**　[v66 分割頭部](v66-profile-runtime/README.md) · [v67 呼吸](v67-breathing/README.md)
 - **VTube Studio**　[v2 短いまばたき](vts-sdk50-v2-short-blink/README.md) · [v3 追従](vts-sdk50-v3-tracking/README.md) · [v5 右腕の3ポーズ](vts-sdk50-v5-full-body-gestures/README.md) · [v27 袖と肘](vts-sdk50-v27-sleeve-elbow-continuity/README.md)
 - **全身原画**　[v3](illustration-fullbody-v3/README.md) · [v5 動作別立ち絵](illustration-fullbody-v5/intent-pose-sheets/README.md) · [v6](illustration-fullbody-v6/README.md) · [v9](illustration-fullbody-v9/README.md) · [両腕を広げた立ち絵](full-body-hands/arms-open-upper-sleeve-reference/README.md) · [修正版 v24](art-revision-v24/README.md) · [v24 紹介動画](art-revision-v24/introduction/README.md)
