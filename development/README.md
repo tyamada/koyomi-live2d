@@ -4,6 +4,7 @@
 
 - **全身採寸と3D骨格設計**　[設計v2 方向別の位置補正と40点の再照合](koyomi-base-motion-skeleton-v2/README.md) · [主要動作点v2の136図と顔の回転角・設計v1](koyomi-base-motion-skeleton-v1/README.md)
 
+- **部位別原画 v3**　[ImageGen再作画・素体との比較と関節の再点検](koyomi-component-art-v3/README.md)
 - **部位別原画 v2**　[ヘアー4種と制服5種の待機・主要動作点 1,296図](koyomi-component-art-v2/README.md)
 - **素体主要動作点**　[v2 関節印・顔の回転・支持脚の修正](koyomi-base-motion-art-v2/README.md) · v1 [12動作・17姿勢の8方向原画と時刻](koyomi-base-motion-art-v1/README.md)
 
