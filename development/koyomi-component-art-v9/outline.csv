@@ -1,0 +1,5 @@
+﻿部位,番号,角度,輪郭v8,顔v8,顔v9,識別色v6,識別色v8,識別色v9,再作画,採用
+back,02,135,0.98807,0.18382,0.18624,,0.1624,0.1623,art1/out_sheet.png#0,corrected/back-02-135.png
+cardigan,12,45,0.94623,0.87687,0.87687,0.1416,0.1441,0.1374,art1/out_sheet.png#5,corrected/cardigan-12-45.png
+cardigan,13,45,0.91653,0.96522,0.96522,0.1381,0.1411,0.1361,art1/out_sheet.png#2,corrected/cardigan-13-45.png
+cardigan,17,225,0.94487,0.6708,0.6708,0.145,0.1451,0.1446,art1/out_sheet.png#3,corrected/cardigan-17-225.png
