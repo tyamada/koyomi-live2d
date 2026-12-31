@@ -1,0 +1,46 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>小坂こよみ　部位別原画 v11</title>
+<style>
+*{box-sizing:border-box}body{max-width:1240px;margin:auto;padding:22px;font:15px/1.6 system-ui;color:#173044;background:#eef3f5}h1{margin:4px 0 15px;font-size:26px}small,a{color:#056963}nav,footer{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:10px 0}button,select{background:white;font:inherit;color:inherit;padding:6px 11px;border-radius:7px;border:1px solid #cedadf;cursor:pointer}button[aria-pressed=true]{background:#126761;color:white}main{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}article{background:white;border-radius:12px;padding:10px;min-width:0}canvas{width:100%;height:min(54vh,550px);object-fit:contain;display:block}summary{cursor:pointer}output{display:block;background:#dce9ed;padding:8px 12px;border-radius:7px;margin:12px 0}p,details{color:#365365}strong{display:block;font-size:14px}footer{gap:18px}#frame{margin-left:6px}label{white-space:nowrap}@media(max-width:670px){body{padding:9px}article{padding:4px}main{gap:4px}canvas{height:42vw}strong{font-size:11px}}
+</style>
+<small>小坂こよみ　／　素体主要動作点 v2　＋　部位別原画 v11</small><h1>原画の比較　<span id="name"></span></h1>
+<nav id="parts"></nav><nav><select aria-label="姿勢" id="pose"></select><span id="frame"></span></nav><nav id="angles"></nav>
+<nav><select aria-label="拡大範囲" id="zoom"><option>全身</option><option>頭部</option><option>肩・腕</option><option>腰</option><option>膝・足首</option></select><label><input type="checkbox" id="marks">素体の基準点</label><button id="changes">修正図に戻る</button><a href="preview.png">後ろ髪の拡大比較</a><button id="save">採用図をPNG保存</button></nav>
+<output id="status"></output>
+<main><article><strong>素体　基準</strong><canvas id="base"></canvas></article><article><strong>v10　修正前</strong><canvas id="old"></canvas></article><article><strong id="newlabel"></strong><canvas id="new"></canvas></article></main>
+<p id="metrics"></p>
+<details><summary>測定値の読み方</summary>最大差は対応保留と未検出を除きます。各方向を362×543pxにそろえ、素体上の基準点から自動検出した関節印までの距離を表示。緑の輪は素体の基準位置です。離れた印の誤対応、遮蔽、配色や線の見え方による誤検出があります。輪郭には制服も含みます。顔と毛束の判定は画像特徴による候補です。</details>
+<footer><a href="shadows.csv">影の検査</a><a href="README.md">検査方法</a><a href="outline.csv">修正1図</a><a href="skirt.csv">識別色11図</a><a href="target27.csv">関節印27点</a><a href="previous122.csv">前回の122点</a><a href="summary.csv">部位別集計</a></footer>
+<script src="poses.js"></script><script src="views.js"></script><script>
+const $=id=>document.getElementById(id),parts={bangs:'前髪',side:'横髪',back:'後ろ髪',clip:'髪留め',cardigan:'シャツ＋カーディガン',skirt:'スカート',ribbon:'リボン',socks:'ソックス',shoes:'靴'},dirs={v2:'../koyomi-component-art-v2',A:'../koyomi-component-art-v3/raw',B:'../koyomi-component-art-v3/extra',C:'../koyomi-component-art-v3/fourthpng',D:'../koyomi-component-art-v3/finaltry'};
+let p='back',k=3,version=0,active=null;
+for(const [id,title] of poses)$('pose').add(new Option(title,id));
+function menu(id,dict,current,callback){$(id).replaceChildren();for(const [key,v] of Object.entries(dict)){let b=document.createElement('button');b.textContent=v;b.setAttribute('aria-pressed',key==current);b.onclick=()=>{callback(key);show()};$(id).append(b)}}
+function image(url){return new Promise((ok,err)=>{let img=new Image;img.onload=()=>ok(img);img.onerror=()=>err(url);img.src=url})}
+
+$('pose').value='02';$('zoom').selectedIndex=1;
+function sheet(src,group,key){
+ if(src.startsWith('adjusted/'))return [src,-1];if(src.startsWith('retouched/'))return ['../koyomi-component-art-v10/'+src,-1];if(src.startsWith('corrected/'))return ['../koyomi-component-art-v9/'+src,-1];if(src.startsWith('final/'))return ['../koyomi-component-art-v8/'+src,-1];if(src.startsWith('revised/'))return ['../koyomi-component-art-v7/'+src,-1];if(src.startsWith('selected/'))return ['../koyomi-component-art-v6/'+src,-1];if(src.includes('#')){let [file,cell]=src.split('#');return [file.startsWith('draw')?'../koyomi-component-art-v5/'+file:'../koyomi-component-art-v4/'+file,+cell]}
+ return [(src.startsWith('R')?'../koyomi-component-art-v4/pass'+src.slice(1):dirs[src])+'/'+group+'/'+key+'.png',k]
+}
+function paint(canvas,img,idx,marks,mode,flag){
+ let w=idx<0?img.width:img.width/4,h=idx<0?img.height:img.height/2,x0=idx<0?0:idx%4*w,y0=idx<0?0:Math.floor(idx/4)*h;
+ let [x,y,a,b]=[[0,0,362,543],[0,0,362,190],[0,60,362,250],[0,160,362,185],[0,255,362,288]][mode];
+ if(mode===1){x=Math.max(0,Math.min(162,(marks.N||marks.C||[181])[0]-100));a=200;y=Math.min(350,Math.max(0,(marks.N||[180,130])[1]-147))}
+ canvas.width=a*2;canvas.height=b*2;let c=canvas.getContext('2d');c.scale(2,2);c.drawImage(img,x0+x*w/362,y0+y*h/543,a*w/362,b*h/543,0,0,a,b);
+ if(flag)for(let [cx,cy] of Object.values(marks)){c.beginPath();c.arc(cx-x,cy-y,6,0,Math.PI*2);c.lineWidth=1.5;c.strokeStyle='#00ab60';c.stroke()}
+}
+async function show(){
+ let turn=++version,id=$('pose').value,key=p+'-'+id,[prev,src,tags,old,now,marks]=views[key][k],g=['bangs','side','back','clip'].includes(p)?'hair':'uniform',deg=k*45;
+ menu('parts',parts,p,x=>p=x);menu('angles',Array.from({length:8},(_,i)=>i*45+'°'),k,x=>k=+x);
+ $('frame').textContent=poses.find(t=>t[0]==id)[2];$('name').textContent=parts[p]+' '+deg+'°';$('newlabel').textContent=prev===src?'v11　v10を維持':'v11　再作画';
+ $('status').textContent='最大位置差 '+old[0].toFixed(2)+' → '+now[0].toFixed(2)+' px　 未検出・保留 '+old[1]+' → '+now[1]+' 点　 '+(tags.length?'修正　'+tags.join('・'):'v10の採用図を維持');
+ $('metrics').textContent='輪郭一致率 '+(old[3]*100).toFixed(1)+' → '+(now[3]*100).toFixed(1)+'%　 顔の相関 '+old[4].toFixed(3)+' → '+now[4].toFixed(3)+'　 素体色差率 '+(100*old[5]).toFixed(2)+' → '+(100*now[5]).toFixed(2)+'%　 薄い印 '+old[2]+' → '+now[2]+' 点'+(true?'　識別色の差 '+old[8].toFixed(4)+' → '+now[8].toFixed(4):'')+(p==='back'?'　毛束の推定区画 '+old[6]+' → '+now[6]:'');
+ $('save').disabled=true;let targets=[id==='00'?['../koyomi-base-art-v1/art/'+String(deg).padStart(3,'0')+'.png',-1]:['../koyomi-base-motion-art-v2/art/'+id+'.png',k],sheet(prev,g,key),sheet(src,g,key)];
+ try{let imgs=await Promise.all(targets.map(t=>image(t[0])));if(turn!==version)return;
+ imgs.forEach((im,n)=>paint($(['base','old','new'][n]),im,targets[n][1],marks,$('zoom').selectedIndex,$('marks').checked));active=[imgs[2],targets[2][1]];$('save').disabled=false
+ }catch(url){if(turn===version)$('status').textContent='読み込み失敗 '+url}}
+$('save').onclick=()=>{let [im,idx]=active,c=document.createElement('canvas');c.width=idx<0?im.width:im.width/4;c.height=idx<0?im.height:im.height/2;c.getContext('2d').drawImage(im,idx<0?0:-idx%4*c.width,idx<0?0:-Math.floor(idx/4)*c.height);let a=document.createElement('a');a.download=p+'-'+$('pose').value+'-'+k*45+'.png';a.href=c.toDataURL();a.click()};
+function step(filter){let keys=Object.keys(views),start=8*keys.indexOf(p+'-'+$('pose').value)+k;for(let i=1;i<=1296;i++){let j=(start+i)%1296,key=keys[j>>3];if(filter(views[key][j%8])){let [part,id]=key.split('-');p=part;$('pose').value=id;k=j%8;show();return}}}
+$('changes').onclick=()=>step(r=>r[0]!==r[1]);
+for(let id of ['pose','marks','zoom'])$(id).onchange=show;document.onkeydown=e=>{if(e.target.tagName!=='SELECT'&&['ArrowLeft','ArrowRight'].includes(e.key)){k=(k+(e.key==='ArrowLeft'?7:1))%8;show()}};show()
+</script></html>
