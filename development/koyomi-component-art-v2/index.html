@@ -1,0 +1,29 @@
+<!doctype html><html lang="ja"><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小坂こよみ ｜ 部位別原画 v2</title>
+<style>
+body{background:#f1f5f6;color:#193445;font:16px system-ui;margin:auto;max-width:1160px;padding:3vw}
+h1{margin:8px 0 22px;font-size:clamp(22px,4vw,34px)}small,a{color:#126b74;font-weight:bold}
+nav,section,footer{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+button,select{font:inherit;background:white;border:1px solid #becbd3;color:inherit;padding:8px 11px;border-radius:7px}
+button[aria-pressed=true]{color:white;background:#136675}button,select{cursor:pointer}
+main{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+article{padding:12px;border-radius:14px;background:white}canvas{width:100%;height:min(58vh,670px);display:block;object-fit:contain}
+#note{line-height:1.7;color:#365360;font-size:14px}footer{gap:20px}img{width:100%}a{font-size:14px}
+</style>
+<small>小坂こよみ　／　素体主要動作点 v2</small><h1>ヘアーと制服の原画比較</h1>
+<nav id="group"></nav><nav id="parts"></nav>
+<section><select id="pose" aria-label="姿勢"></select><span id="frame"></span></section><nav id="angles"></nav>
+<main><article><a id="ref">素体原画 ↗</a><canvas id="a"></canvas></article><article><a id="item"></a><canvas id="b"></canvas></article></main>
+<p id="note">角度は正面から画面左を向く順です。矢印キーの左右で角度を変更できます。比較欄はシートの等分表示です。上のリンクで原寸シートを開けます。見えない関節は素体側を参照してください。</p>
+<footer><a href="hair/front.png">ヘアー正面</a><a href="uniform/front.png">制服正面</a><a href="PLAN.md">制作計画</a><a href="制作一覧.csv">全図の対応表</a><a href="README.md">確認範囲</a></footer>
+<script src="poses.js"></script><script>
+const $=id=>document.getElementById(id), groups={hair:'ヘアー',uniform:'制服'},items={hair:{bangs:'前髪',side:'横髪',back:'後ろ髪',clip:'髪留め'},uniform:{cardigan:'シャツ＋カーディガン',skirt:'スカート',ribbon:'リボン',socks:'ソックス',shoes:'靴'}};
+let group='hair',part='bangs',angle=0,rev=0;
+for(let [id,name] of poses)$('pose').add(new Option(name,id));
+function menu(id,dict,active,fn){$(id).replaceChildren();for(let [k,v] of Object.entries(dict)){let el=document.createElement('button');el.textContent=v;el.setAttribute('aria-pressed',active==k);el.onclick=()=>{fn(k);show()};$(id).append(el)}}
+function draw(id,url,single,count){let img=new Image(),cv=$(id),ctx=cv.getContext('2d');cv.width=724;cv.height=1086;img.onload=()=>{if(count!==rev)return;let w=img.width/(single?1:4),h=img.height/(single?1:2);ctx.drawImage(img,single?0:angle%4*w,single?0:Math.floor(angle/4)*h,w,h,0,0,724,1086)};img.onerror=()=>{if(count===rev){ctx.font='30px sans-serif';ctx.fillText('画像を読み込めません',100,140)}};img.src=url}
+function show(){rev++;menu('group',groups,group,k=>{group=k;part=Object.keys(items[k])[0]});menu('parts',items[group],part,k=>part=k);menu('angles',Array.from({length:8},(_,i)=>i*45+'°'),angle,k=>angle=+k);
+let id=$('pose').value,standing=id==='00',source=standing?'../koyomi-base-art-v1/art/'+String(angle*45).padStart(3,'0')+'.png':'../koyomi-base-motion-art-v2/art/'+id+'.png',target=group+'/'+part+'-'+id+'.png';
+$('frame').textContent=poses.find(r=>r[0]===id)[2];$('ref').href=source;$('item').textContent=items[group][part]+'　'+angle*45+'° ↗';$('item').href=target;draw('a',source,standing,rev);draw('b',target,false,rev)}
+$('pose').onchange=show;document.onkeydown=e=>{if(e.target.tagName!='SELECT'&&['ArrowLeft','ArrowRight'].includes(e.key)){angle=(angle+(e.key=='ArrowLeft'?7:1))%8;show()}};show()
+</script></html>
