@@ -4,6 +4,7 @@
 
 - **全身採寸と3D骨格設計**　[設計v2 方向別の位置補正と40点の再照合](koyomi-base-motion-skeleton-v2/README.md) · [主要動作点v2の136図と顔の回転角・設計v1](koyomi-base-motion-skeleton-v1/README.md)
 
+- **部位別原画 v6**　[輪郭35図とスカートの識別色11図の再作画・再検査](koyomi-component-art-v6/README.md)
 - **部位別原画 v5**　[関節印27点とスカートの識別色の再作画・再検査](koyomi-component-art-v5/README.md)
 - **部位別原画 v4**　[122点と後ろ髪・髪留めの再作画と再検査](koyomi-component-art-v4/README.md)
 - **部位別原画 v3**　[ImageGen再作画・素体との比較と関節の再点検](koyomi-component-art-v3/README.md)
