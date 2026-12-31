@@ -1,0 +1,34 @@
+{
+  "adopted": {
+    "hip": 84.6506,
+    "knee": 101.5256,
+    "minMargin": 22.4726710441994,
+    "worstTick": 384,
+    "outside": 0,
+    "maxMu": 0.016244375645344065
+  },
+  "fixedHip": {
+    "hip": 84.6506,
+    "knee": 94,
+    "ankle": -0.3494000000000028,
+    "height": 481.6348762318322,
+    "depth": -286.091197533745,
+    "seat": false
+  },
+  "fixedHeight": {
+    "hip": 87.03474212882539,
+    "knee": 94,
+    "ankle": 2.0347421288253855,
+    "height": 469.946526698216,
+    "depth": -300.43917934265426,
+    "seat": true
+  },
+  "fixedHeightTrial": {
+    "hip": 87.03474212882539,
+    "knee": 94,
+    "minMargin": -32.17629374514671,
+    "worstTick": 392,
+    "outside": 256,
+    "maxMu": 0.02710302893223318
+  }
+}
