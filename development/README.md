@@ -2,6 +2,8 @@
 
 # こよみLive2D 開発中の資料
 
+- **素体の7動作 試作 v41**　[再生の期限を守りながら並行検査の処理量を改善](koyomi-seven-motion-v41/README.md)
+
 - **素体の7動作 試作 v40**　[高負荷時の再生と検査の並行実行を改善](koyomi-seven-motion-v40/README.md)
 
 - **素体の7動作 試作 v39**　[逐次計算の荷重・手首と更新開始の遅れを改善](koyomi-seven-motion-v39/README.md)
