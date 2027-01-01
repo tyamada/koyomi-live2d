@@ -1,0 +1,22 @@
+const fs=require('fs'),assert=require('assert/strict')
+// Compare two second requests after the same explanation and greeting.
+const versions=['fast','release','blend'].map(name=>{
+ const {tests,sequence}=require('./'+name+'.cjs')
+ const [a,d,e]=tests[61]
+ assert.deepEqual(e.slice(0,2),[[310,0],[334,2]])
+ return [2,1].map(to=>sequence(a,d,[e[0],[334,to]]))
+})
+const rows=['tick,elapsed_ms,v20_px,v21_px,v22_px']
+const first=[0,0,0]
+for(let k=0;k<=24;k++){
+ const values=versions.map(([p,q],i)=>{
+  const a=p.at(454+k).p.Rw,b=q.at(454+k).p.Rw
+  const delta=Math.hypot(...a.map((x,j)=>x-b[j]))
+  if(!first[i]&&delta>=1)first[i]=k
+  return delta
+ })
+ rows.push([454+k,k*1000/120,...values].join())
+}
+console.log(first)
+assert(first[0]===18&&first[1]===19&&first[2]>0&&first[2]<=18)
+fs.writeFileSync('target22.csv',rows.join('\n')+'\n')

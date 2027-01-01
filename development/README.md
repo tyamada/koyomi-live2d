@@ -2,6 +2,8 @@
 
 # こよみLive2D 開発中の資料
 
+- **素体の7動作 試作 v22**　[切替時間と連続入力時の応答改善](koyomi-seven-motion-v22/README.md)
+
 - **素体の7動作 試作 v21**　[切替時間の短縮と右手首の移動量の検証](koyomi-seven-motion-v21/README.md)
 
 - **素体の7動作 試作 v20**　[腕の初動改善と連続入力の比較](koyomi-seven-motion-v20/README.md)
