@@ -2,6 +2,8 @@
 
 # こよみLive2D 開発中の資料
 
+- **素体の7動作 試作 v27**　[手首の移動量と荷重の条件別補正](koyomi-seven-motion-v27/README.md)
+
 - **素体の7動作 試作 v26**　[切替を160更新に短縮した結果](koyomi-seven-motion-v26/README.md)
 
 - **素体の7動作 試作 v25**　[切替移行の短縮と応答検査](koyomi-seven-motion-v25/README.md)
