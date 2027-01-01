@@ -2,6 +2,8 @@
 
 # こよみLive2D 開発中の資料
 
+- **素体の7動作 試作 v35**　[追加64条件で右手首、足圧中心と摩擦を改善](koyomi-seven-motion-v35/README.md)
+
 - **素体の7動作 試作 v34**　[任意時刻の割り込みと連続入力を64条件で検査](koyomi-seven-motion-v34/README.md)
 
 - **素体の7動作 試作 v33**　[切替直前の位置差を19条件で補正](koyomi-seven-motion-v33/README.md)
