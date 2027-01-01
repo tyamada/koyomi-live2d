@@ -1,0 +1,42 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>小坂こよみ ｜ 三角形メッシュ検査</title>
+<style>
+body{max-width:1080px;margin:auto;padding:14px 20px;background:#eff3f5;color:#20384c;font:15px system-ui}
+h1{font-size:23px;margin:8px 0}a{color:#116e70}header,footer,nav{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin:9px 0}header{justify-content:space-between}
+button,select{font:inherit;border:0;border-radius:7px;background:white;padding:7px 12px;cursor:pointer;color:inherit}
+button.active,#play{background:#116e70;color:white}
+main{display:flex;gap:10px}section{border-radius:12px;background:white;text-align:center;padding:10px;flex:1;min-width:0}
+canvas{display:block;width:100%;max-height:56vh;object-fit:contain;touch-action:none}output{font-variant-numeric:tabular-nums}input{accent-color:#116e70}#time{flex:1}#yaw{width:190px}small{color:#5e7382}#before{color:#c33658}#after{color:#116e70}p{line-height:1.65}
+</style>
+<header><h1>小坂こよみ　/　三角形メッシュ検査　v14</h1><a href="index.html">8方向の描画・推定荷重へ</a></header>
+<nav></nav>
+<main><section><b>三角形の配置</b><canvas width="724" height="1086"></canvas><b id="before"></b></section>
+<section><b>一体化した表面</b><canvas width="724" height="1086"></canvas><b id="after"></b></section>
+<section><b>正面の描画</b><canvas width="724" height="1086"></canvas><b id="ratio"></b></section></main>
+<footer><button id="play">再生</button><button id="prev">−1 F</button><button id="next">＋1 F</button><input id="time" aria-label="フレーム" type="range" min="0"><output></output><select aria-label="速度"><option value="1">等速</option><option value=".5">半速</option><option value=".25">¼倍</option></select></footer>
+<footer><a href="compare.html">原画との位置差</a>視点 <input type="range" id="yaw" aria-label="視点角度" min="-180" max="180" value="52"><b id="degree"></b><button id="focus">主要姿勢</button></footer>
+<small>お礼270°では待機時の原点を維持します。視点を動かして表面と接続部を確認できます。右は試作v6と同じ正面の描画です。</small>
+<script src="anchors.js"></script><script src="landmarks.js"></script><script src="timing.js"></script><script src="move.js"></script><script src="figure.js"></script><script src="frames.js"></script><script src="camera.js"></script><script src="calibration.js"></script><script src="strength.js"></script><script src="raster.js"></script>
+<script>
+const $=s=>document.querySelector(s),ctx=Array.from(document.querySelectorAll('canvas'),c=>c.getContext('2d'))
+let index=0,f=48,run=false,start=0,base=0
+function paint(){
+ renderBody()
+ let c=ctx[2];c.setTransform(2,0,0,2,0,0);c.clearRect(0,0,362,543)
+ figure(c,sample(index,0,f),0,true,index,control(index,f))
+ let l=force(t=>sample(index,0,t*30),f/30).left*100
+ $('#ratio').textContent='右 '+(100-l).toFixed(1)+'%　左 '+l.toFixed(1)+'%'
+ $('#degree').textContent=$('#yaw').value+'°';$('#time').value=f
+ $('output').textContent='F'+f+'　'+(f/30).toFixed(2)+' 秒'
+}
+function stop(){run=false;$('#play').textContent='再生'}
+function jump(n){stop();f=Math.max(0,Math.min(scenes[index][3],n));paint()}
+function pick(i){if(i===2)$("#yaw").value=-90;index=i;$('#time').max=scenes[i][3];Array.from($('nav').children).forEach((b,k)=>b.classList.toggle('active',k===i));jump([48,50,60,105,42,68,54][i])}
+function tick(t){if(!run)return;let n=Math.min(scenes[index][3],base+Math.floor((t-start)*.03*$('select').value));if(f!==n){f=n;paint()}if(f===scenes[index][3])stop();else requestAnimationFrame(tick)}
+scenes.forEach(([title],k)=>{let b=document.createElement('button');b.textContent=title;b.onclick=()=>pick(k);$('nav').append(b)})
+$('#play').onclick=()=>{if(run)return stop();base=f===scenes[index][3]?0:f;start=performance.now();run=true;$('#play').textContent='停止';requestAnimationFrame(tick)}
+$('#time').oninput=e=>jump(+e.target.value);$('#yaw').oninput=paint;
+$('#focus').onclick=()=>pick(index);$('#prev').onclick=()=>jump(f-1);$('#next').onclick=()=>jump(f+1);$('select').onchange=stop
+
+const ready=prepare()
+</script></html>
