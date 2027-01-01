@@ -2,6 +2,8 @@
 
 # こよみLive2D 開発中の資料
 
+- **素体の7動作 試作 v39**　[逐次計算の荷重・手首と更新開始の遅れを改善](koyomi-seven-motion-v39/README.md)
+
 - **素体の7動作 試作 v38**　[実時間入力と新規48条件を検証](koyomi-seven-motion-v38/README.md)
 
 - **素体の7動作 試作 v37**　[左足荷重17条件と手首の速度変化4条件を改善](koyomi-seven-motion-v37/README.md)
