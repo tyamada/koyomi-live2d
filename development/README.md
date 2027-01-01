@@ -2,6 +2,8 @@
 
 # こよみLive2D 開発中の資料
 
+- **素体の7動作 試作 v29**　[切替時間を1.300秒に短縮](koyomi-seven-motion-v29/README.md)
+
 - **素体の7動作 試作 v28**　[足圧中心と必要摩擦係数の補正](koyomi-seven-motion-v28/README.md)
 
 - **素体の7動作 試作 v27**　[手首の移動量と荷重の条件別補正](koyomi-seven-motion-v27/README.md)
