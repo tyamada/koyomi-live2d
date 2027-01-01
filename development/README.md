@@ -2,6 +2,8 @@
 
 # こよみLive2D 開発中の資料
 
+- **素体の7動作 試作 v47**　[説明の奥行きと割り込み117条件の比較](koyomi-seven-motion-v47/README.md)
+
 - **素体の7動作 試作 v46**　[説明の頂点前後の手首の奥行きと連続入力の検査](koyomi-seven-motion-v46/README.md)
 
 - **素体の7動作 試作 v45**　[説明の手首の高さ・奥行きと合成時の荷重](koyomi-seven-motion-v45/README.md)
