@@ -1,0 +1,10 @@
+{
+  "ticks": 488,
+  "commands": 12,
+  "channels": 6,
+  "lateStarts": 0,
+  "lateReady": 0,
+  "maxStartMs": 0.07145833333288465,
+  "maxReadyMs": 0.9782916666665642,
+  "receivedSpanMs": 1283.692833
+}
