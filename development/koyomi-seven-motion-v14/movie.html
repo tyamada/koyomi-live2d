@@ -1,0 +1,24 @@
+<!doctype html><meta charset="utf-8"><canvas width="1448" height="1200"></canvas><script src="anchors.js"></script><script src="timing.js"></script><script src="landmarks.js"></script><script src="move.js"></script><script src="figure.js"></script><script>
+let canvas=document.querySelector('canvas'),c=canvas.getContext('2d',{willReadFrequently:true})
+async function run(){
+ let foot=[],bad=Array(8).fill(0)
+ for(let [i,[title,id,param,N]] of scenes.entries())for(let f=0;f<=N;f++){
+  c.fillStyle='white';c.fillRect(0,0,1448,1200);c.fillStyle='#192f4a';c.fillRect(0,0,1448,80)
+  c.fillStyle='white';c.font='bold 27px sans-serif';c.fillText('小坂こよみ　 /　'+title,35,51)
+  let u=control(i,f),q=force(t=>sample(i,0,t*30),f/30)
+  c.fillStyle='#77e0c8';c.fillText('推定荷重　本人の右 '+(100*q.right).toFixed(1)+'%　左 '+(100*q.left).toFixed(1)+'%',555,51)
+  c.fillStyle='white';c.fillText((f/30).toFixed(2)+' 秒　 F'+f,1170,51)
+  for(let j=0;j<8;j++){
+   let x=j%4*362,y=90+(j>>2)*554
+   c.save();c.translate(x,y);figure(c,sample(i,j,f),j,true,i,u)
+   c.fillStyle='#215261';c.font='bold 20px sans-serif';c.fillText(j*45+'°',19,31);c.restore()
+   const data=c.getImageData(x,y+460,362,83).data
+   if(!foot[j])foot[j]=data
+   else for(let k=0;k<data.length;k+=4)if(data[k]!=foot[j][k]||data[k+1]!=foot[j][k+1]||data[k+2]!=foot[j][k+2])bad[j]++
+  }
+  if(f<N)await fetch('/frame',{method:'POST',body:await new Promise(r=>canvas.toBlob(r,'image/png'))})
+ }
+ await fetch('/done',{method:'POST',body:JSON.stringify(bad)})
+}
+run()
+</script>
