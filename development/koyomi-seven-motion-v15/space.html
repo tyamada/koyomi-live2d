@@ -1,0 +1,77 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>小坂こよみ ｜ 3D干渉検査</title>
+<style>
+body{max-width:1080px;margin:auto;padding:14px 20px;background:#eff3f5;color:#20384c;font:15px system-ui}
+h1{font-size:23px;margin:8px 0}a{color:#116e70}header,footer,nav{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin:9px 0}header{justify-content:space-between}
+button,select{font:inherit;border:0;border-radius:7px;background:white;padding:7px 12px;cursor:pointer;color:inherit}
+button.active,#play{background:#116e70;color:white}
+main{display:flex;gap:10px}section{border-radius:12px;background:white;text-align:center;padding:10px;flex:1;min-width:0}
+canvas{display:block;width:100%;max-height:56vh;object-fit:contain;touch-action:none}output{font-variant-numeric:tabular-nums}input{accent-color:#116e70}#time{flex:1}#yaw{width:190px}small{color:#5e7382}#before{color:#c33658}#after{color:#116e70}p{line-height:1.65}
+</style>
+<header><h1>小坂こよみ　/　3D干渉検査　v7</h1><a href="index.html">8方向の描画・推定荷重へ</a></header>
+<nav></nav>
+<main><section><b>原画からの初期推定</b><canvas width="362" height="543"></canvas><b id="before"></b></section>
+<section><b>補正後</b><canvas width="362" height="543"></canvas><b id="after"></b></section>
+<section><b>正面の描画</b><canvas width="724" height="1086"></canvas><b id="ratio"></b></section></main>
+<footer><button id="play">再生</button><button id="prev">−1 F</button><button id="next">＋1 F</button><input id="time" aria-label="フレーム" type="range" min="0"><output></output><select aria-label="速度"><option value="1">等速</option><option value=".5">半速</option><option value=".25">¼倍</option></select></footer>
+<footer>視点 <input type="range" id="yaw" aria-label="視点角度" min="-180" max="180" value="52"><b id="degree"></b><button id="focus">主要姿勢</button><label><input type="checkbox" checked id="show">食い込んだ部位を赤で表示</label></footer>
+<small>左右の立体は同じ角度で回転します。立体は厚みを仮定した検査用の形状です。赤は接続部を除いて交差した部位全体を示します。数値は原画のピクセル換算です。</small>
+<script src="anchors.js"></script><script src="landmarks.js"></script><script src="timing.js"></script><script src="move.js"></script><script src="figure.js"></script><script src="solid.js"></script>
+<script>
+const $=s=>document.querySelector(s),ctx=Array.from(document.querySelectorAll('canvas'),c=>c.getContext('2d'))
+let index=0,f=48,run=false,start=0,base=0
+const colors={nose:[254,185,138],jaw:[255,211,163],skull:[255,211,163],neck:[232,160,111],chest:[255,211,81],waist:[126,111,184],pelvis:[88,77,141],shoulders:[251,197,58]}
+function draw3(c,fixed){
+ const {shapes,seams}=space(index,f,fixed),hit=new Set()
+ let count=0,low=Infinity
+ for(let [k,a] of shapes.entries())for(let b of shapes.slice(k+1)){
+  if(seams.has([a.id,b.id].sort().join(':')))continue
+  const v=gap(a,b);low=Math.min(low,v);if(v<0){count++;hit.add(a.id);hit.add(b.id)}
+ }
+ const Y=+$('#yaw').value*Math.PI/180,cs=Math.cos(Y),sn=Math.sin(Y)
+ const project=([x,y,z])=>[181+x*cs-z*sn,y,x*sn+z*cs]
+ const buf=c.createImageData(362,543),Z=new Float32Array(362*543).fill(-1e6)
+ for(let {a,b,r,id} of shapes){
+  const col=hit.has(id)&&$('#show').checked?[235,32,76]:colors[id]||(id[0]==='R'?[246,143,76]:[41,172,166])
+  const [x,y,z]=project(a),[X,Y,H]=project(b),dx=X-x,dy=Y-y,dz=H-z,L=Math.hypot(dx,dy)
+  const x1=Math.min(361,Math.ceil(Math.max(x,X)+r)),y1=Math.min(542,Math.ceil(Math.max(y,Y)+r))
+  for(let v=Math.max(0,Math.floor(Math.min(y,Y)-r));v<=y1;v++)for(let w=Math.max(0,Math.floor(Math.min(x,X)-r));w<=x1;w++){
+   // Maximum ray depth over the union of equal-radius balls along the axis.
+   let t=dz>0?1:0
+   if(L>1e-8){
+    let d=((w-x)*dy-(v-y)*dx)/L,h=r*r-d*d
+    if(h<0)continue
+    t=Math.max(0,Math.min(1,(((w-x)*dx+(v-y)*dy)/L+dz*Math.sqrt(h/(L*L+dz*dz)))/L))
+   }
+   let nx=w-x-t*dx,ny=v-y-t*dy,h=r*r-nx*nx-ny*ny
+   if(h<0)continue
+   let nz=Math.sqrt(h),i=v*362+w,D=z+t*dz+nz
+   if(Z[i]>=D)continue
+   Z[i]=D
+   const light=.62+.45*Math.max(0,(.75*nz-.42*nx-.5*ny)/r)
+   for(let k=0;k<3;k++)buf.data[i*4+k]=light*col[k]
+   buf.data[4*i+3]=255
+  }
+ }
+ c.putImageData(buf,0,0)
+ $(fixed?'#after':'#before').textContent=count?'交差 '+count+' 組　最大 '+(-low).toFixed(2)+' px':'交差なし　最小間隔 '+low.toFixed(2)+' px'
+}
+function paint(){
+ draw3(ctx[0],false);draw3(ctx[1],true)
+ let c=ctx[2];c.setTransform(2,0,0,2,0,0);c.clearRect(0,0,362,543)
+ figure(c,sample(index,0,f),0,true,index,control(index,f))
+ let l=force(t=>sample(index,0,t*30),f/30).left*100
+ $('#ratio').textContent='右 '+(100-l).toFixed(1)+'%　左 '+l.toFixed(1)+'%'
+ $('#degree').textContent=$('#yaw').value+'°';$('#time').value=f
+ $('output').textContent='F'+f+'　'+(f/30).toFixed(2)+' 秒'
+}
+function stop(){run=false;$('#play').textContent='再生'}
+function jump(n){stop();f=Math.max(0,Math.min(scenes[index][3],n));paint()}
+function pick(i){index=i;$('#time').max=scenes[i][3];Array.from($('nav').children).forEach((b,k)=>b.classList.toggle('active',k===i));jump([48,50,29,105,42,68,54][i])}
+function tick(t){if(!run)return;let n=Math.min(scenes[index][3],base+Math.floor((t-start)*.03*$('select').value));if(f!==n){f=n;paint()}if(f===scenes[index][3])stop();else requestAnimationFrame(tick)}
+scenes.forEach(([title],k)=>{let b=document.createElement('button');b.textContent=title;b.onclick=()=>pick(k);$('nav').append(b)})
+$('#play').onclick=()=>{if(run)return stop();base=f===scenes[index][3]?0:f;start=performance.now();run=true;$('#play').textContent='停止';requestAnimationFrame(tick)}
+$('#time').oninput=e=>jump(+e.target.value);$('#yaw').oninput=paint;$('#show').onchange=paint
+$('#focus').onclick=()=>pick(index);$('#prev').onclick=()=>jump(f-1);$('#next').onclick=()=>jump(f+1);$('select').onchange=stop
+pick(0)
+</script></html>

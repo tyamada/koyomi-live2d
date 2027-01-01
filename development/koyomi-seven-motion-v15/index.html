@@ -1,0 +1,43 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>小坂こよみ　7動作の接地・荷重</title>
+<style>
+body{font:15px system-ui;color:#182f47;background:#edf3f5;margin:auto;max-width:980px;padding:16px}h1{font-size:22px}main{display:flex;flex-wrap:wrap;gap:18px}section{background:white;padding:18px;flex:1;border-radius:14px;min-width:260px}button,select{font:inherit;border:none;border-radius:7px;background:white;color:#254458;padding:7px 10px;margin:3px;cursor:pointer}section button,select{background:#ebf3f5}button.on,#play{background:#096d67;color:white}canvas,input{width:100%}#body{max-height:61vh;object-fit:contain}#bar{background:#1299ae;border-radius:6px;overflow:hidden;margin:10px 0 22px}#fill{height:14px;background:#ec625f}p{line-height:1.65}nav{margin:10px 0}a{color:#096d67}small{color:#547083}
+</style>
+<h1>小坂こよみ　/　素体の7動作　試作 v15</h1><a href="compare.html">原画との比較</a>　<a href="mesh.html">三角形メッシュの確認</a>　<a href="space.html">3D形状と補正前後の比較</a><nav></nav>
+<main><section><canvas id="body" width="724" height="1086"></canvas><div id="angles"></div></section>
+<section><strong id="status"></strong><p id="load"></p><div id="bar"><div id="fill"></div></div>
+<b>左足への推定荷重</b>　<small>30〜70%　破線は50%</small>
+<canvas id="plot" width="800" height="240"></canvas>
+<p id="position"></p><input type="range" id="slider" min="0" value="0" aria-label="フレーム">
+<button id="play">再生</button><button id="prev">−1 F</button><button id="next">＋1 F</button><select aria-label="速度"><option value="1">等速</option><option value=".5">½倍</option><option value=".25">¼倍</option></select>
+<p>左右は本人基準です。全方向で正面から推定した荷重を表示します。水色の十字は待機時の足首です。</p>
+<a href="seven.mp4">8方向の動画</a>　<a href="checks.csv">検査表</a>　<a href="load.csv">荷重の推移</a></section></main>
+<script src="anchors.js"></script><script src="timing.js"></script><script src="landmarks.js"></script><script src="move.js"></script><script src="figure.js"></script>
+<script>
+const $=s=>document.querySelector(s),c=$('#body').getContext('2d'),g=$('#plot').getContext('2d')
+let i=0,j=0,F=0,Q=[],timer
+function paint(){
+ let q=Q[F],p=sample(i,j,F)
+ c.setTransform(2,0,0,2,0,0);c.clearRect(0,0,362,543);figure(c,p,j,true,i,control(i,F))
+ for(let n of ['La','Ra']){let [x,y]=anchors['neutral'+j][n];c.fillStyle='#00e3fa';c.fillRect(x-8,y-1,16,2);c.fillRect(x-1,y-8,2,16)}
+ $('#status').textContent=scenes[i][0]+'　'+j*45+'°　 F'+F+'　'+(F/30).toFixed(2)+' 秒'
+ $('#load').textContent='右足 '+(100*q.right).toFixed(2)+'%　　　 左足 '+(100*q.left).toFixed(2)+'%'
+ $('#fill').style.width=q.right*100+'%'
+ $('#position').textContent='足首中点から本人左へ（px）　重心 '+(q.com-180.22).toFixed(2)+'　足圧中心 '+(q.cop-180.22).toFixed(2)
+ $('#slider').value=F
+ g.clearRect(0,0,800,240);g.fillStyle='#eff5f8';g.fillRect(0,0,800,240);g.fillStyle='#92a6b6'
+ for(let x=0;x<800;x+=16)g.fillRect(x,119,9,2)
+ g.beginPath();Q.forEach((r,n)=>g.lineTo(800*n/(Q.length-1),120-600*(r.left-.5)));g.strokeStyle='#087f79';g.lineWidth=5;g.stroke()
+ g.fillStyle='#e7674c';g.fillRect(796*F/(Q.length-1),0,4,240)
+ for(let [s,k] of [['nav',i],['#angles',j]])Array.from($(s).children).forEach((b,n)=>b.classList.toggle('on',n===k))
+}
+function stop(){clearInterval(timer);timer=null;$('#play').textContent='再生'}
+function jump(f){stop();F=Math.max(0,Math.min(Q.length-1,f));paint()}
+function pick(n){i=n;Q=Array.from({length:scenes[i][3]+1},(_,k)=>force(t=>sample(i,0,t*30),k/30));$('#slider').max=Q.length-1;jump(0)}
+function btn(s,l,fn){let b=document.createElement('button');b.textContent=l;b.onclick=fn;$(s).append(b)}
+scenes.forEach(([l],n)=>btn('nav',l,()=>pick(n)))
+for(let n=0;n<8;n++)btn('#angles',n*45+'°',()=>{j=n;paint()})
+$('#slider').oninput=e=>jump(+e.target.value);$('#prev').onclick=()=>jump(F-1);$('#next').onclick=()=>jump(F+1)
+$('#play').onclick=()=>{if(timer)return stop();if(F===Q.length-1)F=0;const start=performance.now(),base=F;$('#play').textContent='停止'
+ timer=setInterval(()=>{F=Math.min(Q.length-1,base+Math.floor((performance.now()-start)*.03*$('select').value));paint();if(F===Q.length-1)stop()},16)}
+$('select').onchange=stop;pick(0)
+</script></html>

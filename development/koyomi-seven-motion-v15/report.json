@@ -1,0 +1,163 @@
+[
+  {
+    "id": "greeting",
+    "samples": 441,
+    "before": {
+      "bad": 441,
+      "worst": -9.101845058258327,
+      "margin": 11.540382585323782,
+      "minZ": 8.923482377992311,
+      "maxZ": 9.839480895422929
+    },
+    "after": {
+      "bad": 0,
+      "worst": 0.40706989995868614,
+      "margin": 11.541476014904653,
+      "minZ": 8.923482377992311,
+      "maxZ": 9.839480895422927
+    },
+    "shapes": 36,
+    "pairs": 586,
+    "seams": 44,
+    "continuousLowerBound": 0.3000029606763882,
+    "maxDepthComChange": 3.552713678800501e-15
+  },
+  {
+    "id": "explain",
+    "samples": 457,
+    "before": {
+      "bad": 457,
+      "worst": -1.9001458853922486,
+      "margin": 11.739671288504399,
+      "minZ": 8.923482377992311,
+      "maxZ": 9.601294640941168
+    },
+    "after": {
+      "bad": 0,
+      "worst": 0.4070698999586888,
+      "margin": 11.739671288504399,
+      "minZ": 8.923482377992311,
+      "maxZ": 9.601294640941168
+    },
+    "shapes": 36,
+    "pairs": 586,
+    "seams": 44,
+    "continuousLowerBound": 0.30000244965205536,
+    "maxDepthComChange": 0
+  },
+  {
+    "id": "thanks",
+    "samples": 537,
+    "before": {
+      "bad": 537,
+      "worst": -4.96836157516206,
+      "margin": 9.029092627116064,
+      "minZ": 8.923482377992311,
+      "maxZ": 25.457776166536263
+    },
+    "after": {
+      "bad": 0,
+      "worst": 0.4070698999587057,
+      "margin": 9.058941334005016,
+      "minZ": 8.923482377992311,
+      "maxZ": 25.457776166536263
+    },
+    "shapes": 36,
+    "pairs": 586,
+    "seams": 44,
+    "continuousLowerBound": 0.3000679343343251,
+    "maxDepthComChange": 1.4210854715202004e-14
+  },
+  {
+    "id": "balance",
+    "samples": 601,
+    "before": {
+      "bad": 601,
+      "worst": -4.462589465433105,
+      "margin": 11.766905411792061,
+      "minZ": 8.899063994570609,
+      "maxZ": 9.421811854982035
+    },
+    "after": {
+      "bad": 0,
+      "worst": 0.40706989995871634,
+      "margin": 11.766905411792061,
+      "minZ": 8.899063994570609,
+      "maxZ": 9.421811854982035
+    },
+    "shapes": 36,
+    "pairs": 586,
+    "seams": 44,
+    "continuousLowerBound": 0.300040860016975,
+    "maxDepthComChange": 0
+  },
+  {
+    "id": "turn",
+    "samples": 689,
+    "before": {
+      "bad": 689,
+      "worst": -1.6006165867126256,
+      "margin": 11.92348237798631,
+      "minZ": 8.92348237799231,
+      "maxZ": 8.923482377992311
+    },
+    "after": {
+      "bad": 0,
+      "worst": 0.40706989995872433,
+      "margin": 11.92348237798631,
+      "minZ": 8.92348237799231,
+      "maxZ": 8.923482377992311
+    },
+    "shapes": 36,
+    "pairs": 586,
+    "seams": 44,
+    "continuousLowerBound": 0.40706989995872433,
+    "maxDepthComChange": 0
+  },
+  {
+    "id": "mouth",
+    "samples": 601,
+    "before": {
+      "bad": 601,
+      "worst": -1.5947597674854705,
+      "margin": 11.92348237799231,
+      "minZ": 8.923482377992311,
+      "maxZ": 8.923482377992311
+    },
+    "after": {
+      "bad": 0,
+      "worst": 0.40706989995872433,
+      "margin": 11.92348237799231,
+      "minZ": 8.923482377992311,
+      "maxZ": 8.923482377992311
+    },
+    "shapes": 36,
+    "pairs": 586,
+    "seams": 44,
+    "continuousLowerBound": 0.40706989995872433,
+    "maxDepthComChange": 0
+  },
+  {
+    "id": "breath",
+    "samples": 481,
+    "before": {
+      "bad": 481,
+      "worst": -3.8440394689295374,
+      "margin": 11.92314929149667,
+      "minZ": 8.923482377992311,
+      "maxZ": 8.923482377992311
+    },
+    "after": {
+      "bad": 0,
+      "worst": 0.40706989995872433,
+      "margin": 11.92314929149667,
+      "minZ": 8.923482377992311,
+      "maxZ": 8.923482377992311
+    },
+    "shapes": 36,
+    "pairs": 586,
+    "seams": 44,
+    "continuousLowerBound": 0.40706989995872433,
+    "maxDepthComChange": 0
+  }
+]
