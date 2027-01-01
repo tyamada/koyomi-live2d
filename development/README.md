@@ -2,6 +2,62 @@
 
 # こよみLive2D 開発中の資料
 
+- **素体の7動作 試作 v42**　[連続高負荷試験での処理量低下を改善](koyomi-seven-motion-v42/README.md)
+
+- **素体の7動作 試作 v41**　[再生の期限を守りながら並行検査の処理量を改善](koyomi-seven-motion-v41/README.md)
+
+- **素体の7動作 試作 v40**　[高負荷時の再生と検査の並行実行を改善](koyomi-seven-motion-v40/README.md)
+
+- **素体の7動作 試作 v39**　[逐次計算の荷重・手首と更新開始の遅れを改善](koyomi-seven-motion-v39/README.md)
+
+- **素体の7動作 試作 v38**　[実時間入力と新規48条件を検証](koyomi-seven-motion-v38/README.md)
+
+- **素体の7動作 試作 v37**　[左足荷重17条件と手首の速度変化4条件を改善](koyomi-seven-motion-v37/README.md)
+
+- **素体の7動作 試作 v36**　[未調整の割り込みと連続入力を検証](koyomi-seven-motion-v36/README.md)
+
+- **素体の7動作 試作 v35**　[追加64条件で右手首、足圧中心と摩擦を改善](koyomi-seven-motion-v35/README.md)
+
+- **素体の7動作 試作 v34**　[任意時刻の割り込みと連続入力を64条件で検査](koyomi-seven-motion-v34/README.md)
+
+- **素体の7動作 試作 v33**　[切替直前の位置差を19条件で補正](koyomi-seven-motion-v33/README.md)
+
+- **素体の7動作 試作 v32**　[切替直前の位置差と鉛直荷重の改善](koyomi-seven-motion-v32/README.md)
+
+- **素体の7動作 試作 v31**　[切替時間を1.283秒に短縮](koyomi-seven-motion-v31/README.md)
+
+- **素体の7動作 試作 v30**　[右手首の速度変化を30条件で補正](koyomi-seven-motion-v30/README.md)
+
+- **素体の7動作 試作 v29**　[切替時間を1.300秒に短縮](koyomi-seven-motion-v29/README.md)
+
+- **素体の7動作 試作 v28**　[足圧中心と必要摩擦係数の補正](koyomi-seven-motion-v28/README.md)
+
+- **素体の7動作 試作 v27**　[手首の移動量と荷重の条件別補正](koyomi-seven-motion-v27/README.md)
+
+- **素体の7動作 試作 v26**　[切替を160更新に短縮した結果](koyomi-seven-motion-v26/README.md)
+
+- **素体の7動作 試作 v25**　[切替移行の短縮と応答検査](koyomi-seven-motion-v25/README.md)
+
+- **素体の7動作 試作 v24**　[切替時間の短縮と左足荷重の回復](koyomi-seven-motion-v24/README.md)
+
+- **素体の7動作 試作 v23**　[切替終盤の短縮と全身の一致検査](koyomi-seven-motion-v23/README.md)
+
+- **素体の7動作 試作 v22**　[切替時間と連続入力時の応答改善](koyomi-seven-motion-v22/README.md)
+
+- **素体の7動作 試作 v21**　[切替時間の短縮と右手首の移動量の検証](koyomi-seven-motion-v21/README.md)
+
+- **素体の7動作 試作 v20**　[腕の初動改善と連続入力の比較](koyomi-seven-motion-v20/README.md)
+
+- **素体の7動作 試作 v19**　[腕の連続切替と応答時間の検査](koyomi-seven-motion-v19/README.md)
+
+- **素体の7動作 試作 v18**　[時差合成と割り込みの検査](koyomi-seven-motion-v18/README.md)
+
+- **素体の7動作 試作 v17**　[複合動作と接地・干渉の検査](koyomi-seven-motion-v17/README.md)
+
+- **素体の7動作 試作 v16**　[全周再生と動作・視点の同時検査](koyomi-seven-motion-v16/README.md)
+
+- **素体の7動作 試作 v15**　[固定頂点の連続変形と区間内の交差検査](koyomi-seven-motion-v15/README.md)
+
 - **素体の7動作 試作 v14**　[固定原点での原画比較と絶対差の検査](koyomi-seven-motion-v14/README.md)
 
 - **全身採寸と3D骨格設計**　[設計v2 方向別の位置補正と40点の再照合](koyomi-base-motion-skeleton-v2/README.md) · [主要動作点v2の136図と顔の回転角・設計v1](koyomi-base-motion-skeleton-v1/README.md)

@@ -1,0 +1,49 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>小坂こよみ　原画と素体の比較</title>
+<style>
+body{background:#edf2f5;color:#183249;font:15px system-ui;margin:18px auto;max-width:1110px;padding:0 14px}h1{font-size:23px}nav,main,header{display:flex;flex-wrap:wrap;gap:9px;margin:12px 0;align-items:center}button,select{font:inherit;padding:7px 10px;color:inherit;background:white;border:none;border-radius:7px;cursor:pointer}button.on{background:#155f68;color:white}main section{min-width:145px;flex:1;text-align:center;background:white;border-radius:12px;padding:10px}canvas{display:block;max-height:55vh;object-fit:contain;width:100%;margin-top:8px}article{background:#162e46;color:white;padding:12px 16px;border-radius:9px}strong{color:#8ce5cd}p{line-height:1.6}small{color:#50687b}
+</style>
+<h1>小坂こよみ　素体 v15　原画と固定原点の比較</h1>
+<header><select id="pose" aria-label="姿勢"></select><button id="bow">お礼 270°</button><select id="mode" aria-label="比較基準"><option>待機時の足首に原画を合わせる</option><option>原画の座標をそのまま使う</option></select></header>
+<nav></nav><article id="metrics"></article>
+<main><section>ImageGen原画<canvas></canvas></section><section>素体の投影（位置固定）<canvas></canvas></section><section>輪郭の差<canvas></canvas></section></main>
+<p><b style="color:#206677">■ 一致</b>　<b style="color:#cb4e2a">■ 原画のみ</b>　<b style="color:#7550bb">■ モデルのみ</b></p>
+<article id="note"></article><p>座標を補正するのはお礼270°の原画のみです。右足首を位置合わせに使い、右膝・右肘・すねの角度を確認します。モデルと原画ファイルは動かしません。</p>
+<script>
+const names=['待機・呼気','あいさつ','説明','お礼','左重心','右重心','顔を右へ','顔を左へ','閉口','開口','吸気'],files=SOURCE_LIST,items=MEASUREMENTS
+const $=s=>document.querySelector(s),ctx=Array.from(document.querySelectorAll('canvas'),c=>{c.width=362;c.height=543;return c.getContext('2d')})
+let j=0,seq=0
+async function draw(){
+ const id=++seq,n=$('#pose').selectedIndex,align=!$('#mode').selectedIndex,[sx,sy,raw,reg,compressed]=items[8*n+j]
+ const dx=align?sx:0,dy=align?sy:0
+ const im=new Image();im.src=files[n];await im.decode()
+ const arr=Uint8Array.from(atob(compressed),c=>c.charCodeAt(0)),bits=new Uint8Array(await new Response(new Blob([arr]).stream().pipeThrough(new DecompressionStream('deflate'))).arrayBuffer())
+ if(id!==seq)return
+ for(const c of ctx){c.fillStyle='white';c.fillRect(0,0,362,543)}
+ ctx[0].drawImage(im,j%4*362,(j>>2)*543,362,543,dx,dy,362,543)
+ const layer=document.createElement('canvas');layer.width=362;layer.height=543
+ const c=layer.getContext('2d'),body=c.createImageData(362,543),diff=c.createImageData(362,543)
+ for(let i=0;i<bits.length;i++){
+  const ref=bits[i]&1,m=bits[i]&(align?4:2)
+  if(bits[i]&2)body.data.set([54,82,110,255],4*i)
+  if(ref||m)diff.data.set(ref&&m?[32,102,119,255]:ref?[232,97,48,255]:[126,81,207,255],4*i)
+ }
+ ctx[1].putImageData(body,0,0);c.putImageData(diff,0,0);ctx[2].drawImage(layer,dx,dy)
+ $('#metrics').innerHTML='輪郭一致率　<strong>'+((align?reg:raw)*100).toFixed(2)+'%</strong>　原画の補正　横 +'+dx.toFixed(2)+' px　縦 +'+dy.toFixed(2)+' px　｜　モデルの移動 0 px'
+ const note=$('#note');note.hidden=n!==3||j!==6
+ if(!note.hidden){
+  const dots=JOINTS.filter(q=>'AKE'.includes(q.marker))
+  for(let i=0;i<2;i++){
+   const g=ctx[i],pt=q=>i?[+q.model_x,+q.model_y]:[+q.art_x+dx,+q.art_y+dy]
+   g.beginPath();g.moveTo(...pt(dots[1]));g.lineTo(...pt(dots[2]));g.lineWidth=2;g.strokeStyle='#dc9f16';g.stroke()
+   for(const q of dots){g.beginPath();g.arc(...pt(q),5,0,Math.PI*2);g.strokeStyle='#bb2152';g.stroke()}
+  }
+  note.textContent='右側の位置差　'+dots.map(q=>({A:'足首',K:'膝',E:'肘'})[q.marker]+' '+Number(align?q.aligned_px:q.raw_px).toFixed(3)+' px').join('　')
+ }
+ Array.from($('nav').children).forEach((b,k)=>b.classList.toggle('on',k===j))
+}
+names.forEach(n=>$('#pose').add(new Option(n)))
+for(let k=0;k<8;k++){let b=document.createElement('button');b.textContent=k*45+'°';b.onclick=()=>{j=k;draw()};$('nav').append(b)}
+function bow(){$('#pose').selectedIndex=3;j=6;draw()}
+$('#pose').onchange=$('#mode').onchange=draw;$('#bow').onclick=bow;bow()
+</script></html>

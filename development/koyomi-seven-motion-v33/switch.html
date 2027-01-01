@@ -1,0 +1,57 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>小坂こよみ ｜ 腕の切り替えと連続入力 v33</title>
+<style>
+body{background:#ecf2f4;color:#163551;font:16px system-ui;max-width:1100px;margin:auto;padding:16px}
+h1{font-size:22px}nav,footer,main{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:12px 0}
+main{flex-wrap:nowrap}section{flex:1;background:white;border-radius:14px;text-align:center;min-width:0;padding:10px 0}canvas{width:100%;display:block;max-height:58vh;object-fit:contain}
+button,select{border:1px solid #cadbe1;border-radius:8px;background:white;padding:9px;color:inherit}button.active,#play{background:#116f69;color:white}input{accent-color:#116f69}#time{flex:1}output{font-variant-numeric:tabular-nums}meter{width:48%}
+</style>
+<h1>小坂こよみ　/　素体の腕の切り替えと連続入力　v33</h1>
+<nav></nav><b id="name"></b>　<span id="stage"></span>
+<main><section>三角形メッシュ<canvas width="756" height="1086"></canvas><span id="before"></span></section>
+<section>回転表示<canvas width="756" height="1086"></canvas><span id="after"></span></section>
+<section>正面固定<canvas width="756" height="1086"></canvas><span id="ratio"></span></section></main>
+<footer><button id="play">再生</button><button id="prev">−1 F</button><button id="next">＋1 F</button><input type="range" id="time" min="0" max="172" step=".01" aria-label="時刻"><output></output><select><option value="1">等速</option><option value=".5">半速</option><option value=".25">¼倍</option></select></footer>
+<footer><label><input id="orbit" type="checkbox" checked>自動回転</label><input id="yaw" type="range" min="-180" max="180" step="any" aria-label="視点"><b id="degrees"></b>　推定荷重　右 <meter id="load" min="0" max="1"></meter> 左</footer>
+<small>本人の左右を表示。荷重バーの緑色は左足の割合です。上段は最後の切替要求からの経過、下段は各例の開始からの経過です。顔・口・呼吸も時差をつけて重ねています。</small>
+<script src="camera.js"></script><script src="calibration.js"></script><script src="switch.js"></script><script src="render18.js"></script>
+<script>
+const $=s=>document.querySelector(s),ctx=[...document.querySelectorAll('canvas')].map(x=>x.getContext('2d'))
+let f=0,index=0,token=0
+const labels=['あいさつ → 説明','お礼 → あいさつ','連続入力　50 ms間隔','連続入力　350 ms間隔','連続入力　200 ms間隔','左足荷重　200 ms間隔']
+const names=['あいさつ','説明','お礼']
+const steps=[[106],[388],[106,112,118,124,130],[170,212,254,296,338],[430,454,478,502,526],[430,454,478,502,526]]
+const order=[[0,1],[2,0],[0,1,2,0,1,2],[2,0,1,2,0,1],[1,0,2,1,0,2],[0,2,1,0,2,1]]
+function title(i){return labels[i]}
+function end(){return meshIndex[index].length-1}
+function stage(){
+ const ticks=steps[index],n=ticks.filter(t=>f*4>=t).length
+ const since=n?f*4-ticks[n-1]:0
+ return n?'要求 '+n+'/'+ticks.length+'　'+names[order[index][n]]+'　＋'+(since/120).toFixed(2)+' 秒'+(since>=154?'　切替完了':'　移行中'):'切替前　'+names[order[index][0]]
+}
+function paint(){
+ $('#stage').textContent=stage();if($('#orbit').checked)$('#yaw').value=(((f-60)*360/end()+450)%360)-180
+ const yaw=$('#yaw').value
+ $('#yaw').value=0;renderBody();ctx[2].putImageData(ctx[1].getImageData(0,0,756,1086),0,0)
+ $('#yaw').value=yaw;renderBody()
+ const left=loads[index][Math.round(f*4)][0];$('#load').value=left
+ $('#ratio').textContent='右 '+(100-left*100).toFixed(1)+'%　左 '+(left*100).toFixed(1)+'%'
+ $('#degrees').textContent=((+yaw+360)%360).toFixed(1)+'°'
+ $('output').textContent='F'+f.toFixed(2)+'　'+(f/30).toFixed(2)+' 秒'
+ $('#time').value=f
+}
+function stop(){token++;$('#play').textContent='再生'}
+function jump(n){stop();f=Math.min(end(),Math.max(0,n));paint()}
+function pick(i){index=i;$("#time").max=end();$('#name').textContent=title(i);[...$('nav').children].forEach((b,j)=>b.classList.toggle('active',i===j));jump([27,97,32,74,114,114][i]??60)}
+masks.forEach((m,i)=>{let b=document.createElement('button');b.textContent=(i+1)+'　'+title(i);b.onclick=()=>pick(i);$('nav').append(b)})
+$('#play').onclick=()=>{
+ if($('#play').textContent==='停止')return stop()
+ const id=++token,start=performance.now(),base=f>=end()?0:f
+ $('#play').textContent='停止'
+ function tick(now){if(id!==token)return;f=Math.max(0,Math.min(end(),base+(now-start)*.03*$('select').value));paint();if(f>=end())stop();else requestAnimationFrame(tick)}
+ requestAnimationFrame(tick)
+}
+$('#prev').onclick=()=>jump(f-1);$('#next').onclick=()=>jump(f+1);$('#time').oninput=e=>jump(+e.target.value)
+$('#yaw').oninput=()=>{$('#orbit').checked=false;paint()};$('#orbit').onchange=paint;$('select').onchange=stop
+const ready=prepare()
+</script></html>

@@ -1,0 +1,17 @@
+{
+  "mode": "background",
+  "meshIntervals": [
+    16,
+    16,
+    16,
+    14,
+    15,
+    16
+  ],
+  "poseUpdates": [
+    4200,
+    4200,
+    4200,
+    4200
+  ]
+}

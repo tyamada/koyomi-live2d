@@ -1,0 +1,5 @@
+case,frame,connection,time_start,correction_start,width,degenerate,unexpected,unconfirmed
+28,123,head-nose,0,0,0.5,0,0,0
+28,123,head-nose,0,0.5,0.5,0,0,0
+28,123,head-nose,0.5,0,0.5,0,0,0
+28,123,head-nose,0.5,0.5,0.5,0,0,0
