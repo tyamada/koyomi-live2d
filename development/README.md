@@ -2,6 +2,8 @@
 
 # こよみLive2D 開発中の資料
 
+- **素体の7動作 試作 v50**　[待機姿勢を起点にした7動作の再生](koyomi-seven-motion-v50/README.md)
+
 - **素体の7動作 試作 v49**　[右手首の奥行きと並行検査・待機姿勢への復帰](koyomi-seven-motion-v49/README.md)
 
 - **素体の7動作 試作 v48**　[説明の奥行きと切り替え直前の補正・117条件の再検査](koyomi-seven-motion-v48/README.md)
