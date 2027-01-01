@@ -2,6 +2,8 @@
 
 # こよみLive2D 開発中の資料
 
+- **素体の7動作 試作 v44**　[割り込み時の荷重・右手首の軌道と並行検査](koyomi-seven-motion-v44/README.md)
+
 - **素体の7動作 試作 v43**　[説明の右前腕・手首・指先と8方向の原画比較](koyomi-seven-motion-v43/README.md)
 
 - **素体の7動作 試作 v42**　[連続高負荷試験での処理量低下を改善](koyomi-seven-motion-v42/README.md)

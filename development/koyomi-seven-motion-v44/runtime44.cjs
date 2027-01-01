@@ -1,0 +1,294 @@
+const steer=require('./steer44.cjs')
+const {solve}=require('./hand44.cjs')
+Object.assign(global,require('./timing.js'),{anchors:require('./anchors.js'),art:require('./landmarks.js')},require('./move.js'))
+const {space,gap,norm3,blend3}=require('./solid.js')
+const add3=(a,x,y,z)=>[a[0]+x,a[1]+y,a[2]+z]
+// Evaluate the two required samples for each arm. Independent channels
+// retain the full 120 Hz clock. No fitting or external process in next().
+// Retain all three weight-shift extrema. Redistribute the idle holds over
+// the three quintic transitions without changing the 600-tick duration.
+function balanceFrame(k){
+ if(k<170)return (18+k*138/170)/4
+ if(k<420)return (192+(k-170)*206.4/250)/4
+ return (426+(k-420)*144/180)/4
+}
+const cache=scenes.map((s,i)=>Array.from({length:s[3]*4+1},(_,k)=>
+ i<3 && k!==0 && k!==2*s[3]?null:space(i,i===3 ? balanceFrame(k) : k/4)))
+const idle=cache[0][0].p
+
+const clamp=(x,n)=>Math.min(n,Math.max(0,x))
+let connections
+function combine(i,k,clock,fix,sync,weights,mask=120|(1<<i),mix=null,view=null){
+ const get=j=>Number.isInteger(clock[j])?cache[j][clock[j]].p:space(j,clock[j]/4).p
+ const value=j=>j<7 && mask&(1<<j)?control(j,clock[j]/4)*weights[j]:0
+ let p,bend,roll
+ if(mix){p=mix.p;bend=mix.bend;roll=mix.hand}
+ else {
+ const q=Array.from({length:7},(_,j)=>mask&(1<<j)?get(j):idle)
+ const u=value(i)
+ p={}
+ for(const key in idle){
+  p[key]=idle[key].map((v,d)=>{
+   let n=v
+   for(let j=0;j<7;j++)if(mask&(1<<j))n+=weights[j]*(q[j][key][d]-v)
+   return n
+  })
+ }
+ // Symmetric offsets cancel in the original mass model.
+ if((sync||!fix) && i===2 && (mask&8)){
+  const bump=(centre,width)=>{
+   const d=(clock[2]-centre)/width
+   return Math.abs(d)<1?(1-d*d)**3:0
+  }
+  for(const [side,sign] of [['R',-1],['L',1]]){
+   p[side+'k'][0]+=sign*2.4*bump(378,84)
+   p[side+'w'][0]+=sign*7*bump(458,78)
+   p[side+"w"][2]+=1.8*bump(226,72)
+   p[side+"s"][0]+=sign*(1.5*bump(208,85)+1.2*bump(380,85))
+   p[side+"e"][0]+=sign*(1.8*bump(208,85)+1.4*bump(380,85))
+   for(const key in p)if(!/[ka]$/.test(key))p[key][2]-=.0115*1.8*bump(226,72)/.75
+   p[side+'e'][0]+=sign*3*bump(458,78)
+  }
+ }
+ if(!sync&&fix){
+  function depth(key,z,mass){
+   p[key][2]+=z
+   for(const n in p)if(!/[ka]$/.test(n))p[n][2]-=mass*z/.75
+  }
+  if(i===0)depth('head',9*u*value(4)**2,.13)
+  if(i===2){
+   const lead=4*u*(1-u)
+   p.head[1]-=3*lead+u;depth('head',6*lead+3*u,.13)
+   for(const key in p)if(!/[ka]$/.test(key))p[key][2]+=-.58*u-.54*lead
+   for(const [side,sign] of [['R',-1],['L',1]]){
+    depth(side+'w',9*(u+lead),.0115)
+    p[side+'w'][0]+=sign*14*lead
+    p[side+'e'][0]+=sign*6*lead
+    p[side+"k"][0]+=sign*(2.4*lead+2*u)
+    p[side+"s"][0]+=sign*(2*lead+3.4*u)
+   }
+  }
+ }
+ bend=i===2?u:0;roll=i<2?u*(i===0?Math.PI-.15:Math.PI*.52):0
+ }
+ const hip=blend3(p.Rh,p.Lh),s=blend3(p.Rs,p.Ls)
+ const explain=mix?mix.explain:value(1)
+ const right=solve(p,.105*(1-bend)+roll,explain,view,!!mix)
+ const shapes=[],seams=connections||new Set()
+ function part(id,a,b,r,links=''){
+  shapes.push({id,a,b,r})
+  if(!connections)for(let k of links.split(' ').filter(Boolean))seams.add([k,id].sort().join(':'))
+ }
+ part('skull',add3(p.head,0,-6,0),add3(p.head,0,6,0),35)
+ // Front facial envelope rotates with yaw and bends down when bowing.
+ const yaw=value(4)*Math.PI/4,pitch=bend*.67
+ function facial(y,z){
+  const forward=z*Math.cos(pitch)-y*Math.sin(pitch)
+  return add3(p.head,forward*Math.sin(yaw),y*Math.cos(pitch)+z*Math.sin(pitch),forward*Math.cos(yaw))
+ }
+ part('nose',facial(5,30),facial(8,36),3,'skull')
+ part('jaw',facial(20,25),facial(24+(value(5)*4),22),10,'skull')
+ part('neck',p.head,s,11,'skull')
+ part('chest',blend3(s,hip,.145),blend3(s,hip,.41),29+(value(6)),'neck')
+ part('shoulders',p.Rs,p.Ls,13,'chest neck')
+ part('waist',blend3(s,hip,.41),hip,25,'chest')
+ part('pelvis',blend3(p.Rh,p.Lh,.28),blend3(p.Rh,p.Lh,.72),24,'waist')
+ for(let n of ['R','L']){
+  let sign=n==='R'?-1:1
+  let a=p[n+'a'],k=p[n+'k'],h=blend3(p[n+'h'],hip,.47),shoulder=p[n+'s'],e=p[n+'e'],w=p[n+'w']
+  h[0]+=sign*1.65
+  const aboveKnee=blend3(h,k,.69)
+  part(n+'thigh',h,aboveKnee,20,'pelvis waist')
+  part(n+'knee',aboveKnee,k,15,n+'thigh')
+  part(n+'shin',k,a,13,n+'knee')
+  part(n+'heel',a,[a[0],518,0],13,n+'shin')
+  part(n+'sole',[a[0],518,-3],[a[0]+sign*5,518,38],14,n+'heel')
+  if(sign<0){
+   part('Rupper',shoulder,right.elbow,13,'chest shoulders')
+   part('Rsleeve',shoulder,blend3(shoulder,right.elbow,.45),16,'shoulders chest Rupper')
+   part('Rfore',right.elbow,right.wrist,10,'Rupper')
+   part('Rpalm',right.wrist,right.palm,9,'Rfore')
+   right.digits.forEach((v,k)=>part(k===4?'Rthumb':'Rdigit'+k,...v,'Rpalm'))
+   continue
+  }
+  part(n+'upper',shoulder,e,13,'chest shoulders')
+  part(n+'sleeve',shoulder,blend3(shoulder,e,.45),16,'shoulders chest '+n+'upper')
+  part(n+'fore',e,w,10,n+'upper')
+  let angle=-sign*.105*(1-bend)+(sign<0?roll:0)
+  function hand(x,y,z=0){return add3(w,x*Math.cos(angle)-y*Math.sin(angle),x*Math.sin(angle)+y*Math.cos(angle),z)}
+  part(n+'palm',w,hand(0,22),9,n+'fore')
+  for(let d=0;d<4;d++){
+   let x=(d-1.5)*5.05
+   part(n+'digit'+d,hand(x,26),hand(x*1.08-sign*.65,[46,53,51,44][d]),2.32,n+'palm')
+  }
+  part(n+'thumb',hand(-sign*7,13),hand(-sign*13,24),2.8,n+'palm')
+ }
+ if(!connections)connections=seams
+ return {shapes,seams:mix?sharedSeams:new Set(seams),p,bend,hand:roll,explain,right}
+}
+const initial=combine(0,0,Array(7).fill(0),true,false,Array(7).fill(1),1)
+const seams=initial.seams,parts=initial.shapes.map(x=>x.id)
+const sharedSeams=Object.freeze({has:k=>connections.has(k),size:connections.size,[Symbol.iterator]:()=>connections.values()})
+const pairs=parts.flatMap((a,i)=>parts.slice(0,i).flatMap((b,j)=>seams.has([a,b].sort().join(':'))?[]:[[i,j]]))
+
+function polar(p){
+ const [x,y]=p.Rw.map((v,k)=>v-p.Re[k])
+ let a=Math.atan2(-x,y)
+ if(a<-1.3)a+=2*Math.PI
+ return [a,Math.hypot(x,y)]
+}
+function normalize(events){
+ const sorted=events.map(([t,id])=>{
+  if(!Number.isSafeInteger(t)||t<0||![0,1,2].includes(id))throw RangeError('invalid arm command')
+  return [t,id]
+ }).sort((a,b)=>a[0]-b[0])
+ return sorted.filter(([t],i)=>t!==sorted[i+1]?.[0])
+}
+// Finite impulse response. Each request replaces the source of future samples.
+// The kernel spans exactly 154 samples and is normalized including both ends.
+const duration=154
+const kernel=Array.from({length:duration},(_,i)=>{
+ const h=Math.min(i+.5,duration-.5-i),r=44,b=9
+ return h<b?h*h/(2*b*r):h<r?(h-b/2)/r:h<r+b?1-(r+b-h)**2/(2*b*r):1
+})
+const total=kernel.reduce((a,b)=>a+b)
+for(let j=0;j<duration;j++)kernel[j]/=total
+const channel=Float64Array.from(kernel,(_,i)=>{
+ const phase=x=>x*x*x*(10-15*x+6*x*x)
+ return phase((i+1)/duration)-phase(i/duration)
+})
+// Preview only the known lateral movement, never future inputs.
+const shift=cache[3].map(q=>q.p.belt[0]-idle.belt[0])
+const ones=Array(7).fill(1)
+const apex=[0,1,2].map(i=>{
+ let c=Array(7).fill(0);c[i]=scenes[i][3]*2
+ const q=combine(i,0,c,true,false,ones,1<<i)
+ return {...q,polar:polar(q.p)}
+})
+const keys=Object.keys(idle),rest=polar(idle)
+function stream(first,delay,view=null){
+ if(!Number.isInteger(first)||first<0||first>2||!Number.isSafeInteger(delay))throw RangeError('initial state')
+ const start=Math.max(0,-delay),ring=new Float64Array(duration*3)
+ let t=0,when=0,id=first
+ const gains=ones.slice(),target=ones.slice(),lanes=Array.from({length:7},()=>new Float64Array(duration).fill(1))
+ const weights=[0,0,0]
+ function next(input=null,updates=[]){
+  const f=t-start
+  if(input!==null){
+   if(f<0||!Number.isInteger(input)||input<0||input>2)throw RangeError('arm')
+   when=f;id=input
+  }
+  for(const [i,v] of updates){
+   if(!Number.isInteger(i)||i<3||i>6||!Number.isFinite(v)||v<0||v>1)throw RangeError('channel')
+   target[i]=v
+  }
+  const pos=t%duration,age=f-when
+  let transfer=0
+  const weight=weights.fill(0)
+  // Local accumulators keep the original summation order for each channel.
+  let w0=0,w1=0,w2=0,g3=0,g4=0,g5=0,g6=0
+  for(let i=0,k=pos;i<duration;i++){
+   if(--k<0)k=duration-1
+   const h=kernel[i],c=channel[i],r=3*k
+   transfer+=c*lanes[3][k]*shift[clamp(f-delay+77-i,shift.length-1)]
+   w0+=ring[r]*h;w1+=ring[r+1]*h;w2+=ring[r+2]*h
+   g3+=lanes[3][k]*c;g4+=lanes[4][k]*c;g5+=lanes[5][k]*c;g6+=lanes[6][k]*c
+  }
+  weight[0]=w0;weight[1]=w1;weight[2]=w2
+  gains[3]=g3;gains[4]=g4;gains[5]=g5;gains[6]=g6
+  for(let j=3;j<7;j++)lanes[j][pos]=target[j]
+  ring.fill(0,3*pos,3*pos+3)
+  if(age>=0&&age<scenes[id][3]*4-duration)ring[3*pos+id]=1
+  const clock=[0,0,0,f-delay,f-31,f-57,f-13].map((x,j)=>clamp(x,scenes[j][3]*4))
+  const p0=apex[0].p,p1=apex[1].p,p2=apex[2].p,p3=cache[3][clock[3]].p,
+        p4=cache[4][clock[4]].p,p5=cache[5][clock[5]].p,p6=cache[6][clock[6]].p
+  // Static property loads keep the hot blend loop monomorphic.
+  function xyz(v,l0,l1,l2,l3,l4,l5,l6){
+   let x=v[0],y=v[1],z=v[2]
+   if(w0!==0){x+=(l0[0]-v[0])*w0;y+=(l0[1]-v[1])*w0;z+=(l0[2]-v[2])*w0}
+   if(w1!==0){x+=(l1[0]-v[0])*w1;y+=(l1[1]-v[1])*w1;z+=(l1[2]-v[2])*w1}
+   if(w2!==0){x+=(l2[0]-v[0])*w2;y+=(l2[1]-v[1])*w2;z+=(l2[2]-v[2])*w2}
+   if(g3!==0){x+=(l3[0]-v[0])*g3;y+=(l3[1]-v[1])*g3;z+=(l3[2]-v[2])*g3}
+   if(g4!==0){x+=(l4[0]-v[0])*g4;y+=(l4[1]-v[1])*g4;z+=(l4[2]-v[2])*g4}
+   if(g5!==0){x+=(l5[0]-v[0])*g5;y+=(l5[1]-v[1])*g5;z+=(l5[2]-v[2])*g5}
+   if(g6!==0){x+=(l6[0]-v[0])*g6;y+=(l6[1]-v[1])*g6;z+=(l6[2]-v[2])*g6}
+   return [x,y,z]
+  }
+  const p={
+   belt:xyz(idle.belt,p0.belt,p1.belt,p2.belt,p3.belt,p4.belt,p5.belt,p6.belt),
+   Rk:xyz(idle.Rk,p0.Rk,p1.Rk,p2.Rk,p3.Rk,p4.Rk,p5.Rk,p6.Rk),
+   Ra:xyz(idle.Ra,p0.Ra,p1.Ra,p2.Ra,p3.Ra,p4.Ra,p5.Ra,p6.Ra),
+   Rs:xyz(idle.Rs,p0.Rs,p1.Rs,p2.Rs,p3.Rs,p4.Rs,p5.Rs,p6.Rs),
+   Re:xyz(idle.Re,p0.Re,p1.Re,p2.Re,p3.Re,p4.Re,p5.Re,p6.Re),
+   Rw:xyz(idle.Rw,p0.Rw,p1.Rw,p2.Rw,p3.Rw,p4.Rw,p5.Rw,p6.Rw),
+   Rh:xyz(idle.Rh,p0.Rh,p1.Rh,p2.Rh,p3.Rh,p4.Rh,p5.Rh,p6.Rh),
+   Lk:xyz(idle.Lk,p0.Lk,p1.Lk,p2.Lk,p3.Lk,p4.Lk,p5.Lk,p6.Lk),
+   La:xyz(idle.La,p0.La,p1.La,p2.La,p3.La,p4.La,p5.La,p6.La),
+   Ls:xyz(idle.Ls,p0.Ls,p1.Ls,p2.Ls,p3.Ls,p4.Ls,p5.Ls,p6.Ls),
+   Le:xyz(idle.Le,p0.Le,p1.Le,p2.Le,p3.Le,p4.Le,p5.Le,p6.Le),
+   Lw:xyz(idle.Lw,p0.Lw,p1.Lw,p2.Lw,p3.Lw,p4.Lw,p5.Lw,p6.Lw),
+   Lh:xyz(idle.Lh,p0.Lh,p1.Lh,p2.Lh,p3.Lh,p4.Lh,p5.Lh,p6.Lh),
+   head:xyz(idle.head,p0.head,p1.head,p2.head,p3.head,p4.head,p5.head,p6.head),
+   neck:xyz(idle.neck,p0.neck,p1.neck,p2.neck,p3.neck,p4.neck,p5.neck,p6.neck)
+  }
+  const [a,b,u]=weight
+  const lead=4*u*(1-u)
+  let [angle,r]=rest
+  for(let j=0;j<3;j++){
+   angle+=(apex[j].polar[0]-rest[0])*weight[j]
+   r+=(apex[j].polar[1]-rest[1])*weight[j]
+  }
+   r-=3*lead; angle-=.27*lead*u+1.75*a*u*(.60-u)
+  p.Rw[2]+=59*a*(1-a)
+  const turn=7*a*(control(4,clock[4]/4)*gains[4])**2
+  p.head[2]+=5*lead+turn
+  const [x,y]=p.Rw
+  p.Rw[0]=p.Re[0]-r*Math.sin(angle)
+  p.Rw[1]=p.Re[1]+r*Math.cos(angle)
+  p.Rw[0]+=.78*(x-p.Rw[0]);p.Rw[1]+=.78*(y-p.Rw[1])
+  for(const side of ['R','L']){
+   let sign=side==='R'?-1:1
+   p[side+'w'][0]+=sign*(5+9*(1-u)**2)*lead
+   p[side+'w'][2]+=(18-8*u)*lead+7*u
+   p[side+'s'][0]+=sign*2*lead
+   p[side+'e'][0]+=sign*8*lead
+   p[side+'k'][0]+=sign*2.4*lead
+  }
+  p.head[1]-=4*lead
+  for(const k of keys)if(!/[ka]$/.test(k)){
+   p[k][0]+=.45*((x=>x*x*x*(10-15*x+6*x*x))(clamp(Math.min(t,600-f+delay)/120,1)))*(transfer-gains[3]*shift[clock[3]])+(x-p.Rw[0]-(5+9*(1-u)**2)*lead)*1.15/75
+   p[k][2]-=23.2*u+1.35*lead-4.7+turn*.13/.75
+  }
+  if(b>0)steer(p,a,b,u,view)
+  const mix={p,explain:b,hand:a*apex[0].hand+b*apex[1].hand,bend:u}
+  return output(combine(first,t++,clock,true,false,gains,120|(1<<first),mix,view))
+ }
+ return {next,start}
+}
+function playback(m,d,events,g=[],view=null){
+ const e=normalize(events),q=stream(m,d,view),start=q.start,last=e.at(-1)||[0,m]
+ const end=Math.ceil((start+Math.max(720,d+600,last[0]+4*scenes[last[1]][3],...g.map(x=>x[0]+duration)))/4)*4
+ let j=0;const frames=[]
+ return {start,end,at(t){
+  if(!Number.isInteger(t)||t<0||t>end)throw RangeError('tick')
+  while(frames.length<=t){
+   const f=frames.length-start
+   frames.push(q.next(e[j]?.[0]===f?e[j++][1]:null,g.filter(x=>x[0]===f).map(x=>x.slice(1))))
+  }
+  return frames[t]
+ }}
+}
+module.exports={playback,stream,pairs,parts,normalize}
+
+function single(i,t,view=null){
+ if(!Number.isInteger(t)||t<0||t>4*scenes[i][3])throw RangeError('tick')
+ if(!cache[i][t])cache[i][t]=space(i,t/4)
+ const c=Array(7).fill(0);c[i]=t
+ return output(combine(i,t,c,true,false,ones,1<<i,null,view))
+}
+module.exports.single=single
+function output(q){
+ q.p.Rw=q.right.wrist
+ q.p.Re=q.right.elbow
+ return q
+}
