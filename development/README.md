@@ -2,6 +2,8 @@
 
 # こよみLive2D 開発中の資料
 
+- **素体の7動作 試作 v34**　[任意時刻の割り込みと連続入力を64条件で検査](koyomi-seven-motion-v34/README.md)
+
 - **素体の7動作 試作 v33**　[切替直前の位置差を19条件で補正](koyomi-seven-motion-v33/README.md)
 
 - **素体の7動作 試作 v32**　[切替直前の位置差と鉛直荷重の改善](koyomi-seven-motion-v32/README.md)
