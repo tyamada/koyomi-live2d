@@ -1,0 +1,128 @@
+request,mode,ordered_masks,boundary_delta_px
+1,parallel,1,0.0
+2,parallel,2,0.0
+3,sequential,1 2,0.0
+4,parallel,4,0.0
+5,sequential,1 4,0.0
+6,sequential,2 4,0.0
+7,sequential,1 2 4,0.0
+8,parallel,8,0.0
+9,parallel,9,0.0
+10,parallel,10,0.0
+11,sequential,9 10,0.0
+12,parallel,12,0.0
+13,sequential,9 12,0.0
+14,sequential,10 12,0.0
+15,sequential,9 10 12,0.0
+16,parallel,16,0.0
+17,parallel,17,0.0
+18,parallel,18,0.0
+19,sequential,17 18,0.0
+20,parallel,20,0.0
+21,sequential,17 20,0.0
+22,sequential,18 20,0.0
+23,sequential,17 18 20,0.0
+24,parallel,24,0.0
+25,parallel,25,0.0
+26,parallel,26,0.0
+27,sequential,25 26,0.0
+28,parallel,28,0.0
+29,sequential,25 28,0.0
+30,sequential,26 28,0.0
+31,sequential,25 26 28,0.0
+32,parallel,32,0.0
+33,parallel,33,0.0
+34,parallel,34,0.0
+35,sequential,33 34,0.0
+36,parallel,36,0.0
+37,sequential,33 36,0.0
+38,sequential,34 36,0.0
+39,sequential,33 34 36,0.0
+40,parallel,40,0.0
+41,parallel,41,0.0
+42,parallel,42,0.0
+43,sequential,41 42,0.0
+44,parallel,44,0.0
+45,sequential,41 44,0.0
+46,sequential,42 44,0.0
+47,sequential,41 42 44,0.0
+48,parallel,48,0.0
+49,parallel,49,0.0
+50,parallel,50,0.0
+51,sequential,49 50,0.0
+52,parallel,52,0.0
+53,sequential,49 52,0.0
+54,sequential,50 52,0.0
+55,sequential,49 50 52,0.0
+56,parallel,56,0.0
+57,parallel,57,0.0
+58,parallel,58,0.0
+59,sequential,57 58,0.0
+60,parallel,60,0.0
+61,sequential,57 60,0.0
+62,sequential,58 60,0.0
+63,sequential,57 58 60,0.0
+64,parallel,64,0.0
+65,parallel,65,0.0
+66,parallel,66,0.0
+67,sequential,65 66,0.0
+68,parallel,68,0.0
+69,sequential,65 68,0.0
+70,sequential,66 68,0.0
+71,sequential,65 66 68,0.0
+72,parallel,72,0.0
+73,parallel,73,0.0
+74,parallel,74,0.0
+75,sequential,73 74,0.0
+76,parallel,76,0.0
+77,sequential,73 76,0.0
+78,sequential,74 76,0.0
+79,sequential,73 74 76,0.0
+80,parallel,80,0.0
+81,parallel,81,0.0
+82,parallel,82,0.0
+83,sequential,81 82,0.0
+84,parallel,84,0.0
+85,sequential,81 84,0.0
+86,sequential,82 84,0.0
+87,sequential,81 82 84,0.0
+88,parallel,88,0.0
+89,parallel,89,0.0
+90,parallel,90,0.0
+91,sequential,89 90,0.0
+92,parallel,92,0.0
+93,sequential,89 92,0.0
+94,sequential,90 92,0.0
+95,sequential,89 90 92,0.0
+96,parallel,96,0.0
+97,parallel,97,0.0
+98,parallel,98,0.0
+99,sequential,97 98,0.0
+100,parallel,100,0.0
+101,sequential,97 100,0.0
+102,sequential,98 100,0.0
+103,sequential,97 98 100,0.0
+104,parallel,104,0.0
+105,parallel,105,0.0
+106,parallel,106,0.0
+107,sequential,105 106,0.0
+108,parallel,108,0.0
+109,sequential,105 108,0.0
+110,sequential,106 108,0.0
+111,sequential,105 106 108,0.0
+112,parallel,112,0.0
+113,parallel,113,0.0
+114,parallel,114,0.0
+115,sequential,113 114,0.0
+116,parallel,116,0.0
+117,sequential,113 116,0.0
+118,sequential,114 116,0.0
+119,sequential,113 114 116,0.0
+120,parallel,120,0.0
+121,parallel,121,0.0
+122,parallel,122,0.0
+123,sequential,121 122,0.0
+124,parallel,124,0.0
+125,sequential,121 124,0.0
+126,sequential,122 124,0.0
+127,sequential,121 122 124,0.0

@@ -2,6 +2,8 @@
 
 # こよみLive2D 開発中の資料
 
+- **素体の7動作 試作 v17**　[複合動作と接地・干渉の検査](koyomi-seven-motion-v17/README.md)
+
 - **素体の7動作 試作 v16**　[全周再生と動作・視点の同時検査](koyomi-seven-motion-v16/README.md)
 
 - **素体の7動作 試作 v15**　[固定頂点の連続変形と区間内の交差検査](koyomi-seven-motion-v15/README.md)
