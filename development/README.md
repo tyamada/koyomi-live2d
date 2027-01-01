@@ -2,6 +2,8 @@
 
 # こよみLive2D 開発中の資料
 
+- **素体の7動作 試作 v32**　[切替直前の位置差と鉛直荷重の改善](koyomi-seven-motion-v32/README.md)
+
 - **素体の7動作 試作 v31**　[切替時間を1.283秒に短縮](koyomi-seven-motion-v31/README.md)
 
 - **素体の7動作 試作 v30**　[右手首の速度変化を30条件で補正](koyomi-seven-motion-v30/README.md)
