@@ -1,0 +1,17 @@
+{
+  "frames": 345,
+  "views": 2760,
+  "crown_y": [
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9
+  ],
+  "fixed_from_row": 98,
+  "single_placement_each_eye": true,
+  "idle_return": true
+}

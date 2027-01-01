@@ -2,6 +2,22 @@
 
 # こよみLive2D 開発中の資料
 
+- **素体の7動作 試作 v50**　[待機姿勢を起点にした7動作の再生](koyomi-seven-motion-v50/README.md)
+
+- **素体の7動作 試作 v49**　[右手首の奥行きと並行検査・待機姿勢への復帰](koyomi-seven-motion-v49/README.md)
+
+- **素体の7動作 試作 v48**　[説明の奥行きと切り替え直前の補正・117条件の再検査](koyomi-seven-motion-v48/README.md)
+
+- **素体の7動作 試作 v47**　[説明の奥行きと割り込み117条件の比較](koyomi-seven-motion-v47/README.md)
+
+- **素体の7動作 試作 v46**　[説明の頂点前後の手首の奥行きと連続入力の検査](koyomi-seven-motion-v46/README.md)
+
+- **素体の7動作 試作 v45**　[説明の手首の高さ・奥行きと合成時の荷重](koyomi-seven-motion-v45/README.md)
+
+- **素体の7動作 試作 v44**　[割り込み時の荷重・右手首の軌道と並行検査](koyomi-seven-motion-v44/README.md)
+
+- **素体の7動作 試作 v43**　[説明の右前腕・手首・指先と8方向の原画比較](koyomi-seven-motion-v43/README.md)
+
 - **素体の7動作 試作 v42**　[連続高負荷試験での処理量低下を改善](koyomi-seven-motion-v42/README.md)
 
 - **素体の7動作 試作 v41**　[再生の期限を守りながら並行検査の処理量を改善](koyomi-seven-motion-v41/README.md)

@@ -1,0 +1,31 @@
+{
+  "before_encoding": {
+    "frames": 345,
+    "mean": 0.0,
+    "peak": 0.0,
+    "first_peak": 0,
+    "affected": 0,
+    "columns": [],
+    "max_pixel": 0
+  },
+  "normal_and_remainder": [
+    {
+      "frames": 345,
+      "mean": 0.0,
+      "peak": 0.0,
+      "first_peak": 0,
+      "affected": 0,
+      "columns": [],
+      "max_pixel": 0
+    },
+    {
+      "frames": 748,
+      "mean": 0.0,
+      "peak": 0.0,
+      "first_peak": 0,
+      "affected": 0,
+      "columns": [],
+      "max_pixel": 0
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "before_encoding": {
+    "frames": 345,
+    "mean": 0.0,
+    "peak": 0.0,
+    "first_peak": 0,
+    "affected": 0,
+    "columns": [],
+    "max_pixel": 0
+  },
+  "normal_and_remainder": [
+    {
+      "frames": 345,
+      "mean": 0.01575061525840853,
+      "peak": 0.11320754716981132,
+      "first_peak": 164,
+      "affected": 48,
+      "columns": [
+        184,
+        185,
+        186,
+        187,
+        188,
+        189
+      ],
+      "max_pixel": 1
+    },
+    {
+      "frames": 748,
+      "mean": 0.00015134698819493494,
+      "peak": 0.11320754716981132,
+      "first_peak": 337,
+      "affected": 1,
+      "columns": [
+        184,
+        185,
+        186,
+        187,
+        188,
+        189
+      ],
+      "max_pixel": 1
+    }
+  ]
+}
